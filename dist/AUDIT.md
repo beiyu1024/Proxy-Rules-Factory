@@ -1,9 +1,9 @@
 # Proxy-Rules-Factory 自动构建审计报告
 
-- **构建时间**：`2026-11-29 01:03:34 UTC`
-- **上游原始规则总量**：`138261` 条
-- **清洗后输出规则总量**：`123030` 条（零重复、零冲突、零死规则、零超限截断）
-- **自动清理统计**：组内冗余 `11519` 条 ｜ 跨组精确冲突 `3608` 条 ｜ 跨组父域遮蔽 `104` 条
+- **构建时间**：`2026-11-30 01:48:50 UTC`
+- **上游原始规则总量**：`138085` 条
+- **清洗后输出规则总量**：`122825` 条（零重复、零冲突、零死规则、零超限截断）
+- **自动清理统计**：组内冗余 `11550` 条 ｜ 跨组精确冲突 `3610` 条 ｜ 跨组父域遮蔽 `100` 条
 
 ## 各业务分组产出明细（按优先级从高到低）
 
@@ -40,9 +40,9 @@
 | 29 | 🇨🇳 国内常用 | `dist/rules/cn_common.list` | 1148 | 31.4 KB | 257 | 11 | 0 |
 | 30 | 🎮 国内游戏 | `dist/rules/cn_games.list` | 36 | 1.3 KB | 19 | 1 | 0 |
 | 31 | 📶 网络测速 | `dist/rules/speedtest.list` | 19 | 0.7 KB | 0 | 0 | 1 |
-| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 477 | 12.2 KB | 64 | 0 | 10 |
+| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 274 | 7.3 KB | 95 | 0 | 6 |
 | 33 | 🧱 防火长城 | `dist/rules/gfw.list` | 4456 | 121.2 KB | 9034 | 542 | 28 |
-| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 107450 | 2793.3 KB | 6 | 2008 | 49 |
+| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 107448 | 2793.2 KB | 6 | 2010 | 49 |
 
 ## 跨组父域遮蔽自动清理样本（前 25 条）
 
@@ -63,11 +63,11 @@
 - `DOMAIN,bj1.api.bing.com` (Ⓜ️ 微软直连) 已被更高优先级父域 `bing.com` (🤖 微软助手) 覆盖，已自动剔除死规则
 - `DOMAIN,mesu-cdn.apple.com.akadns.net` (🍎 苹果服务) 已被更高优先级父域 `mesu-cdn.apple.com.akadns.net` (⬆️ 苹果升级) 覆盖，已自动剔除死规则
 - `DOMAIN,www.speedtest.net.cdn.cloudflare.net` (📶 网络测速) 已被更高优先级父域 `cloudflare.net` (💻 开发与学术) 覆盖，已自动剔除死规则
-- `DOMAIN,academic-p2p.appspot.com` (📥 下载服务) 已被更高优先级父域 `appspot.com` (🔎 谷歌服务) 覆盖，已自动剔除死规则
+- `DOMAIN,bittorrent.kali.org` (📥 下载服务) 已被更高优先级父域 `kali.org` (💻 开发与学术) 覆盖，已自动剔除死规则
 - `DOMAIN,bttracker.debian.org` (📥 下载服务) 已被更高优先级父域 `debian.org` (💻 开发与学术) 覆盖，已自动剔除死规则
-- `DOMAIN,carbon-bonsai-621.appspot.com` (📥 下载服务) 已被更高优先级父域 `appspot.com` (🔎 谷歌服务) 覆盖，已自动剔除死规则
-- `DOMAIN,mail.artixlinux.org` (📥 下载服务) 已被更高优先级父域 `artixlinux.org` (💻 开发与学术) 覆盖，已自动剔除死规则
 - `DOMAIN,torrent.fedoraproject.org` (📥 下载服务) 已被更高优先级父域 `fedoraproject.org` (💻 开发与学术) 覆盖，已自动剔除死规则
 - `DOMAIN,torrent.ubuntu.com` (📥 下载服务) 已被更高优先级父域 `ubuntu.com` (💻 开发与学术) 覆盖，已自动剔除死规则
 - `DOMAIN,torrents.artixlinux.org` (📥 下载服务) 已被更高优先级父域 `artixlinux.org` (💻 开发与学术) 覆盖，已自动剔除死规则
-- `DOMAIN,torrents.linuxmint.com` (📥 下载服务) 已被更高优先级父域 `linuxmint.com` (💻 开发与学术) 覆盖，已自动剔除死规则
+- `DOMAIN,tracker.kali.org` (📥 下载服务) 已被更高优先级父域 `kali.org` (💻 开发与学术) 覆盖，已自动剔除死规则
+- `DOMAIN-SUFFIX,thecenter.mit.edu` (🧱 防火长城) 已被更高优先级父域 `mit.edu` (💻 开发与学术) 覆盖，已自动剔除死规则
+- `DOMAIN-SUFFIX,sydney.bing.com` (🧱 防火长城) 已被更高优先级父域 `bing.com` (🤖 微软助手) 覆盖，已自动剔除死规则

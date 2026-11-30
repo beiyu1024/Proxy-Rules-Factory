@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 3/7]
-# Updated: 2026-11-29 01:03 UTC
-# Rules: 17323 (group_total=107450, raw=109513, local_dup=6, cross_conflict=2008, parent_shadow=49)
+# Updated: 2026-11-30 01:48 UTC
+# Rules: 17323 (group_total=107448, raw=109513, local_dup=6, cross_conflict=2010, parent_shadow=49)
 
 DOMAIN-SUFFIX,gaoxinedu.com
 DOMAIN-SUFFIX,gaoxinedu.net
@@ -14904,7 +14904,6 @@ DOMAIN-SUFFIX,itzhimei.com
 DOMAIN-SUFFIX,itzhp.com
 DOMAIN-SUFFIX,itzjj.com
 DOMAIN-SUFFIX,itzm.com
-DOMAIN-SUFFIX,itzmx.com
 DOMAIN-SUFFIX,itzmx.net
 DOMAIN-SUFFIX,iu18.com
 DOMAIN-SUFFIX,iu95522.com
@@ -17325,3 +17324,4 @@ DOMAIN-SUFFIX,jjinfo.com
 DOMAIN-SUFFIX,jjisp.com
 DOMAIN-SUFFIX,jjj555.com
 DOMAIN-SUFFIX,jjjaaa.com
+DOMAIN-SUFFIX,jjjcjt.com

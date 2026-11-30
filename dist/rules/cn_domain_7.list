@@ -1,8 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 7/7]
-# Updated: 2026-11-29 01:03 UTC
-# Rules: 3602 (group_total=107450, raw=109513, local_dup=6, cross_conflict=2008, parent_shadow=49)
+# Updated: 2026-11-30 01:48 UTC
+# Rules: 3600 (group_total=107448, raw=109513, local_dup=6, cross_conflict=2010, parent_shadow=49)
 
-DOMAIN-SUFFIX,zhaodigroup.com
 DOMAIN-SUFFIX,zhaodll.com
 DOMAIN-SUFFIX,zhaodns999.com
 DOMAIN-SUFFIX,zhaofangbang.net
@@ -1220,7 +1219,6 @@ DOMAIN-SUFFIX,zhuozhoufangchan.com
 DOMAIN-SUFFIX,zhuozhuogame.com
 DOMAIN-SUFFIX,zhupinhr.com
 DOMAIN-SUFFIX,zhuqinit.com
-DOMAIN-SUFFIX,zhuqiy.com
 DOMAIN-SUFFIX,zhuqiyang.com
 DOMAIN-SUFFIX,zhuque.me
 DOMAIN-SUFFIX,zhushan.cc

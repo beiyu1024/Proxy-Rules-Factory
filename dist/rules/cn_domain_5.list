@@ -1,8 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 5/7]
-# Updated: 2026-11-29 01:03 UTC
-# Rules: 17049 (group_total=107450, raw=109513, local_dup=6, cross_conflict=2008, parent_shadow=49)
+# Updated: 2026-11-30 01:48 UTC
+# Rules: 17049 (group_total=107448, raw=109513, local_dup=6, cross_conflict=2010, parent_shadow=49)
 
-DOMAIN-SUFFIX,pingnantong.com
 DOMAIN-SUFFIX,pingnuosoft.com
 DOMAIN-SUFFIX,pingpangwang.com
 DOMAIN-SUFFIX,pingpingw.com
@@ -17051,3 +17050,4 @@ DOMAIN-SUFFIX,transub.cc
 DOMAIN-SUFFIX,transwarp.io
 DOMAIN-SUFFIX,transwiki.org
 DOMAIN-SUFFIX,tranwit.com
+DOMAIN-SUFFIX,tratao.com
