@@ -1,6 +1,6 @@
 # Group: 🤖 微软助手 (ai_copilot)
-# Updated: 2026-12-01 09:17 UTC
-# Rules: 31 (group_total=31, raw=45, local_dup=9, cross_conflict=5, parent_shadow=0)
+# Updated: 2026-12-02 15:57 UTC
+# Rules: 31 (group_total=31, raw=45, local_dup=10, cross_conflict=4, parent_shadow=0)
 
 DOMAIN,location.microsoft.com
 DOMAIN-SUFFIX,bing

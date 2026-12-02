@@ -1,8 +1,7 @@
 # Group: 🤖 Claude & AI (ai_other)
-# Updated: 2026-12-01 09:17 UTC
-# Rules: 147 (group_total=147, raw=480, local_dup=251, cross_conflict=78, parent_shadow=4)
+# Updated: 2026-12-02 15:57 UTC
+# Rules: 148 (group_total=148, raw=470, local_dup=247, cross_conflict=70, parent_shadow=5)
 
-DOMAIN,api.together.xyz
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
@@ -13,9 +12,9 @@ DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,servd-anthropic-website.b-cdn.net
-DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,agentclientprotocol.com
-DOMAIN-SUFFIX,ai.azure.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.team
@@ -101,6 +100,7 @@ DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
@@ -143,6 +143,7 @@ DOMAIN-SUFFIX,themeforest.net
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai

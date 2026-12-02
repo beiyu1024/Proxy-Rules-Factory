@@ -1,6 +1,6 @@
 # Group: 🛡️ 广告拦截 (adblock)
-# Updated: 2026-12-01 09:17 UTC
-# Rules: 976 (group_total=976, raw=998, local_dup=22, cross_conflict=0, parent_shadow=0)
+# Updated: 2026-12-02 15:57 UTC
+# Rules: 975 (group_total=975, raw=997, local_dup=22, cross_conflict=0, parent_shadow=0)
 
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
@@ -647,7 +647,6 @@ DOMAIN,p2pupdate.gamedl.qq.com
 DOMAIN,p2pupgrade.gamedl.qq.com
 DOMAIN,p3-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p3-lm.adkwai.com
-DOMAIN,p3-tt.byteimg.com
 DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p6-be-pack-sign.pglstatp-toutiao.com

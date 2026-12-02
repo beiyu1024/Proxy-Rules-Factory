@@ -1,6 +1,6 @@
 # Group: 🇨🇳 国内常用 (cn_common)
-# Updated: 2026-12-01 09:17 UTC
-# Rules: 1148 (group_total=1148, raw=1416, local_dup=257, cross_conflict=11, parent_shadow=0)
+# Updated: 2026-12-02 15:57 UTC
+# Rules: 1149 (group_total=1149, raw=1417, local_dup=257, cross_conflict=11, parent_shadow=0)
 
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,11222.cn
@@ -84,6 +84,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alibabacorp.com
 DOMAIN-SUFFIX,alibabadesign.com
 DOMAIN-SUFFIX,alibabadns.com
