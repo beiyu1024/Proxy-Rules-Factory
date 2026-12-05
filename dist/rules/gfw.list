@@ -1,6 +1,6 @@
 # Group: 🧱 防火长城 (gfw)
-# Updated: 2026-12-03 20:27 UTC
-# Rules: 4456 (group_total=4456, raw=14060, local_dup=9034, cross_conflict=542, parent_shadow=28)
+# Updated: 2026-12-05 02:17 UTC
+# Rules: 4459 (group_total=4459, raw=14069, local_dup=9040, cross_conflict=542, parent_shadow=28)
 
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
@@ -3099,6 +3099,7 @@ DOMAIN-SUFFIX,pursuestar.com
 DOMAIN-SUFFIX,pximg.net
 DOMAIN-SUFFIX,python.com.tw
 DOMAIN-SUFFIX,qbittorrent.org
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,qgirl.com.tw
 DOMAIN-SUFFIX,qi-gong.me
 DOMAIN-SUFFIX,qianbai.tw
@@ -4099,6 +4100,7 @@ DOMAIN-SUFFIX,vultryhw.com
 DOMAIN-SUFFIX,w-pool.com
 DOMAIN-SUFFIX,w3s.link
 DOMAIN-SUFFIX,waffle1999.com
+DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,wainao.me
 DOMAIN-SUFFIX,wallhaven.cc
 DOMAIN-SUFFIX,wallmama.com
@@ -4317,6 +4319,7 @@ DOMAIN-SUFFIX,xn--i2ru8q2qg.com
 DOMAIN-SUFFIX,xn--kcrv3utim32hx9f6qe.com
 DOMAIN-SUFFIX,xn--noss43i.com
 DOMAIN-SUFFIX,xn--oiq.cc
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,xn--u2u927b.com
 DOMAIN-SUFFIX,xn--vuqv2cf7wzyig79c.com
 DOMAIN-SUFFIX,xnpool.com
