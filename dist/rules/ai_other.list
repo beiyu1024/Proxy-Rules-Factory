@@ -1,6 +1,6 @@
 # Group: 🤖 Claude & AI (ai_other)
-# Updated: 2026-12-05 02:17 UTC
-# Rules: 150 (group_total=150, raw=476, local_dup=251, cross_conflict=70, parent_shadow=5)
+# Updated: 2026-12-06 01:30 UTC
+# Rules: 148 (group_total=148, raw=480, local_dup=253, cross_conflict=72, parent_shadow=7)
 
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
@@ -121,7 +121,6 @@ DOMAIN-SUFFIX,notegpt.io
 DOMAIN-SUFFIX,nousresearch.com
 DOMAIN-SUFFIX,novelai.net
 DOMAIN-SUFFIX,ollama.com
-DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -135,7 +134,6 @@ DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,qoder.com
-DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,syntx.ai

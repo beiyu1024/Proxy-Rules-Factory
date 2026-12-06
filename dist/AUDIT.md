@@ -1,9 +1,9 @@
 # Proxy-Rules-Factory 自动构建审计报告
 
-- **构建时间**：`2026-12-05 02:17:35 UTC`
-- **上游原始规则总量**：`137004` 条
-- **清洗后输出规则总量**：`122741` 条（零重复、零冲突、零死规则、零超限截断）
-- **自动清理统计**：组内冗余 `10562` 条 ｜ 跨组精确冲突 `3601` 条 ｜ 跨组父域遮蔽 `100` 条
+- **构建时间**：`2026-12-06 01:30:55 UTC`
+- **上游原始规则总量**：`137019` 条
+- **清洗后输出规则总量**：`122748` 条（零重复、零冲突、零死规则、零超限截断）
+- **自动清理统计**：组内冗余 `10566` 条 ｜ 跨组精确冲突 `3603` 条 ｜ 跨组父域遮蔽 `102` 条
 
 ## 各业务分组产出明细（按优先级从高到低）
 
@@ -16,9 +16,9 @@
 | 5 | ☎️ 国外-DNS | `dist/rules/foreign_dns.list` | 30 | 1.1 KB | 0 | 0 | 0 |
 | 6 | 🛡️ 广告拦截 | `dist/rules/adblock.list` | 975 | 26.8 KB | 22 | 0 | 0 |
 | 7 | ⬆️ 苹果升级 | `dist/rules/apple_ota.list` | 78 | 2.8 KB | 0 | 0 | 0 |
-| 8 | 🤖 OpenAI | `dist/rules/ai_openai.list` | 43 | 1.5 KB | 16 | 0 | 0 |
+| 8 | 🤖 OpenAI | `dist/rules/ai_openai.list` | 45 | 1.5 KB | 18 | 0 | 0 |
 | 9 | 🤖 Gemini | `dist/rules/ai_gemini.list` | 50 | 1.9 KB | 0 | 0 | 0 |
-| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 150 | 4.3 KB | 251 | 70 | 5 |
+| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 148 | 4.3 KB | 253 | 72 | 7 |
 | 11 | 🤖 微软助手 | `dist/rules/ai_copilot.list` | 31 | 1.1 KB | 10 | 4 | 0 |
 | 12 | 📱 GV号服务 | `dist/rules/google_voice.list` | 4 | 0.3 KB | 0 | 0 | 0 |
 | 13 | 📹 油管视频 | `dist/rules/youtube.list` | 177 | 4.9 KB | 1 | 0 | 0 |
@@ -29,7 +29,7 @@
 | 18 | 🎦 中站国际 | `dist/rules/bili_intl.list` | 5 | 0.3 KB | 3 | 0 | 0 |
 | 19 | 📳 电报代理 | `dist/rules/telegram.list` | 33 | 1.1 KB | 24 | 0 | 0 |
 | 20 | 🕊️ 推特代理 | `dist/rules/twitter.list` | 24 | 0.8 KB | 0 | 0 | 0 |
-| 21 | 🪙 加密货币 | `dist/rules/crypto.list` | 241 | 6.6 KB | 0 | 0 | 0 |
+| 21 | 🪙 加密货币 | `dist/rules/crypto.list` | 247 | 6.8 KB | 0 | 0 | 0 |
 | 22 | 🍎 苹果直连 | `dist/rules/apple_cn.list` | 150 | 4.9 KB | 2 | 11 | 4 |
 | 23 | Ⓜ️ 微软直连 | `dist/rules/microsoft_cn.list` | 185 | 6.2 KB | 0 | 2 | 6 |
 | 24 | 💻 开发与学术 | `dist/rules/dev_scholar.list` | 1438 | 41.6 KB | 92 | 28 | 0 |
@@ -40,7 +40,7 @@
 | 29 | 🇨🇳 国内常用 | `dist/rules/cn_common.list` | 1149 | 31.4 KB | 257 | 11 | 0 |
 | 30 | 🎮 国内游戏 | `dist/rules/cn_games.list` | 36 | 1.3 KB | 19 | 1 | 0 |
 | 31 | 📶 网络测速 | `dist/rules/speedtest.list` | 19 | 0.7 KB | 0 | 0 | 1 |
-| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 280 | 7.5 KB | 94 | 0 | 6 |
+| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 281 | 7.5 KB | 94 | 0 | 6 |
 | 33 | 🧱 防火长城 | `dist/rules/gfw.list` | 4459 | 121.2 KB | 9040 | 542 | 28 |
 | 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 107351 | 2790.5 KB | 6 | 2010 | 49 |
 
@@ -49,6 +49,8 @@
 - `DOMAIN,o1158394.ingest.us.sentry.io` (🤖 Claude & AI) 已被更高优先级父域 `sentry.io` (🤖 OpenAI) 覆盖，已自动剔除死规则
 - `DOMAIN,openaiapi-site.azureedge.net` (🤖 Claude & AI) 已被更高优先级父域 `openaiapi-site.azureedge.net` (🤖 OpenAI) 覆盖，已自动剔除死规则
 - `DOMAIN,openaicom.imgix.net` (🤖 Claude & AI) 已被更高优先级父域 `openaicom.imgix.net` (🤖 OpenAI) 覆盖，已自动剔除死规则
+- `DOMAIN,o207216.ingest.sentry.io` (🤖 Claude & AI) 已被更高优先级父域 `sentry.io` (🤖 OpenAI) 覆盖，已自动剔除死规则
+- `DOMAIN,o207216.ingest.us.sentry.io` (🤖 Claude & AI) 已被更高优先级父域 `sentry.io` (🤖 OpenAI) 覆盖，已自动剔除死规则
 - `DOMAIN,o33249.ingest.sentry.io` (🤖 Claude & AI) 已被更高优先级父域 `sentry.io` (🤖 OpenAI) 覆盖，已自动剔除死规则
 - `DOMAIN,o33249.ingest.us.sentry.io` (🤖 Claude & AI) 已被更高优先级父域 `sentry.io` (🤖 OpenAI) 覆盖，已自动剔除死规则
 - `DOMAIN,disney.my.sentry.io` (🎬 国际流媒体) 已被更高优先级父域 `sentry.io` (🤖 OpenAI) 覆盖，已自动剔除死规则
@@ -69,5 +71,3 @@
 - `DOMAIN,torrent.ubuntu.com` (📥 下载服务) 已被更高优先级父域 `ubuntu.com` (💻 开发与学术) 覆盖，已自动剔除死规则
 - `DOMAIN,torrents.artixlinux.org` (📥 下载服务) 已被更高优先级父域 `artixlinux.org` (💻 开发与学术) 覆盖，已自动剔除死规则
 - `DOMAIN,tracker.kali.org` (📥 下载服务) 已被更高优先级父域 `kali.org` (💻 开发与学术) 覆盖，已自动剔除死规则
-- `DOMAIN-SUFFIX,thecenter.mit.edu` (🧱 防火长城) 已被更高优先级父域 `mit.edu` (💻 开发与学术) 覆盖，已自动剔除死规则
-- `DOMAIN-SUFFIX,sydney.bing.com` (🧱 防火长城) 已被更高优先级父域 `bing.com` (🤖 微软助手) 覆盖，已自动剔除死规则
