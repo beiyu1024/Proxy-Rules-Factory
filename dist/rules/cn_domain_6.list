@@ -1,9 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 6/7]
-# Updated: 2026-12-09 04:34 UTC
-# Rules: 17242 (group_total=106660, raw=108723, local_dup=6, cross_conflict=2008, parent_shadow=49)
+# Updated: 2026-12-10 08:44 UTC
+# Rules: 17241 (group_total=106658, raw=108723, local_dup=6, cross_conflict=2010, parent_shadow=49)
 
-DOMAIN-SUFFIX,tuyaya.com
-DOMAIN-SUFFIX,tuye.com
 DOMAIN-SUFFIX,tuyiqi.com
 DOMAIN-SUFFIX,tuyitu.com
 DOMAIN-SUFFIX,tuyiyi.com
@@ -17244,3 +17242,4 @@ DOMAIN-SUFFIX,zhonghongwang.com
 DOMAIN-SUFFIX,zhonghuacar.com
 DOMAIN-SUFFIX,zhonghuacpa.com
 DOMAIN-SUFFIX,zhonghuadiancang.com
+DOMAIN-SUFFIX,zhonghuaent.com

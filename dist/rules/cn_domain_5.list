@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 5/7]
-# Updated: 2026-12-09 04:34 UTC
-# Rules: 17061 (group_total=106660, raw=108723, local_dup=6, cross_conflict=2008, parent_shadow=49)
+# Updated: 2026-12-10 08:44 UTC
+# Rules: 17061 (group_total=106658, raw=108723, local_dup=6, cross_conflict=2010, parent_shadow=49)
 
 DOMAIN-SUFFIX,ppgame.com
 DOMAIN-SUFFIX,ppgg.in
@@ -2868,8 +2868,6 @@ DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
 DOMAIN-SUFFIX,qwebapp.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwerdns.com
 DOMAIN-SUFFIX,qwerhost.com
 DOMAIN-SUFFIX,qwfync.com
@@ -17063,3 +17061,5 @@ DOMAIN-SUFFIX,tuxun.fun
 DOMAIN-SUFFIX,tuya.com
 DOMAIN-SUFFIX,tuyacn.com
 DOMAIN-SUFFIX,tuyansuo.com
+DOMAIN-SUFFIX,tuyaya.com
+DOMAIN-SUFFIX,tuye.com
