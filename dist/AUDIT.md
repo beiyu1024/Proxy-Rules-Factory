@@ -1,9 +1,9 @@
 # Proxy-Rules-Factory 自动构建审计报告
 
-- **构建时间**：`2026-12-10 08:44:54 UTC`
-- **上游原始规则总量**：`136332` 条
-- **清洗后输出规则总量**：`122060` 条（零重复、零冲突、零死规则、零超限截断）
-- **自动清理统计**：组内冗余 `10567` 条 ｜ 跨组精确冲突 `3603` 条 ｜ 跨组父域遮蔽 `102` 条
+- **构建时间**：`2026-12-11 10:00:00 UTC`
+- **上游原始规则总量**：`135649` 条
+- **清洗后输出规则总量**：`121379` 条（零重复、零冲突、零死规则、零超限截断）
+- **自动清理统计**：组内冗余 `10568` 条 ｜ 跨组精确冲突 `3600` 条 ｜ 跨组父域遮蔽 `102` 条
 
 ## 各业务分组产出明细（按优先级从高到低）
 
@@ -18,7 +18,7 @@
 | 7 | ⬆️ 苹果升级 | `dist/rules/apple_ota.list` | 78 | 2.8 KB | 0 | 0 | 0 |
 | 8 | 🤖 OpenAI | `dist/rules/ai_openai.list` | 45 | 1.5 KB | 18 | 0 | 0 |
 | 9 | 🤖 Gemini | `dist/rules/ai_gemini.list` | 50 | 1.9 KB | 0 | 0 | 0 |
-| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 150 | 4.3 KB | 253 | 72 | 7 |
+| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 150 | 4.3 KB | 255 | 72 | 7 |
 | 11 | 🤖 微软助手 | `dist/rules/ai_copilot.list` | 31 | 1.1 KB | 10 | 4 | 0 |
 | 12 | 📱 GV号服务 | `dist/rules/google_voice.list` | 4 | 0.3 KB | 0 | 0 | 0 |
 | 13 | 📹 油管视频 | `dist/rules/youtube.list` | 177 | 4.9 KB | 1 | 0 | 0 |
@@ -40,9 +40,9 @@
 | 29 | 🇨🇳 国内常用 | `dist/rules/cn_common.list` | 1149 | 31.4 KB | 257 | 11 | 0 |
 | 30 | 🎮 国内游戏 | `dist/rules/cn_games.list` | 36 | 1.3 KB | 19 | 1 | 0 |
 | 31 | 📶 网络测速 | `dist/rules/speedtest.list` | 19 | 0.7 KB | 0 | 0 | 1 |
-| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 284 | 7.6 KB | 95 | 0 | 6 |
+| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 283 | 7.6 KB | 95 | 0 | 6 |
 | 33 | 🧱 防火长城 | `dist/rules/gfw.list` | 4459 | 121.2 KB | 9040 | 542 | 28 |
-| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 106658 | 2771.8 KB | 6 | 2010 | 49 |
+| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 105978 | 2750.5 KB | 5 | 2007 | 49 |
 
 ## 跨组父域遮蔽自动清理样本（前 25 条）
 
