@@ -1,7 +1,12 @@
 # Group: 🤖 Claude & AI (ai_other)
-# Updated: 2026-12-11 10:00 UTC
-# Rules: 150 (group_total=150, raw=484, local_dup=255, cross_conflict=72, parent_shadow=7)
+# Updated: 2026-12-12 10:26 UTC
+# Rules: 158 (group_total=158, raw=492, local_dup=255, cross_conflict=72, parent_shadow=7)
 
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
@@ -12,12 +17,14 @@ DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,arena.ai
@@ -135,6 +142,7 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,spicywriter.com

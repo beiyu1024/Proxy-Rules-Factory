@@ -1,6 +1,6 @@
 # Group: 🧱 防火长城 (gfw)
-# Updated: 2026-12-11 10:00 UTC
-# Rules: 4459 (group_total=4459, raw=14069, local_dup=9040, cross_conflict=542, parent_shadow=28)
+# Updated: 2026-12-12 10:26 UTC
+# Rules: 4460 (group_total=4460, raw=14075, local_dup=9044, cross_conflict=543, parent_shadow=28)
 
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
@@ -533,6 +533,7 @@ DOMAIN-SUFFIX,business.page
 DOMAIN-SUFFIX,businessinsider.com
 DOMAIN-SUFFIX,businesstoday.com.tw
 DOMAIN-SUFFIX,busu.org
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buzzorange.com
 DOMAIN-SUFFIX,buzzsprout.com
