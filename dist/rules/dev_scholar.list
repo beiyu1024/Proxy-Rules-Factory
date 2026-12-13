@@ -1,6 +1,6 @@
 # Group: 💻 开发与学术 (dev_scholar)
-# Updated: 2026-12-12 10:26 UTC
-# Rules: 1438 (group_total=1438, raw=1558, local_dup=92, cross_conflict=28, parent_shadow=0)
+# Updated: 2026-12-13 08:24 UTC
+# Rules: 1442 (group_total=1442, raw=1562, local_dup=92, cross_conflict=28, parent_shadow=0)
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -554,6 +554,7 @@ DOMAIN-SUFFIX,freebsd.org
 DOMAIN-SUFFIX,freebuff.com
 DOMAIN-SUFFIX,frescolib.org
 DOMAIN-SUFFIX,frontiersin.org
+DOMAIN-SUFFIX,fsdn.com
 DOMAIN-SUFFIX,fundinginstitutional.com
 DOMAIN-SUFFIX,fundpaypal.com
 DOMAIN-SUFFIX,fury.blog
@@ -1203,6 +1204,7 @@ DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,serialssolutions.com
 DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,sf.net
 DOMAIN-SUFFIX,sg1lib.org
 DOMAIN-SUFFIX,sharif.edu
 DOMAIN-SUFFIX,sharif.ir
@@ -1222,6 +1224,8 @@ DOMAIN-SUFFIX,sipriyearbook.org
 DOMAIN-SUFFIX,snap-telemetry.io
 DOMAIN-SUFFIX,snapcraft.io
 DOMAIN-SUFFIX,snapstore.io
+DOMAIN-SUFFIX,sourceforge.com
+DOMAIN-SUFFIX,sourceforge.net
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,sourcehut.org
 DOMAIN-SUFFIX,spiedigitallibrary.org

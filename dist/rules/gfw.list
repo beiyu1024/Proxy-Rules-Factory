@@ -1,6 +1,6 @@
 # Group: 🧱 防火长城 (gfw)
-# Updated: 2026-12-12 10:26 UTC
-# Rules: 4460 (group_total=4460, raw=14075, local_dup=9044, cross_conflict=543, parent_shadow=28)
+# Updated: 2026-12-13 08:24 UTC
+# Rules: 4459 (group_total=4459, raw=14075, local_dup=9044, cross_conflict=544, parent_shadow=28)
 
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
@@ -3304,7 +3304,6 @@ DOMAIN-SUFFIX,sex.com
 DOMAIN-SUFFIX,sex3.com
 DOMAIN-SUFFIX,sex8.cc
 DOMAIN-SUFFIX,sexinsex.net
-DOMAIN-SUFFIX,sf.net
 DOMAIN-SUFFIX,sfshibao.com
 DOMAIN-SUFFIX,sftuk.org
 DOMAIN-SUFFIX,sgqt0j.launches.appsflyersdk.com

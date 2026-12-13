@@ -1,30 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 2/7]
-# Updated: 2026-12-12 10:26 UTC
-# Rules: 17222 (group_total=105978, raw=108039, local_dup=5, cross_conflict=2007, parent_shadow=49)
+# Updated: 2026-12-13 08:24 UTC
+# Rules: 17224 (group_total=105857, raw=107915, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
-DOMAIN-SUFFIX,cdndo.com
-DOMAIN-SUFFIX,cdnet110.com
-DOMAIN-SUFFIX,cdnetdns.net
-DOMAIN-SUFFIX,cdnetworks.net
-DOMAIN-SUFFIX,cdnexus.com
-DOMAIN-SUFFIX,cdnf.cc
-DOMAIN-SUFFIX,cdngtm.com
-DOMAIN-SUFFIX,cdnhhh.net
-DOMAIN-SUFFIX,cdnhub.net
-DOMAIN-SUFFIX,cdnhwc15.com
-DOMAIN-SUFFIX,cdnidc.net
-DOMAIN-SUFFIX,cdnjs8888.com
-DOMAIN-SUFFIX,cdnjson.com
-DOMAIN-SUFFIX,cdnjsp.wang
-DOMAIN-SUFFIX,cdnjtzy.com
-DOMAIN-SUFFIX,cdnkxy.com
-DOMAIN-SUFFIX,cdnle.com
-DOMAIN-SUFFIX,cdnle.net
-DOMAIN-SUFFIX,cdnlinkcloud.com
-DOMAIN-SUFFIX,cdnlinking.com
-DOMAIN-SUFFIX,cdnmama.com
-DOMAIN-SUFFIX,cdnmaster.com
-DOMAIN-SUFFIX,cdnmg.com
 DOMAIN-SUFFIX,cdnnx.com
 DOMAIN-SUFFIX,cdnok.com
 DOMAIN-SUFFIX,cdnoutcheck.com
@@ -2280,7 +2257,6 @@ DOMAIN-SUFFIX,chinaus.com
 DOMAIN-SUFFIX,chinauwei.com
 DOMAIN-SUFFIX,chinava.net
 DOMAIN-SUFFIX,chinavalin.com
-DOMAIN-SUFFIX,chinavas.com
 DOMAIN-SUFFIX,chinavcpe.com
 DOMAIN-SUFFIX,chinavfx.net
 DOMAIN-SUFFIX,chinavideo.org
@@ -3281,7 +3257,6 @@ DOMAIN-SUFFIX,cleveroom.com
 DOMAIN-SUFFIX,cleverschool.com
 DOMAIN-SUFFIX,clewm.net
 DOMAIN-SUFFIX,clfcgc.com
-DOMAIN-SUFFIX,clfdked.icu
 DOMAIN-SUFFIX,clfile.com
 DOMAIN-SUFFIX,clfzsn.com
 DOMAIN-SUFFIX,clgcxs.com
@@ -4414,7 +4389,6 @@ DOMAIN-SUFFIX,cnsz.org
 DOMAIN-SUFFIX,cnszjlt.com
 DOMAIN-SUFFIX,cnszxw.com
 DOMAIN-SUFFIX,cnszyzz.com
-DOMAIN-SUFFIX,cntagore.com
 DOMAIN-SUFFIX,cntaiping.com
 DOMAIN-SUFFIX,cntally.com
 DOMAIN-SUFFIX,cntangka.com
@@ -5830,7 +5804,6 @@ DOMAIN-SUFFIX,crazyming.com
 DOMAIN-SUFFIX,crazymoneys.com
 DOMAIN-SUFFIX,crazyones.world
 DOMAIN-SUFFIX,crazyphper.com
-DOMAIN-SUFFIX,crazypm.com
 DOMAIN-SUFFIX,crazyrtc.com
 DOMAIN-SUFFIX,crazywong.com
 DOMAIN-SUFFIX,crbbg.com
@@ -7056,7 +7029,6 @@ DOMAIN-SUFFIX,d7w.net
 DOMAIN-SUFFIX,d8th.com
 DOMAIN-SUFFIX,d99net.net
 DOMAIN-SUFFIX,d9b5cc7f82ccfc18.com
-DOMAIN-SUFFIX,d9j8.com
 DOMAIN-SUFFIX,d9js.com
 DOMAIN-SUFFIX,d9k99.com
 DOMAIN-SUFFIX,d9ym.com
@@ -9065,6 +9037,7 @@ DOMAIN-SUFFIX,discuz.vip
 DOMAIN-SUFFIX,discuzfans.net
 DOMAIN-SUFFIX,discuzlab.com
 DOMAIN-SUFFIX,disenjn.com
+DOMAIN-SUFFIX,dishang.com
 DOMAIN-SUFFIX,dishen.com
 DOMAIN-SUFFIX,dishuge.com
 DOMAIN-SUFFIX,dishuizhijia.com
@@ -9960,7 +9933,6 @@ DOMAIN-SUFFIX,douxie.com
 DOMAIN-SUFFIX,douya2.com
 DOMAIN-SUFFIX,douyabo.com
 DOMAIN-SUFFIX,douyadaili.com
-DOMAIN-SUFFIX,douyin766.com
 DOMAIN-SUFFIX,douyinclips.com
 DOMAIN-SUFFIX,douyinhanyu.com
 DOMAIN-SUFFIX,douyinmusicclips.com
@@ -11842,7 +11814,6 @@ DOMAIN-SUFFIX,ejoy365.com
 DOMAIN-SUFFIX,ejoy365hk.com
 DOMAIN-SUFFIX,ejrfood.com
 DOMAIN-SUFFIX,ejsoon.win
-DOMAIN-SUFFIX,ejtsyc.com
 DOMAIN-SUFFIX,eju.com
 DOMAIN-SUFFIX,ejuhome.com
 DOMAIN-SUFFIX,ejustcn.com
@@ -12776,7 +12747,6 @@ DOMAIN-SUFFIX,ewtp.org
 DOMAIN-SUFFIX,ewu.cc
 DOMAIN-SUFFIX,ewuzhen.com
 DOMAIN-SUFFIX,ewytek.com
-DOMAIN-SUFFIX,ewzqsyuc.link
 DOMAIN-SUFFIX,ex-silver.com
 DOMAIN-SUFFIX,ex-starch.com
 DOMAIN-SUFFIX,ex360.com
@@ -13299,7 +13269,6 @@ DOMAIN-SUFFIX,fanin.cc
 DOMAIN-SUFFIX,faniuwenda.com
 DOMAIN-SUFFIX,fanjianhome.com
 DOMAIN-SUFFIX,fanjinyan.com
-DOMAIN-SUFFIX,fanjunyang.zone
 DOMAIN-SUFFIX,fankebang.com
 DOMAIN-SUFFIX,fankhome.com
 DOMAIN-SUFFIX,fankuweb.com
@@ -15193,7 +15162,6 @@ DOMAIN-SUFFIX,ftourcn.com
 DOMAIN-SUFFIX,ftp.pet
 DOMAIN-SUFFIX,ftsafe.com
 DOMAIN-SUFFIX,ftsfund.com
-DOMAIN-SUFFIX,ftsup.com
 DOMAIN-SUFFIX,ftswcc.com
 DOMAIN-SUFFIX,fttrs.com
 DOMAIN-SUFFIX,ftuan.com
@@ -15804,7 +15772,6 @@ DOMAIN-SUFFIX,gagahi.com
 DOMAIN-SUFFIX,gai.net
 DOMAIN-SUFFIX,gaiamount.com
 DOMAIN-SUFFIX,gaiaworkforce.com
-DOMAIN-SUFFIX,gaibang365.com
 DOMAIN-SUFFIX,gaibar.com
 DOMAIN-SUFFIX,gaibieshu.net
 DOMAIN-SUFFIX,gaicas.com
@@ -16221,7 +16188,6 @@ DOMAIN-SUFFIX,gcchina.com
 DOMAIN-SUFFIX,gccmgw.com
 DOMAIN-SUFFIX,gccrcw.com
 DOMAIN-SUFFIX,gcdcrs.com
-DOMAIN-SUFFIX,gcexlab3.com
 DOMAIN-SUFFIX,gcgd.net
 DOMAIN-SUFFIX,gchao.com
 DOMAIN-SUFFIX,gchbs.com
@@ -16757,7 +16723,6 @@ DOMAIN-SUFFIX,gdzp.org
 DOMAIN-SUFFIX,gdzqrz.com
 DOMAIN-SUFFIX,gdzrlj.com
 DOMAIN-SUFFIX,gdzs2018.cc
-DOMAIN-SUFFIX,gdzs2018.vip
 DOMAIN-SUFFIX,gdzskj.tech
 DOMAIN-SUFFIX,gdzsxx.com
 DOMAIN-SUFFIX,gdztbz.com
@@ -17101,7 +17066,6 @@ DOMAIN-SUFFIX,gfnormal05ah.com
 DOMAIN-SUFFIX,gfnormal05ap.com
 DOMAIN-SUFFIX,gfnormal05aq.com
 DOMAIN-SUFFIX,gfnormal05ar.com
-DOMAIN-SUFFIX,gfnormal06ai.com
 DOMAIN-SUFFIX,gfnormal06as.com
 DOMAIN-SUFFIX,gfnormal06at.com
 DOMAIN-SUFFIX,gfnormal07ac.com
@@ -17224,3 +17188,41 @@ DOMAIN-SUFFIX,ggwlxx.com
 DOMAIN-SUFFIX,ggwxmuye.com
 DOMAIN-SUFFIX,ggwzpf120.com
 DOMAIN-SUFFIX,ggxdsmzx.com
+DOMAIN-SUFFIX,ggxhx.com
+DOMAIN-SUFFIX,ggxiaolinmy.com
+DOMAIN-SUFFIX,ggxinzhitaimy.com
+DOMAIN-SUFFIX,ggxsjz.com
+DOMAIN-SUFFIX,ggxue.com
+DOMAIN-SUFFIX,ggxx.net
+DOMAIN-SUFFIX,ggy.net
+DOMAIN-SUFFIX,ggy775.com
+DOMAIN-SUFFIX,ggyouyu.com
+DOMAIN-SUFFIX,ggysfw.com
+DOMAIN-SUFFIX,ggyx666.com
+DOMAIN-SUFFIX,ggyy100.com
+DOMAIN-SUFFIX,ggzbbj.com
+DOMAIN-SUFFIX,ggzc.net
+DOMAIN-SUFFIX,ggzgc.com
+DOMAIN-SUFFIX,ggzha.com
+DOMAIN-SUFFIX,ggzhaf.com
+DOMAIN-SUFFIX,ggzs.me
+DOMAIN-SUFFIX,ggzuhao.com
+DOMAIN-SUFFIX,ggzx.net
+DOMAIN-SUFFIX,gh-fm.com
+DOMAIN-SUFFIX,gh-reagent.com
+DOMAIN-SUFFIX,gh-shipping.com
+DOMAIN-SUFFIX,gh8s.com
+DOMAIN-SUFFIX,ghatg.com
+DOMAIN-SUFFIX,ghboke.com
+DOMAIN-SUFFIX,ghbxrj.com
+DOMAIN-SUFFIX,ghc168.com
+DOMAIN-SUFFIX,ghcec.com
+DOMAIN-SUFFIX,ghcis.com
+DOMAIN-SUFFIX,ghcxzb.com
+DOMAIN-SUFFIX,ghddi.org
+DOMAIN-SUFFIX,ghdoor.com
+DOMAIN-SUFFIX,ghed119.com
+DOMAIN-SUFFIX,ghedu.com
+DOMAIN-SUFFIX,ghejdls.com
+DOMAIN-SUFFIX,ghgglobal.com
+DOMAIN-SUFFIX,ghglzx.com
