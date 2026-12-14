@@ -1,6 +1,6 @@
 # Group: 📥 下载服务 (download_pt)
-# Updated: 2026-12-13 08:24 UTC
-# Rules: 281 (group_total=281, raw=379, local_dup=92, cross_conflict=0, parent_shadow=6)
+# Updated: 2026-12-14 08:55 UTC
+# Rules: 284 (group_total=284, raw=384, local_dup=94, cross_conflict=0, parent_shadow=6)
 
 DOMAIN,0d.kebhana.mx
 DOMAIN,1337.abcvg.info
@@ -24,6 +24,7 @@ DOMAIN,chihaya.toss.li
 DOMAIN,data-bg.net
 DOMAIN,dht.bt251.com
 DOMAIN,discover.curiousfacts.blog
+DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,glotorrents.pw
@@ -150,6 +151,7 @@ DOMAIN,tracker.kitaujisub.site
 DOMAIN,tracker.kuroy.me
 DOMAIN,tracker.linkomanija.org
 DOMAIN,tracker.lintk.me
+DOMAIN,tracker.linvk.com
 DOMAIN,tracker.minglong.org
 DOMAIN,tracker.monikadesign.uk
 DOMAIN,tracker.moviesdb.top
@@ -208,6 +210,7 @@ DOMAIN,tracker1.520.jp
 DOMAIN,ttk2.nbaonlineservice.com
 DOMAIN,tycho.sytes.net
 DOMAIN,udp-tracker.shittyurl.org
+DOMAIN,udp.tracker.linvk.com
 DOMAIN,v2.iperson.xyz
 DOMAIN,www.wareztorrent.com
 DOMAIN,xtremewrestlingtorrents.net
