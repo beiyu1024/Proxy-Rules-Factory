@@ -1,6 +1,6 @@
 # Group: 🔎 谷歌服务 (google)
-# Updated: 2026-12-15 14:55 UTC
-# Rules: 657 (group_total=657, raw=1085, local_dup=102, cross_conflict=326, parent_shadow=0)
+# Updated: 2026-12-16 09:08 UTC
+# Rules: 658 (group_total=658, raw=1088, local_dup=102, cross_conflict=328, parent_shadow=0)
 
 DOMAIN,apps5.oingo.com
 DOMAIN,avail.googleflights.net
@@ -201,6 +201,7 @@ DOMAIN-SUFFIX,docs.new
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,episodic.com
 DOMAIN-SUFFIX,feedburner.com

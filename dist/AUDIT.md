@@ -1,9 +1,9 @@
 # Proxy-Rules-Factory 自动构建审计报告
 
-- **构建时间**：`2026-12-15 14:55:29 UTC`
-- **上游原始规则总量**：`135491` 条
-- **清洗后输出规则总量**：`121196` 条（零重复、零冲突、零死规则、零超限截断）
-- **自动清理统计**：组内冗余 `10580` 条 ｜ 跨组精确冲突 `3616` 条 ｜ 跨组父域遮蔽 `99` 条
+- **构建时间**：`2026-12-16 09:08:08 UTC`
+- **上游原始规则总量**：`135497` 条
+- **清洗后输出规则总量**：`121198` 条（零重复、零冲突、零死规则、零超限截断）
+- **自动清理统计**：组内冗余 `10581` 条 ｜ 跨组精确冲突 `3619` 条 ｜ 跨组父域遮蔽 `99` 条
 
 ## 各业务分组产出明细（按优先级从高到低）
 
@@ -17,11 +17,11 @@
 | 6 | 🛡️ 广告拦截 | `dist/rules/adblock.list` | 975 | 26.8 KB | 22 | 0 | 0 |
 | 7 | ⬆️ 苹果升级 | `dist/rules/apple_ota.list` | 78 | 2.8 KB | 0 | 0 | 0 |
 | 8 | 🤖 OpenAI | `dist/rules/ai_openai.list` | 45 | 1.5 KB | 18 | 0 | 0 |
-| 9 | 🤖 Gemini | `dist/rules/ai_gemini.list` | 57 | 2.2 KB | 0 | 0 | 0 |
-| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 153 | 4.4 KB | 263 | 79 | 7 |
+| 9 | 🤖 Gemini | `dist/rules/ai_gemini.list` | 58 | 2.2 KB | 0 | 0 | 0 |
+| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 152 | 4.4 KB | 265 | 80 | 7 |
 | 11 | 🤖 微软助手 | `dist/rules/ai_copilot.list` | 31 | 1.1 KB | 10 | 4 | 0 |
 | 12 | 📱 GV号服务 | `dist/rules/google_voice.list` | 4 | 0.3 KB | 0 | 0 | 0 |
-| 13 | 📹 油管视频 | `dist/rules/youtube.list` | 177 | 4.9 KB | 1 | 0 | 0 |
+| 13 | 📹 油管视频 | `dist/rules/youtube.list` | 178 | 4.9 KB | 1 | 0 | 0 |
 | 14 | 🎥 奈飞视频 | `dist/rules/netflix.list` | 1262 | 43.3 KB | 160 | 0 | 0 |
 | 15 | 🎬 国际流媒体 | `dist/rules/intl_media.list` | 378 | 11.4 KB | 4 | 1 | 1 |
 | 16 | 🎵 海外抖音 | `dist/rules/tiktok.list` | 39 | 1.4 KB | 1 | 0 | 0 |
@@ -33,14 +33,14 @@
 | 22 | 🍎 苹果直连 | `dist/rules/apple_cn.list` | 150 | 4.9 KB | 2 | 11 | 4 |
 | 23 | Ⓜ️ 微软直连 | `dist/rules/microsoft_cn.list` | 185 | 6.2 KB | 0 | 2 | 6 |
 | 24 | 💻 开发与学术 | `dist/rules/dev_scholar.list` | 1442 | 41.7 KB | 92 | 28 | 0 |
-| 25 | 🔎 谷歌服务 | `dist/rules/google.list` | 657 | 17.8 KB | 102 | 326 | 0 |
+| 25 | 🔎 谷歌服务 | `dist/rules/google.list` | 658 | 17.8 KB | 102 | 328 | 0 |
 | 26 | 🍎 苹果服务 | `dist/rules/apple.list` | 1390 | 43.5 KB | 88 | 195 | 0 |
 | 27 | Ⓜ️ 微软服务 | `dist/rules/microsoft.list` | 382 | 11.4 KB | 27 | 351 | 0 |
 | 28 | 📺 国内媒体 | `dist/rules/cn_media.list` | 1547 | 42.4 KB | 217 | 55 | 0 |
 | 29 | 🇨🇳 国内常用 | `dist/rules/cn_common.list` | 1149 | 31.4 KB | 257 | 11 | 0 |
 | 30 | 🎮 国内游戏 | `dist/rules/cn_games.list` | 36 | 1.3 KB | 19 | 1 | 0 |
 | 31 | 📶 网络测速 | `dist/rules/speedtest.list` | 19 | 0.7 KB | 0 | 0 | 1 |
-| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 284 | 7.6 KB | 95 | 0 | 6 |
+| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 284 | 7.6 KB | 94 | 0 | 6 |
 | 33 | 🧱 防火长城 | `dist/rules/gfw.list` | 4458 | 121.2 KB | 9044 | 545 | 28 |
 | 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 105781 | 2745.3 KB | 5 | 2007 | 46 |
 
