@@ -1,6 +1,6 @@
 # Group: 🤖 Claude & AI (ai_other)
-# Updated: 2026-12-17 01:18 UTC
-# Rules: 153 (group_total=153, raw=506, local_dup=265, cross_conflict=81, parent_shadow=7)
+# Updated: 2026-12-17 23:22 UTC
+# Rules: 153 (group_total=153, raw=508, local_dup=267, cross_conflict=81, parent_shadow=7)
 
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com

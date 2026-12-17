@@ -1,6 +1,6 @@
 # Group: 🧱 防火长城 (gfw)
-# Updated: 2026-12-17 01:18 UTC
-# Rules: 4458 (group_total=4458, raw=14075, local_dup=9044, cross_conflict=545, parent_shadow=28)
+# Updated: 2026-12-17 23:22 UTC
+# Rules: 4459 (group_total=4459, raw=14077, local_dup=9045, cross_conflict=545, parent_shadow=28)
 
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
@@ -2579,6 +2579,7 @@ DOMAIN-SUFFIX,mo.nightlife141.com
 DOMAIN-SUFFIX,mobile01.com
 DOMAIN-SUFFIX,mobilefacebook.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,moby.to
 DOMAIN-SUFFIX,mod.io
 DOMAIN-SUFFIX,modernchinastudies.org
