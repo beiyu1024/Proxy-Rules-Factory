@@ -1,20 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 2/7]
-# Updated: 2026-12-16 09:08 UTC
-# Rules: 17225 (group_total=105781, raw=107839, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-17 01:18 UTC
+# Rules: 17225 (group_total=105737, raw=107795, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
-DOMAIN-SUFFIX,cdoers.com
-DOMAIN-SUFFIX,cdp.djiservice.org
-DOMAIN-SUFFIX,cdpgroupltd.com
-DOMAIN-SUFFIX,cdqcnt.com
-DOMAIN-SUFFIX,cdqcp.com
-DOMAIN-SUFFIX,cdqcw.net
-DOMAIN-SUFFIX,cdqcxy.com
-DOMAIN-SUFFIX,cdqczx.com
-DOMAIN-SUFFIX,cdqmw.net
-DOMAIN-SUFFIX,cdqph.com
-DOMAIN-SUFFIX,cdqsng.com
-DOMAIN-SUFFIX,cdqss.com
-DOMAIN-SUFFIX,cdqszz.com
 DOMAIN-SUFFIX,cdqz.net
 DOMAIN-SUFFIX,cdrbs.net
 DOMAIN-SUFFIX,cdrcb.com
@@ -1270,7 +1257,6 @@ DOMAIN-SUFFIX,china-cmca.org
 DOMAIN-SUFFIX,china-cmd.org
 DOMAIN-SUFFIX,china-cnic.com
 DOMAIN-SUFFIX,china-co.com
-DOMAIN-SUFFIX,china-coc.org
 DOMAIN-SUFFIX,china-consulate.org
 DOMAIN-SUFFIX,china-core.com
 DOMAIN-SUFFIX,china-cotton.org
@@ -4917,7 +4903,6 @@ DOMAIN-SUFFIX,cootekos.com
 DOMAIN-SUFFIX,cootekservice.com
 DOMAIN-SUFFIX,coovee.com
 DOMAIN-SUFFIX,coovee.net
-DOMAIN-SUFFIX,coowor.com
 DOMAIN-SUFFIX,cooyun.com
 DOMAIN-SUFFIX,cop.cdnetworks.com
 DOMAIN-SUFFIX,copl.com.hk
@@ -6035,6 +6020,7 @@ DOMAIN-SUFFIX,csgjhzzx.com
 DOMAIN-SUFFIX,csgjjt.com
 DOMAIN-SUFFIX,csgkjt.com
 DOMAIN-SUFFIX,csgky.net
+DOMAIN-SUFFIX,csgo2.wiki
 DOMAIN-SUFFIX,csgocn.net
 DOMAIN-SUFFIX,csgongshui.com
 DOMAIN-SUFFIX,csgozbt.com
@@ -9400,7 +9386,6 @@ DOMAIN-SUFFIX,dnsbubu.com
 DOMAIN-SUFFIX,dnscdn004.com
 DOMAIN-SUFFIX,dnsce.com
 DOMAIN-SUFFIX,dnscnc.com
-DOMAIN-SUFFIX,dnscourse.xyz
 DOMAIN-SUFFIX,dnsdaquan.com
 DOMAIN-SUFFIX,dnsddos.com
 DOMAIN-SUFFIX,dnsdizhi.com
@@ -9570,7 +9555,6 @@ DOMAIN-SUFFIX,dogevideo.com
 DOMAIN-SUFFIX,dogfight360.com
 DOMAIN-SUFFIX,dogfuzhu.com
 DOMAIN-SUFFIX,doggygosubs.com
-DOMAIN-SUFFIX,doghun.com
 DOMAIN-SUFFIX,doglg.com
 DOMAIN-SUFFIX,doglobal.net
 DOMAIN-SUFFIX,dogmr.com
@@ -9602,7 +9586,6 @@ DOMAIN-SUFFIX,dolovely.net
 DOMAIN-SUFFIX,dolphin-browser.com
 DOMAIN-SUFFIX,dolphin-global.com
 DOMAIN-SUFFIX,dolphin.com
-DOMAIN-SUFFIX,dolphincube.com
 DOMAIN-SUFFIX,dolphinpaper.com
 DOMAIN-SUFFIX,dolphinphp.com
 DOMAIN-SUFFIX,dom-3d.net
@@ -13703,7 +13686,6 @@ DOMAIN-SUFFIX,feishuwx.net
 DOMAIN-SUFFIX,feishuzw.net
 DOMAIN-SUFFIX,feisiplus.com
 DOMAIN-SUFFIX,feistech.com
-DOMAIN-SUFFIX,feisu.com
 DOMAIN-SUFFIX,feisuwx.org
 DOMAIN-SUFFIX,feisuxs.com
 DOMAIN-SUFFIX,feitengsoft.com
@@ -15399,7 +15381,6 @@ DOMAIN-SUFFIX,fuyuan6.com
 DOMAIN-SUFFIX,fuyuehotels.com
 DOMAIN-SUFFIX,fuyuncc.com
 DOMAIN-SUFFIX,fuyunjiasu.com
-DOMAIN-SUFFIX,fuyuzhe.com
 DOMAIN-SUFFIX,fuz.cc
 DOMAIN-SUFFIX,fuzadu.com
 DOMAIN-SUFFIX,fuzamei.com
@@ -15921,7 +15902,6 @@ DOMAIN-SUFFIX,gankgames.com
 DOMAIN-SUFFIX,gankh5.com
 DOMAIN-SUFFIX,ganlj.com
 DOMAIN-SUFFIX,ganlongjt.com
-DOMAIN-SUFFIX,ganlv.net
 DOMAIN-SUFFIX,ganlvji.com
 DOMAIN-SUFFIX,ganniu.com
 DOMAIN-SUFFIX,ganode.org
@@ -17227,3 +17207,23 @@ DOMAIN-SUFFIX,ghpym.com
 DOMAIN-SUFFIX,ghrepower.com
 DOMAIN-SUFFIX,ghrlib.com
 DOMAIN-SUFFIX,ghs.net
+DOMAIN-SUFFIX,ghschool.com
+DOMAIN-SUFFIX,ghsd16888.com
+DOMAIN-SUFFIX,ghsense.com
+DOMAIN-SUFFIX,ghsmc.com
+DOMAIN-SUFFIX,ghsmpwalmart.com
+DOMAIN-SUFFIX,ght-china.com
+DOMAIN-SUFFIX,ght120.com
+DOMAIN-SUFFIX,ghtech.com
+DOMAIN-SUFFIX,ghtianshancn.com
+DOMAIN-SUFFIX,ghtt.net
+DOMAIN-SUFFIX,ghturbine.com
+DOMAIN-SUFFIX,ghtzgs.com
+DOMAIN-SUFFIX,ghwgame.com
+DOMAIN-SUFFIX,ghxi.com
+DOMAIN-SUFFIX,ghxsw.com
+DOMAIN-SUFFIX,ghyg.com
+DOMAIN-SUFFIX,ghyhjsw.com
+DOMAIN-SUFFIX,ghyl888.com
+DOMAIN-SUFFIX,ghzhushou.com
+DOMAIN-SUFFIX,ghzs.com

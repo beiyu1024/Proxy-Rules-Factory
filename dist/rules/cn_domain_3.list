@@ -1,27 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 3/7]
-# Updated: 2026-12-16 09:08 UTC
-# Rules: 17352 (group_total=105781, raw=107839, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-17 01:18 UTC
+# Rules: 17354 (group_total=105737, raw=107795, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
-DOMAIN-SUFFIX,ghschool.com
-DOMAIN-SUFFIX,ghsd16888.com
-DOMAIN-SUFFIX,ghsense.com
-DOMAIN-SUFFIX,ghsmc.com
-DOMAIN-SUFFIX,ghsmpwalmart.com
-DOMAIN-SUFFIX,ght-china.com
-DOMAIN-SUFFIX,ght120.com
-DOMAIN-SUFFIX,ghtech.com
-DOMAIN-SUFFIX,ghtianshancn.com
-DOMAIN-SUFFIX,ghtt.net
-DOMAIN-SUFFIX,ghturbine.com
-DOMAIN-SUFFIX,ghtzgs.com
-DOMAIN-SUFFIX,ghwgame.com
-DOMAIN-SUFFIX,ghxi.com
-DOMAIN-SUFFIX,ghxsw.com
-DOMAIN-SUFFIX,ghyg.com
-DOMAIN-SUFFIX,ghyhjsw.com
-DOMAIN-SUFFIX,ghyl888.com
-DOMAIN-SUFFIX,ghzhushou.com
-DOMAIN-SUFFIX,ghzs.com
 DOMAIN-SUFFIX,ghzs666.com
 DOMAIN-SUFFIX,giabbs.com
 DOMAIN-SUFFIX,giaimg.com
@@ -714,7 +694,6 @@ DOMAIN-SUFFIX,goldsunmachinery.com
 DOMAIN-SUFFIX,goldsupplier.com
 DOMAIN-SUFFIX,goldtianyan.com
 DOMAIN-SUFFIX,goldvole.com
-DOMAIN-SUFFIX,goldwaterhk.com
 DOMAIN-SUFFIX,goldwind.com
 DOMAIN-SUFFIX,golenpower.com
 DOMAIN-SUFFIX,golfvv.com
@@ -1633,7 +1612,6 @@ DOMAIN-SUFFIX,guanlixi.com
 DOMAIN-SUFFIX,guanliyun.com
 DOMAIN-SUFFIX,guanmeikj.com
 DOMAIN-SUFFIX,guannews.com
-DOMAIN-SUFFIX,guanngxu.com
 DOMAIN-SUFFIX,guanpark.com
 DOMAIN-SUFFIX,guanpindiaosu.com
 DOMAIN-SUFFIX,guanquanapp.com
@@ -2010,7 +1988,6 @@ DOMAIN-SUFFIX,gusiwen.com
 DOMAIN-SUFFIX,gusspro.com
 DOMAIN-SUFFIX,gusucaishui.com
 DOMAIN-SUFFIX,gusuwang.com
-DOMAIN-SUFFIX,guteke.com
 DOMAIN-SUFFIX,gutlighting.com
 DOMAIN-SUFFIX,gutou.com
 DOMAIN-SUFFIX,gutousoft.com
@@ -2565,7 +2542,6 @@ DOMAIN-SUFFIX,gxheguan.com
 DOMAIN-SUFFIX,gxhengda.com
 DOMAIN-SUFFIX,gxheyumaoyi.com
 DOMAIN-SUFFIX,gxhezhixin.com
-DOMAIN-SUFFIX,gxhfba.com
 DOMAIN-SUFFIX,gxhfdqsb.com
 DOMAIN-SUFFIX,gxhfyy.com
 DOMAIN-SUFFIX,gxhg.net
@@ -3172,7 +3148,6 @@ DOMAIN-SUFFIX,gxqzrm.com
 DOMAIN-SUFFIX,gxqztv.com
 DOMAIN-SUFFIX,gxqztz.net
 DOMAIN-SUFFIX,gxqzxw.com
-DOMAIN-SUFFIX,gxqzxyd.com
 DOMAIN-SUFFIX,gxqzyz.com
 DOMAIN-SUFFIX,gxqzzy.com
 DOMAIN-SUFFIX,gxrasafety.com
@@ -4476,7 +4451,6 @@ DOMAIN-SUFFIX,h5gamecdn.club
 DOMAIN-SUFFIX,h5gd.com
 DOMAIN-SUFFIX,h5gdsvip.com
 DOMAIN-SUFFIX,h5gdvip.com
-DOMAIN-SUFFIX,h5in.net
 DOMAIN-SUFFIX,h5jun.com
 DOMAIN-SUFFIX,h5king.com
 DOMAIN-SUFFIX,h5kuai.com
@@ -8372,6 +8346,7 @@ DOMAIN-SUFFIX,hopebook.net
 DOMAIN-SUFFIX,hopechart.com
 DOMAIN-SUFFIX,hopecool.com
 DOMAIN-SUFFIX,hopeda.com
+DOMAIN-SUFFIX,hopegoo.com
 DOMAIN-SUFFIX,hopegoocdn.com
 DOMAIN-SUFFIX,hopemedinc.com
 DOMAIN-SUFFIX,hopenoah.com
@@ -9049,7 +9024,6 @@ DOMAIN-SUFFIX,huabokeji.com
 DOMAIN-SUFFIX,huabot.com
 DOMAIN-SUFFIX,huacai-tech.com
 DOMAIN-SUFFIX,huacai.com
-DOMAIN-SUFFIX,huacaihuayi.com
 DOMAIN-SUFFIX,huacaijia.com
 DOMAIN-SUFFIX,huacaole.com
 DOMAIN-SUFFIX,huacemedia.com
@@ -9578,7 +9552,6 @@ DOMAIN-SUFFIX,hubeiyanjiusheng.com
 DOMAIN-SUFFIX,hubeiyongtai.com
 DOMAIN-SUFFIX,hubeizhengao.com
 DOMAIN-SUFFIX,hubiao168.com
-DOMAIN-SUFFIX,hubiazhi.com
 DOMAIN-SUFFIX,hubing.online
 DOMAIN-SUFFIX,hubpd.com
 DOMAIN-SUFFIX,hubsound.com
@@ -10310,7 +10283,6 @@ DOMAIN-SUFFIX,hxkq.org
 DOMAIN-SUFFIX,hxkqyxzz.net
 DOMAIN-SUFFIX,hxl88.com
 DOMAIN-SUFFIX,hxland.com
-DOMAIN-SUFFIX,hxlbc.com
 DOMAIN-SUFFIX,hxlbd.com
 DOMAIN-SUFFIX,hxledu.com
 DOMAIN-SUFFIX,hxlhjt.com
@@ -13708,7 +13680,6 @@ DOMAIN-SUFFIX,ixianlai.com
 DOMAIN-SUFFIX,ixiaochengxu.cc
 DOMAIN-SUFFIX,ixiaoma.com
 DOMAIN-SUFFIX,ixiatxt.com
-DOMAIN-SUFFIX,ixilou.com
 DOMAIN-SUFFIX,iximo.com
 DOMAIN-SUFFIX,ixingfei.com
 DOMAIN-SUFFIX,ixinglu.com
@@ -14896,7 +14867,6 @@ DOMAIN-SUFFIX,jiayinglive.com
 DOMAIN-SUFFIX,jiayougo.com
 DOMAIN-SUFFIX,jiayoujsq.com
 DOMAIN-SUFFIX,jiayouxueba.com
-DOMAIN-SUFFIX,jiayouzhandian.com
 DOMAIN-SUFFIX,jiayu.net
 DOMAIN-SUFFIX,jiayu.yoga
 DOMAIN-SUFFIX,jiayuan-ev.com
@@ -17354,3 +17324,35 @@ DOMAIN-SUFFIX,jtjyfw.net
 DOMAIN-SUFFIX,jtkjbike.com
 DOMAIN-SUFFIX,jtktkj.com
 DOMAIN-SUFFIX,jtlculture.com
+DOMAIN-SUFFIX,jtlfans.com
+DOMAIN-SUFFIX,jtlw.com
+DOMAIN-SUFFIX,jtlzj.net
+DOMAIN-SUFFIX,jtlzx.com
+DOMAIN-SUFFIX,jtm-food.com
+DOMAIN-SUFFIX,jtmedical.com
+DOMAIN-SUFFIX,jtn.com
+DOMAIN-SUFFIX,jtnsh.com
+DOMAIN-SUFFIX,jto8.com
+DOMAIN-SUFFIX,jtp123.com
+DOMAIN-SUFFIX,jtpipeline.com
+DOMAIN-SUFFIX,jtrauto.com
+DOMAIN-SUFFIX,jtrobots.com
+DOMAIN-SUFFIX,jtso.net
+DOMAIN-SUFFIX,jtsp98.com
+DOMAIN-SUFFIX,jtti.cc
+DOMAIN-SUFFIX,jttv.net
+DOMAIN-SUFFIX,jttzsy.com
+DOMAIN-SUFFIX,jtv123.com
+DOMAIN-SUFFIX,jtwmall.com
+DOMAIN-SUFFIX,jtxa.net
+DOMAIN-SUFFIX,jtxmtxy.com
+DOMAIN-SUFFIX,jtyjy.com
+DOMAIN-SUFFIX,jtystz.com
+DOMAIN-SUFFIX,jtyxh.com
+DOMAIN-SUFFIX,jtzjedu.com
+DOMAIN-SUFFIX,jtzyjt.com
+DOMAIN-SUFFIX,ju1212.com
+DOMAIN-SUFFIX,ju33.com
+DOMAIN-SUFFIX,ju51.com
+DOMAIN-SUFFIX,ju53.com
+DOMAIN-SUFFIX,ju8811.com

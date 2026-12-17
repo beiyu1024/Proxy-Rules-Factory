@@ -1,51 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 7/7]
-# Updated: 2026-12-16 09:08 UTC
-# Rules: 1840 (group_total=105781, raw=107839, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-17 01:18 UTC
+# Rules: 1794 (group_total=105737, raw=107795, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
-DOMAIN-SUFFIX,zjhuazhe.com
-DOMAIN-SUFFIX,zjhuba.com
-DOMAIN-SUFFIX,zjhui.net
-DOMAIN-SUFFIX,zjhwgroup.com
-DOMAIN-SUFFIX,zjhx520.com
-DOMAIN-SUFFIX,zjhxgf.com
-DOMAIN-SUFFIX,zjhyrcb.com
-DOMAIN-SUFFIX,zjhzgy.com
-DOMAIN-SUFFIX,zjhzjt.com
-DOMAIN-SUFFIX,zjhzjtjt.com
-DOMAIN-SUFFIX,zjhzkq.com
-DOMAIN-SUFFIX,zjhzxc.com
-DOMAIN-SUFFIX,zji.net
-DOMAIN-SUFFIX,zjian.net
-DOMAIN-SUFFIX,zjibao.com
-DOMAIN-SUFFIX,zjiec.com
-DOMAIN-SUFFIX,zjiecode.com
-DOMAIN-SUFFIX,zjiekai.com
-DOMAIN-SUFFIX,zjiii.org
-DOMAIN-SUFFIX,zjiis.com
-DOMAIN-SUFFIX,zjim.org
-DOMAIN-SUFFIX,zjimc.com
-DOMAIN-SUFFIX,zjipc.com
-DOMAIN-SUFFIX,zjitc.net
-DOMAIN-SUFFIX,zjivy.com
-DOMAIN-SUFFIX,zjj-holiday.com
-DOMAIN-SUFFIX,zjjaxx.com
-DOMAIN-SUFFIX,zjjcbdt.com
-DOMAIN-SUFFIX,zjjd.org
-DOMAIN-SUFFIX,zjjedu.com
-DOMAIN-SUFFIX,zjjfl.com
-DOMAIN-SUFFIX,zjjfpharm.com
-DOMAIN-SUFFIX,zjjgy.com
-DOMAIN-SUFFIX,zjjgzdh.com
-DOMAIN-SUFFIX,zjjh.com
-DOMAIN-SUFFIX,zjjianhong.com
-DOMAIN-SUFFIX,zjjiaoke.com
-DOMAIN-SUFFIX,zjjinuo.com
-DOMAIN-SUFFIX,zjjinzi.com
-DOMAIN-SUFFIX,zjjizhi.com
-DOMAIN-SUFFIX,zjjjtec.com
-DOMAIN-SUFFIX,zjjky.com
-DOMAIN-SUFFIX,zjjm.net
-DOMAIN-SUFFIX,zjjn.com
 DOMAIN-SUFFIX,zjjnzyjx.com
 DOMAIN-SUFFIX,zjjr.com
 DOMAIN-SUFFIX,zjjrh.com
@@ -993,7 +949,6 @@ DOMAIN-SUFFIX,zssl.net
 DOMAIN-SUFFIX,zssmk.net
 DOMAIN-SUFFIX,zssph.com
 DOMAIN-SUFFIX,zsswjt.com
-DOMAIN-SUFFIX,zssxyy.com
 DOMAIN-SUFFIX,zsszsh.com
 DOMAIN-SUFFIX,zsszyy.com
 DOMAIN-SUFFIX,zstack.io
@@ -1294,7 +1249,6 @@ DOMAIN-SUFFIX,zushouji.com
 DOMAIN-SUFFIX,zushoushou.com
 DOMAIN-SUFFIX,zuszw.com
 DOMAIN-SUFFIX,zutingwan.com
-DOMAIN-SUFFIX,zuulee.com
 DOMAIN-SUFFIX,zuwuzhuyi.com
 DOMAIN-SUFFIX,zuxiaoqi.com
 DOMAIN-SUFFIX,zuxiaoyi.com

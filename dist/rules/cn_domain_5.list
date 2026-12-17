@@ -1,42 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 5/7]
-# Updated: 2026-12-16 09:08 UTC
-# Rules: 17074 (group_total=105781, raw=107839, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-17 01:18 UTC
+# Rules: 17074 (group_total=105737, raw=107795, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
-DOMAIN-SUFFIX,qh-cdn.com
-DOMAIN-SUFFIX,qh-dl.com
-DOMAIN-SUFFIX,qh-hospital.org
-DOMAIN-SUFFIX,qh-lb.com
-DOMAIN-SUFFIX,qh24.com
-DOMAIN-SUFFIX,qh4321.com
-DOMAIN-SUFFIX,qh6bc.com
-DOMAIN-SUFFIX,qh7ptb6mc.com
-DOMAIN-SUFFIX,qhangyun.com
-DOMAIN-SUFFIX,qhass.org
-DOMAIN-SUFFIX,qhball.com
-DOMAIN-SUFFIX,qhbtv.com
-DOMAIN-SUFFIX,qhcby.com
-DOMAIN-SUFFIX,qhcdn.com
-DOMAIN-SUFFIX,qhch520.com
-DOMAIN-SUFFIX,qhchcb.com
-DOMAIN-SUFFIX,qhclass.com
-DOMAIN-SUFFIX,qhcro.com
-DOMAIN-SUFFIX,qhcswhh.com
-DOMAIN-SUFFIX,qhd-marathon.com
-DOMAIN-SUFFIX,qhd.net
-DOMAIN-SUFFIX,qhdast.com
-DOMAIN-SUFFIX,qhdatongnews.com
-DOMAIN-SUFFIX,qhdcm.com
-DOMAIN-SUFFIX,qhderwei.com
-DOMAIN-SUFFIX,qhdgjj.com
-DOMAIN-SUFFIX,qhdjgyy.com
-DOMAIN-SUFFIX,qhdlcdn.com
-DOMAIN-SUFFIX,qhdnews.com
-DOMAIN-SUFFIX,qhdnxgyy.com
-DOMAIN-SUFFIX,qhdren.com
-DOMAIN-SUFFIX,qhduhu.com
-DOMAIN-SUFFIX,qhdvtc.com
-DOMAIN-SUFFIX,qhdxw.com
-DOMAIN-SUFFIX,qhdzyy.com
 DOMAIN-SUFFIX,qhea.com
 DOMAIN-SUFFIX,qhee-ma.com
 DOMAIN-SUFFIX,qhee.com
@@ -771,7 +736,6 @@ DOMAIN-SUFFIX,qiremanhua.com
 DOMAIN-SUFFIX,qirui.com
 DOMAIN-SUFFIX,qiruikeji2019.com
 DOMAIN-SUFFIX,qisankeji.com
-DOMAIN-SUFFIX,qisaoba.com
 DOMAIN-SUFFIX,qishenghuo.com
 DOMAIN-SUFFIX,qishiruye.com
 DOMAIN-SUFFIX,qishixitong.com
@@ -2207,7 +2171,6 @@ DOMAIN-SUFFIX,qzzpw.net
 DOMAIN-SUFFIX,qzzres.com
 DOMAIN-SUFFIX,qzzyyy.com
 DOMAIN-SUFFIX,r-china.net
-DOMAIN-SUFFIX,r-tms.net
 DOMAIN-SUFFIX,r.biz
 DOMAIN-SUFFIX,r11cc.com
 DOMAIN-SUFFIX,r12345.com
@@ -4146,7 +4109,6 @@ DOMAIN-SUFFIX,sankengriji.com
 DOMAIN-SUFFIX,sanki-e.com
 DOMAIN-SUFFIX,sanki-suzhou.com
 DOMAIN-SUFFIX,sankki.com
-DOMAIN-SUFFIX,sankton.com
 DOMAIN-SUFFIX,sankumao.com
 DOMAIN-SUFFIX,sanlan123.com
 DOMAIN-SUFFIX,sanlei.net
@@ -17076,3 +17038,41 @@ DOMAIN-SUFFIX,up135.com
 DOMAIN-SUFFIX,up360.com
 DOMAIN-SUFFIX,up368.com
 DOMAIN-SUFFIX,up37.com
+DOMAIN-SUFFIX,up4dev.com
+DOMAIN-SUFFIX,up62.org
+DOMAIN-SUFFIX,up71.com
+DOMAIN-SUFFIX,upai.com
+DOMAIN-SUFFIX,upaidui.com
+DOMAIN-SUFFIX,upaiyun.com
+DOMAIN-SUFFIX,upanboot.com
+DOMAIN-SUFFIX,upanok.com
+DOMAIN-SUFFIX,upanshadu.com
+DOMAIN-SUFFIX,upantool.com
+DOMAIN-SUFFIX,upashance.com
+DOMAIN-SUFFIX,upbz.net
+DOMAIN-SUFFIX,upcave.com
+DOMAIN-SUFFIX,upcd.org
+DOMAIN-SUFFIX,upcdn.net
+DOMAIN-SUFFIX,upchina.com
+DOMAIN-SUFFIX,upchinapro.com
+DOMAIN-SUFFIX,upchinaproduct.com
+DOMAIN-SUFFIX,upcv.tech
+DOMAIN-SUFFIX,upd.kaspersky.com
+DOMAIN-SUFFIX,update8.com
+DOMAIN-SUFFIX,updeals.com
+DOMAIN-SUFFIX,updf.com
+DOMAIN-SUFFIX,updownstream.xyz
+DOMAIN-SUFFIX,updrv.com
+DOMAIN-SUFFIX,upe.net
+DOMAIN-SUFFIX,upecp.com
+DOMAIN-SUFFIX,upengyou.com
+DOMAIN-SUFFIX,upengyou.net
+DOMAIN-SUFFIX,upesn.com
+DOMAIN-SUFFIX,upetmart.com
+DOMAIN-SUFFIX,upfos.com
+DOMAIN-SUFFIX,uphicoo.com
+DOMAIN-SUFFIX,upho2015.com
+DOMAIN-SUFFIX,uphong.com
+DOMAIN-SUFFIX,upimgku.com
+DOMAIN-SUFFIX,upimgt.com
+DOMAIN-SUFFIX,upin.com

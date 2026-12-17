@@ -1,6 +1,6 @@
 # Group: 🤖 OpenAI (ai_openai)
-# Updated: 2026-12-16 09:08 UTC
-# Rules: 45 (group_total=45, raw=63, local_dup=18, cross_conflict=0, parent_shadow=0)
+# Updated: 2026-12-17 01:18 UTC
+# Rules: 46 (group_total=46, raw=64, local_dup=18, cross_conflict=0, parent_shadow=0)
 
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,openai-api.arkoselabs.com
@@ -36,6 +36,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,segment.io
