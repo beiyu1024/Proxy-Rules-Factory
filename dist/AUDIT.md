@@ -1,9 +1,9 @@
 # Proxy-Rules-Factory 自动构建审计报告
 
-- **构建时间**：`2026-12-17 23:22:38 UTC`
-- **上游原始规则总量**：`135462` 条
-- **清洗后输出规则总量**：`121159` 条（零重复、零冲突、零死规则、零超限截断）
-- **自动清理统计**：组内冗余 `10584` 条 ｜ 跨组精确冲突 `3620` 条 ｜ 跨组父域遮蔽 `99` 条
+- **构建时间**：`2026-12-18 23:23:22 UTC`
+- **上游原始规则总量**：`135561` 条
+- **清洗后输出规则总量**：`121250` 条（零重复、零冲突、零死规则、零超限截断）
+- **自动清理统计**：组内冗余 `10592` 条 ｜ 跨组精确冲突 `3620` 条 ｜ 跨组父域遮蔽 `99` 条
 
 ## 各业务分组产出明细（按优先级从高到低）
 
@@ -34,15 +34,15 @@
 | 23 | Ⓜ️ 微软直连 | `dist/rules/microsoft_cn.list` | 185 | 6.2 KB | 0 | 2 | 6 |
 | 24 | 💻 开发与学术 | `dist/rules/dev_scholar.list` | 1442 | 41.7 KB | 92 | 28 | 0 |
 | 25 | 🔎 谷歌服务 | `dist/rules/google.list` | 658 | 17.8 KB | 102 | 328 | 0 |
-| 26 | 🍎 苹果服务 | `dist/rules/apple.list` | 1390 | 43.5 KB | 88 | 195 | 0 |
+| 26 | 🍎 苹果服务 | `dist/rules/apple.list` | 1390 | 43.5 KB | 90 | 195 | 0 |
 | 27 | Ⓜ️ 微软服务 | `dist/rules/microsoft.list` | 382 | 11.4 KB | 27 | 351 | 0 |
 | 28 | 📺 国内媒体 | `dist/rules/cn_media.list` | 1547 | 42.4 KB | 217 | 55 | 0 |
 | 29 | 🇨🇳 国内常用 | `dist/rules/cn_common.list` | 1149 | 31.4 KB | 257 | 11 | 0 |
 | 30 | 🎮 国内游戏 | `dist/rules/cn_games.list` | 36 | 1.3 KB | 19 | 1 | 0 |
 | 31 | 📶 网络测速 | `dist/rules/speedtest.list` | 19 | 0.7 KB | 0 | 0 | 1 |
-| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 286 | 7.6 KB | 94 | 0 | 6 |
-| 33 | 🧱 防火长城 | `dist/rules/gfw.list` | 4459 | 121.3 KB | 9045 | 545 | 28 |
-| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 105737 | 2744.2 KB | 5 | 2007 | 46 |
+| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 285 | 7.6 KB | 96 | 0 | 6 |
+| 33 | 🧱 防火长城 | `dist/rules/gfw.list` | 4462 | 121.3 KB | 9049 | 545 | 28 |
+| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 105826 | 2746.5 KB | 5 | 2007 | 46 |
 
 ## 跨组父域遮蔽自动清理样本（前 25 条）
 
