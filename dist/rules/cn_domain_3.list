@@ -1,34 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 3/7]
-# Updated: 2026-12-19 22:48 UTC
-# Rules: 17352 (group_total=105826, raw=107884, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-20 23:07 UTC
+# Rules: 17354 (group_total=105761, raw=107818, local_dup=5, cross_conflict=2006, parent_shadow=46)
 
-DOMAIN-SUFFIX,ghostwin7win8.com
-DOMAIN-SUFFIX,ghostxp2.com
-DOMAIN-SUFFIX,ghostxpsp3.net
-DOMAIN-SUFFIX,ghostxx.com
-DOMAIN-SUFFIX,ghoxz.com
-DOMAIN-SUFFIX,ghparking.com
-DOMAIN-SUFFIX,ghpepower.com
-DOMAIN-SUFFIX,ghpym.com
-DOMAIN-SUFFIX,ghrepower.com
-DOMAIN-SUFFIX,ghrlib.com
-DOMAIN-SUFFIX,ghs.net
-DOMAIN-SUFFIX,ghschool.com
-DOMAIN-SUFFIX,ghsd16888.com
-DOMAIN-SUFFIX,ghsense.com
-DOMAIN-SUFFIX,ghsmc.com
-DOMAIN-SUFFIX,ghsmpwalmart.com
-DOMAIN-SUFFIX,ght-china.com
-DOMAIN-SUFFIX,ght120.com
-DOMAIN-SUFFIX,ghtech.com
-DOMAIN-SUFFIX,ghtianshancn.com
-DOMAIN-SUFFIX,ghtt.net
-DOMAIN-SUFFIX,ghturbine.com
-DOMAIN-SUFFIX,ghtzgs.com
-DOMAIN-SUFFIX,ghwgame.com
-DOMAIN-SUFFIX,ghxi.com
-DOMAIN-SUFFIX,ghxsw.com
-DOMAIN-SUFFIX,ghyg.com
 DOMAIN-SUFFIX,ghyhjsw.com
 DOMAIN-SUFFIX,ghyl888.com
 DOMAIN-SUFFIX,ghzhushou.com
@@ -1234,7 +1207,6 @@ DOMAIN-SUFFIX,grouphx.com
 DOMAIN-SUFFIX,groupjh.com
 DOMAIN-SUFFIX,groupjx.com
 DOMAIN-SUFFIX,grouplus.com
-DOMAIN-SUFFIX,groupshenxi.com
 DOMAIN-SUFFIX,growatt.com
 DOMAIN-SUFFIX,growful.com
 DOMAIN-SUFFIX,growingio.com
@@ -4858,7 +4830,6 @@ DOMAIN-SUFFIX,hallofix.com
 DOMAIN-SUFFIX,halobear.com
 DOMAIN-SUFFIX,halomobi.com
 DOMAIN-SUFFIX,halopepper.com
-DOMAIN-SUFFIX,halsplastics.com
 DOMAIN-SUFFIX,haluan2u.com
 DOMAIN-SUFFIX,haluoha.com
 DOMAIN-SUFFIX,haluolinks.com
@@ -5096,7 +5067,6 @@ DOMAIN-SUFFIX,hao245.com
 DOMAIN-SUFFIX,hao251.com
 DOMAIN-SUFFIX,hao268.com
 DOMAIN-SUFFIX,hao315.com
-DOMAIN-SUFFIX,hao353.com
 DOMAIN-SUFFIX,hao360.com
 DOMAIN-SUFFIX,hao3gp.com
 DOMAIN-SUFFIX,hao5.net
@@ -5108,7 +5078,6 @@ DOMAIN-SUFFIX,hao695.com
 DOMAIN-SUFFIX,hao7188.com
 DOMAIN-SUFFIX,hao76.com
 DOMAIN-SUFFIX,hao774.com
-DOMAIN-SUFFIX,haoad.org
 DOMAIN-SUFFIX,haoamc.com
 DOMAIN-SUFFIX,haoappa.com
 DOMAIN-SUFFIX,haoayi.xyz
@@ -5248,7 +5217,6 @@ DOMAIN-SUFFIX,haomaitong.com
 DOMAIN-SUFFIX,haomaizhizao.com
 DOMAIN-SUFFIX,haomaku.com
 DOMAIN-SUFFIX,haomei-alu.com
-DOMAIN-SUFFIX,haomenke.com
 DOMAIN-SUFFIX,haomifi.com
 DOMAIN-SUFFIX,haomingguan.com
 DOMAIN-SUFFIX,haomo-tech.com
@@ -5282,7 +5250,6 @@ DOMAIN-SUFFIX,haosf.com
 DOMAIN-SUFFIX,haosf.net
 DOMAIN-SUFFIX,haoshangqi.com
 DOMAIN-SUFFIX,haoshanxi.com
-DOMAIN-SUFFIX,haosheng168.com
 DOMAIN-SUFFIX,haoshengmall.com
 DOMAIN-SUFFIX,haoshengyin.org
 DOMAIN-SUFFIX,haoshenqi.com
@@ -6690,7 +6657,6 @@ DOMAIN-SUFFIX,heydayinfo.com
 DOMAIN-SUFFIX,heygears.com
 DOMAIN-SUFFIX,heyi.com
 DOMAIN-SUFFIX,heyiguoyuan.com
-DOMAIN-SUFFIX,heyimiao.com
 DOMAIN-SUFFIX,heyingcn.com
 DOMAIN-SUFFIX,heyingedu.com
 DOMAIN-SUFFIX,heyinshiliu.com
@@ -8473,6 +8439,7 @@ DOMAIN-SUFFIX,hotent.xyz
 DOMAIN-SUFFIX,hotgamehl.com
 DOMAIN-SUFFIX,hotgopark.com
 DOMAIN-SUFFIX,hotiis.com
+DOMAIN-SUFFIX,hotjk007.asia
 DOMAIN-SUFFIX,hotkidclub.com
 DOMAIN-SUFFIX,hotking.com
 DOMAIN-SUFFIX,hotlcd.com
@@ -11785,7 +11752,6 @@ DOMAIN-SUFFIX,ieeod0.com
 DOMAIN-SUFFIX,ieepa.org
 DOMAIN-SUFFIX,ieevchina.com
 DOMAIN-SUFFIX,iefang.com
-DOMAIN-SUFFIX,iefans.net
 DOMAIN-SUFFIX,ieforever.com
 DOMAIN-SUFFIX,iegcom.com
 DOMAIN-SUFFIX,iegourl.com
@@ -14740,7 +14706,6 @@ DOMAIN-SUFFIX,jianpaimeiye.com
 DOMAIN-SUFFIX,jianpeicn.com
 DOMAIN-SUFFIX,jianpian.info
 DOMAIN-SUFFIX,jianpu.net
-DOMAIN-SUFFIX,jianpu6.com
 DOMAIN-SUFFIX,jianpu8.com
 DOMAIN-SUFFIX,jianpu99.net
 DOMAIN-SUFFIX,jianq.com
@@ -15716,7 +15681,6 @@ DOMAIN-SUFFIX,jita5.com
 DOMAIN-SUFFIX,jitaba.net
 DOMAIN-SUFFIX,jitabang.com
 DOMAIN-SUFFIX,jitadaren.com
-DOMAIN-SUFFIX,jitadog.com
 DOMAIN-SUFFIX,jitailian.com
 DOMAIN-SUFFIX,jitaivalve.com
 DOMAIN-SUFFIX,jitangcn.com
@@ -16568,7 +16532,6 @@ DOMAIN-SUFFIX,joyhc.com
 DOMAIN-SUFFIX,joyi.com
 DOMAIN-SUFFIX,joyinchem.com
 DOMAIN-SUFFIX,joying.com
-DOMAIN-SUFFIX,joyingbox.com
 DOMAIN-SUFFIX,joyingtrip.com
 DOMAIN-SUFFIX,joyinpharma.com
 DOMAIN-SUFFIX,joyintour.com
@@ -17014,7 +16977,6 @@ DOMAIN-SUFFIX,jskpcg.org
 DOMAIN-SUFFIX,jskuajing.com
 DOMAIN-SUFFIX,jskunquan.com
 DOMAIN-SUFFIX,jskwt.com
-DOMAIN-SUFFIX,jskxjl.com
 DOMAIN-SUFFIX,jslcjt.com
 DOMAIN-SUFFIX,jsldweb.com
 DOMAIN-SUFFIX,jsldxcl.com
@@ -17354,3 +17316,43 @@ DOMAIN-SUFFIX,jtjms-eg.com
 DOMAIN-SUFFIX,jtjms-mx.com
 DOMAIN-SUFFIX,jtjms-sa.com
 DOMAIN-SUFFIX,jtjob.net
+DOMAIN-SUFFIX,jtjr99.com
+DOMAIN-SUFFIX,jtjt.info
+DOMAIN-SUFFIX,jtjyfw.net
+DOMAIN-SUFFIX,jtkjbike.com
+DOMAIN-SUFFIX,jtktkj.com
+DOMAIN-SUFFIX,jtlculture.com
+DOMAIN-SUFFIX,jtlfans.com
+DOMAIN-SUFFIX,jtlw.com
+DOMAIN-SUFFIX,jtlzj.net
+DOMAIN-SUFFIX,jtlzx.com
+DOMAIN-SUFFIX,jtm-food.com
+DOMAIN-SUFFIX,jtmedical.com
+DOMAIN-SUFFIX,jtn.com
+DOMAIN-SUFFIX,jtnsh.com
+DOMAIN-SUFFIX,jto8.com
+DOMAIN-SUFFIX,jtp123.com
+DOMAIN-SUFFIX,jtpipeline.com
+DOMAIN-SUFFIX,jtrauto.com
+DOMAIN-SUFFIX,jtrobots.com
+DOMAIN-SUFFIX,jtso.net
+DOMAIN-SUFFIX,jtsp98.com
+DOMAIN-SUFFIX,jtti.cc
+DOMAIN-SUFFIX,jttv.net
+DOMAIN-SUFFIX,jttzsy.com
+DOMAIN-SUFFIX,jtv123.com
+DOMAIN-SUFFIX,jtwmall.com
+DOMAIN-SUFFIX,jtxa.net
+DOMAIN-SUFFIX,jtxmtxy.com
+DOMAIN-SUFFIX,jtyjy.com
+DOMAIN-SUFFIX,jtystz.com
+DOMAIN-SUFFIX,jtyxh.com
+DOMAIN-SUFFIX,jtzjedu.com
+DOMAIN-SUFFIX,jtzyjt.com
+DOMAIN-SUFFIX,ju1212.com
+DOMAIN-SUFFIX,ju33.com
+DOMAIN-SUFFIX,ju51.com
+DOMAIN-SUFFIX,ju53.com
+DOMAIN-SUFFIX,ju8811.com
+DOMAIN-SUFFIX,ju8856.com
+DOMAIN-SUFFIX,juaiyou.com

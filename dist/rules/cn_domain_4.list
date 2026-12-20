@@ -1,47 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 4/7]
-# Updated: 2026-12-19 22:48 UTC
-# Rules: 17342 (group_total=105826, raw=107884, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-20 23:07 UTC
+# Rules: 17343 (group_total=105761, raw=107818, local_dup=5, cross_conflict=2006, parent_shadow=46)
 
-DOMAIN-SUFFIX,jtjr99.com
-DOMAIN-SUFFIX,jtjt.info
-DOMAIN-SUFFIX,jtjyfw.net
-DOMAIN-SUFFIX,jtkjbike.com
-DOMAIN-SUFFIX,jtktkj.com
-DOMAIN-SUFFIX,jtlculture.com
-DOMAIN-SUFFIX,jtlfans.com
-DOMAIN-SUFFIX,jtlw.com
-DOMAIN-SUFFIX,jtlzj.net
-DOMAIN-SUFFIX,jtlzx.com
-DOMAIN-SUFFIX,jtm-food.com
-DOMAIN-SUFFIX,jtmedical.com
-DOMAIN-SUFFIX,jtn.com
-DOMAIN-SUFFIX,jtnsh.com
-DOMAIN-SUFFIX,jto8.com
-DOMAIN-SUFFIX,jtp123.com
-DOMAIN-SUFFIX,jtpipeline.com
-DOMAIN-SUFFIX,jtrauto.com
-DOMAIN-SUFFIX,jtrobots.com
-DOMAIN-SUFFIX,jtso.net
-DOMAIN-SUFFIX,jtsp98.com
-DOMAIN-SUFFIX,jtti.cc
-DOMAIN-SUFFIX,jttv.net
-DOMAIN-SUFFIX,jttzsy.com
-DOMAIN-SUFFIX,jtv123.com
-DOMAIN-SUFFIX,jtwmall.com
-DOMAIN-SUFFIX,jtxa.net
-DOMAIN-SUFFIX,jtxmtxy.com
-DOMAIN-SUFFIX,jtyjy.com
-DOMAIN-SUFFIX,jtystz.com
-DOMAIN-SUFFIX,jtyxh.com
-DOMAIN-SUFFIX,jtzjedu.com
-DOMAIN-SUFFIX,jtzyjt.com
-DOMAIN-SUFFIX,ju1212.com
-DOMAIN-SUFFIX,ju33.com
-DOMAIN-SUFFIX,ju51.com
-DOMAIN-SUFFIX,ju53.com
-DOMAIN-SUFFIX,ju8811.com
-DOMAIN-SUFFIX,ju8856.com
-DOMAIN-SUFFIX,juaiyou.com
 DOMAIN-SUFFIX,juandou.com
 DOMAIN-SUFFIX,juangua.com
 DOMAIN-SUFFIX,juantui.com
@@ -1277,7 +1237,6 @@ DOMAIN-SUFFIX,kanyixue.com
 DOMAIN-SUFFIX,kanyouxi.com
 DOMAIN-SUFFIX,kanyouxi.tv
 DOMAIN-SUFFIX,kanyun.com
-DOMAIN-SUFFIX,kanzhekou.com
 DOMAIN-SUFFIX,kanzhun.com
 DOMAIN-SUFFIX,kanzuixian.com
 DOMAIN-SUFFIX,kao100.com
@@ -2085,7 +2044,6 @@ DOMAIN-SUFFIX,kkk5.com
 DOMAIN-SUFFIX,kkkwww.com
 DOMAIN-SUFFIX,kkkxj.com
 DOMAIN-SUFFIX,kklxj.com
-DOMAIN-SUFFIX,kkmar.com
 DOMAIN-SUFFIX,kkmh.com
 DOMAIN-SUFFIX,kkmicro.com
 DOMAIN-SUFFIX,kkmm.com
@@ -3741,7 +3699,6 @@ DOMAIN-SUFFIX,lccz.com
 DOMAIN-SUFFIX,lcdfans.com
 DOMAIN-SUFFIX,lcdhome.net
 DOMAIN-SUFFIX,lcdtz.com
-DOMAIN-SUFFIX,lcdushi.com
 DOMAIN-SUFFIX,lcdwiki.com
 DOMAIN-SUFFIX,lcdzsww.com
 DOMAIN-SUFFIX,lcenn.com
@@ -3755,7 +3712,6 @@ DOMAIN-SUFFIX,lcgdbzz.org
 DOMAIN-SUFFIX,lcgjcj.com
 DOMAIN-SUFFIX,lcgod.com
 DOMAIN-SUFFIX,lchdf.work
-DOMAIN-SUFFIX,lchfunv.xyz
 DOMAIN-SUFFIX,lchot.com
 DOMAIN-SUFFIX,lchzzs.com
 DOMAIN-SUFFIX,lciuyou.com
@@ -5992,7 +5948,6 @@ DOMAIN-SUFFIX,loocode.com
 DOMAIN-SUFFIX,loodd.com
 DOMAIN-SUFFIX,looeen.com
 DOMAIN-SUFFIX,looeo.com
-DOMAIN-SUFFIX,looeoo.com
 DOMAIN-SUFFIX,loogoo.com
 DOMAIN-SUFFIX,loohuo.com
 DOMAIN-SUFFIX,looioo.com
@@ -6245,7 +6200,6 @@ DOMAIN-SUFFIX,lslfs.com
 DOMAIN-SUFFIX,lslgzn.com
 DOMAIN-SUFFIX,lsmaps.com
 DOMAIN-SUFFIX,lsmtjy.com
-DOMAIN-SUFFIX,lsmzt.cc
 DOMAIN-SUFFIX,lsnm.com
 DOMAIN-SUFFIX,lsoos.com
 DOMAIN-SUFFIX,lsplayer.com
@@ -6342,7 +6296,6 @@ DOMAIN-SUFFIX,ltswxy.com
 DOMAIN-SUFFIX,lttconn.com
 DOMAIN-SUFFIX,lttmgc.com
 DOMAIN-SUFFIX,lttvip.com
-DOMAIN-SUFFIX,ltwkw.com
 DOMAIN-SUFFIX,ltwy.com
 DOMAIN-SUFFIX,ltxbbs.com
 DOMAIN-SUFFIX,ltxhglass.com
@@ -6682,7 +6635,6 @@ DOMAIN-SUFFIX,lvjunzx.com
 DOMAIN-SUFFIX,lvkcn.com
 DOMAIN-SUFFIX,lvke.wiki
 DOMAIN-SUFFIX,lvkhouse.com
-DOMAIN-SUFFIX,lvkun.site
 DOMAIN-SUFFIX,lvluowang.com
 DOMAIN-SUFFIX,lvlvlvyou.com
 DOMAIN-SUFFIX,lvmae.com
@@ -6817,6 +6769,7 @@ DOMAIN-SUFFIX,lxns.net
 DOMAIN-SUFFIX,lxny.vip
 DOMAIN-SUFFIX,lxq7t234u.shop
 DOMAIN-SUFFIX,lxqrmyy.com
+DOMAIN-SUFFIX,lxqskj.com
 DOMAIN-SUFFIX,lxrcsc.com
 DOMAIN-SUFFIX,lxsales.com
 DOMAIN-SUFFIX,lxsec.com
@@ -10733,7 +10686,6 @@ DOMAIN-SUFFIX,mybxg.com
 DOMAIN-SUFFIX,mycaidan.com
 DOMAIN-SUFFIX,mycaigou.com
 DOMAIN-SUFFIX,mycaijing.com
-DOMAIN-SUFFIX,mycall.click
 DOMAIN-SUFFIX,mycar58.com
 DOMAIN-SUFFIX,mycaraok.com
 DOMAIN-SUFFIX,mycarbar.com
@@ -11102,7 +11054,6 @@ DOMAIN-SUFFIX,n9z.net
 DOMAIN-SUFFIX,naaln.com
 DOMAIN-SUFFIX,nabel.cc
 DOMAIN-SUFFIX,nabluemedia.com
-DOMAIN-SUFFIX,naboyi.com
 DOMAIN-SUFFIX,nabucuo.com
 DOMAIN-SUFFIX,nac88.com
 DOMAIN-SUFFIX,nachuan.com
@@ -11458,7 +11409,6 @@ DOMAIN-SUFFIX,nbmzyl.com
 DOMAIN-SUFFIX,nbmzyy.com
 DOMAIN-SUFFIX,nbnnn.xyz
 DOMAIN-SUFFIX,nbocc.com
-DOMAIN-SUFFIX,nbocqdm.xyz
 DOMAIN-SUFFIX,nbosco.com
 DOMAIN-SUFFIX,nbpathcent.org
 DOMAIN-SUFFIX,nbpmia.com
@@ -11777,7 +11727,6 @@ DOMAIN-SUFFIX,neusncp.com
 DOMAIN-SUFFIX,neusoft.com
 DOMAIN-SUFFIX,neusoftmedical.com
 DOMAIN-SUFFIX,neutrontek.com
-DOMAIN-SUFFIX,neux.studio
 DOMAIN-SUFFIX,nevem.com
 DOMAIN-SUFFIX,new-elegance.com
 DOMAIN-SUFFIX,new-mobi.com
@@ -13104,7 +13053,6 @@ DOMAIN-SUFFIX,nntzgz.com
 DOMAIN-SUFFIX,nnwb.com
 DOMAIN-SUFFIX,nnwhg.com
 DOMAIN-SUFFIX,nnwilking.com
-DOMAIN-SUFFIX,nnwitkey.com
 DOMAIN-SUFFIX,nnwk.net
 DOMAIN-SUFFIX,nnwow.com
 DOMAIN-SUFFIX,nnwrxd.com
@@ -14080,7 +14028,6 @@ DOMAIN-SUFFIX,oldmanemu.org
 DOMAIN-SUFFIX,oldmantvg.net
 DOMAIN-SUFFIX,oldpan.me
 DOMAIN-SUFFIX,ole-vod.com
-DOMAIN-SUFFIX,olecn.com
 DOMAIN-SUFFIX,oleoad.com
 DOMAIN-SUFFIX,oli-wolong.com
 DOMAIN-SUFFIX,oliannews.com
@@ -16282,7 +16229,6 @@ DOMAIN-SUFFIX,ponytestsh.com
 DOMAIN-SUFFIX,ponytestsz.com
 DOMAIN-SUFFIX,pooban.com
 DOMAIN-SUFFIX,pooeoo.com
-DOMAIN-SUFFIX,poofoo.com
 DOMAIN-SUFFIX,pooioo.com
 DOMAIN-SUFFIX,pook.com
 DOMAIN-SUFFIX,pookcdn.com
@@ -16358,7 +16304,6 @@ DOMAIN-SUFFIX,postpony.com
 DOMAIN-SUFFIX,posyn.com
 DOMAIN-SUFFIX,poszjia.com
 DOMAIN-SUFFIX,potalapalace.com
-DOMAIN-SUFFIX,potassiumnitrate-zx.com
 DOMAIN-SUFFIX,potensic.com
 DOMAIN-SUFFIX,potevio.com
 DOMAIN-SUFFIX,potianji.net
@@ -16662,7 +16607,6 @@ DOMAIN-SUFFIX,psald.com
 DOMAIN-SUFFIX,psb888.com
 DOMAIN-SUFFIX,psbc-ubank.com
 DOMAIN-SUFFIX,psbc.com
-DOMAIN-SUFFIX,psc4d.com
 DOMAIN-SUFFIX,pscddos.com
 DOMAIN-SUFFIX,psd1403.com
 DOMAIN-SUFFIX,psd8.com
@@ -17344,3 +17288,60 @@ DOMAIN-SUFFIX,qggj.com
 DOMAIN-SUFFIX,qggzszk.org
 DOMAIN-SUFFIX,qgjzsc.com
 DOMAIN-SUFFIX,qgodb.com
+DOMAIN-SUFFIX,qgpx.com
+DOMAIN-SUFFIX,qgqc.shop
+DOMAIN-SUFFIX,qgqy.com
+DOMAIN-SUFFIX,qgren.com
+DOMAIN-SUFFIX,qgsydw.com
+DOMAIN-SUFFIX,qgtql.com
+DOMAIN-SUFFIX,qgvps.com
+DOMAIN-SUFFIX,qgwzjs.com
+DOMAIN-SUFFIX,qgxl.org
+DOMAIN-SUFFIX,qgyqshz.com
+DOMAIN-SUFFIX,qgysj.org
+DOMAIN-SUFFIX,qgyyl.com
+DOMAIN-SUFFIX,qgyyzs.net
+DOMAIN-SUFFIX,qgzb.net
+DOMAIN-SUFFIX,qgzxx.com
+DOMAIN-SUFFIX,qgzzz.com
+DOMAIN-SUFFIX,qh-cdn.com
+DOMAIN-SUFFIX,qh-dl.com
+DOMAIN-SUFFIX,qh-hospital.org
+DOMAIN-SUFFIX,qh-lb.com
+DOMAIN-SUFFIX,qh24.com
+DOMAIN-SUFFIX,qh4321.com
+DOMAIN-SUFFIX,qh6bc.com
+DOMAIN-SUFFIX,qh7ptb6mc.com
+DOMAIN-SUFFIX,qhangyun.com
+DOMAIN-SUFFIX,qhass.org
+DOMAIN-SUFFIX,qhball.com
+DOMAIN-SUFFIX,qhbtv.com
+DOMAIN-SUFFIX,qhcby.com
+DOMAIN-SUFFIX,qhcdn.com
+DOMAIN-SUFFIX,qhch520.com
+DOMAIN-SUFFIX,qhchcb.com
+DOMAIN-SUFFIX,qhclass.com
+DOMAIN-SUFFIX,qhcro.com
+DOMAIN-SUFFIX,qhcswhh.com
+DOMAIN-SUFFIX,qhd-marathon.com
+DOMAIN-SUFFIX,qhd.net
+DOMAIN-SUFFIX,qhdast.com
+DOMAIN-SUFFIX,qhdatongnews.com
+DOMAIN-SUFFIX,qhdcm.com
+DOMAIN-SUFFIX,qhderwei.com
+DOMAIN-SUFFIX,qhdgjj.com
+DOMAIN-SUFFIX,qhdjgyy.com
+DOMAIN-SUFFIX,qhdlcdn.com
+DOMAIN-SUFFIX,qhdnews.com
+DOMAIN-SUFFIX,qhdnxgyy.com
+DOMAIN-SUFFIX,qhdren.com
+DOMAIN-SUFFIX,qhduhu.com
+DOMAIN-SUFFIX,qhdvtc.com
+DOMAIN-SUFFIX,qhdxw.com
+DOMAIN-SUFFIX,qhdzyy.com
+DOMAIN-SUFFIX,qhea.com
+DOMAIN-SUFFIX,qhee-ma.com
+DOMAIN-SUFFIX,qhee.com
+DOMAIN-SUFFIX,qhfx.net
+DOMAIN-SUFFIX,qhfzcp.com
+DOMAIN-SUFFIX,qhgas.com

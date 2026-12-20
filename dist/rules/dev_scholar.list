@@ -1,6 +1,6 @@
 # Group: 💻 开发与学术 (dev_scholar)
-# Updated: 2026-12-19 22:48 UTC
-# Rules: 1442 (group_total=1442, raw=1562, local_dup=92, cross_conflict=28, parent_shadow=0)
+# Updated: 2026-12-20 23:07 UTC
+# Rules: 1474 (group_total=1474, raw=1595, local_dup=92, cross_conflict=29, parent_shadow=0)
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -190,6 +190,7 @@ DOMAIN-SUFFIX,acs.org
 DOMAIN-SUFFIX,adaptivecards.io
 DOMAIN-SUFFIX,adventofcode.com
 DOMAIN-SUFFIX,agu.org
+DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,aiaa.org
 DOMAIN-SUFFIX,aimsciences.org
 DOMAIN-SUFFIX,airiti.com
@@ -495,6 +496,7 @@ DOMAIN-SUFFIX,encryptedsni.com
 DOMAIN-SUFFIX,engineeringvillage.com
 DOMAIN-SUFFIX,epigeum.com
 DOMAIN-SUFFIX,erlang.org
+DOMAIN-SUFFIX,err.sh
 DOMAIN-SUFFIX,eurekaselect.com
 DOMAIN-SUFFIX,europepmc.org
 DOMAIN-SUFFIX,every1dns.net
@@ -643,6 +645,7 @@ DOMAIN-SUFFIX,hkbu.hk
 DOMAIN-SUFFIX,hku.hk
 DOMAIN-SUFFIX,hkust.hk
 DOMAIN-SUFFIX,hotcrp.com
+DOMAIN-SUFFIX,hyper.is
 DOMAIN-SUFFIX,hyperscan.io
 DOMAIN-SUFFIX,i-o-u.info
 DOMAIN-SUFFIX,icevirtuallibrary.com
@@ -842,6 +845,7 @@ DOMAIN-SUFFIX,netfilter.org
 DOMAIN-SUFFIX,neurology.org
 DOMAIN-SUFFIX,newisiknowledge.com
 DOMAIN-SUFFIX,newpipe.net
+DOMAIN-SUFFIX,nextjs.org
 DOMAIN-SUFFIX,nftables.org
 DOMAIN-SUFFIX,nginx.com
 DOMAIN-SUFFIX,nginx.org
@@ -859,6 +863,7 @@ DOMAIN-SUFFIX,nodejs.org
 DOMAIN-SUFFIX,nodesource.com
 DOMAIN-SUFFIX,nomadproject.io
 DOMAIN-SUFFIX,notepad-plus-plus.org
+DOMAIN-SUFFIX,now.sh
 DOMAIN-SUFFIX,npm.community
 DOMAIN-SUFFIX,npmjs.com
 DOMAIN-SUFFIX,npmjs.org
@@ -1206,6 +1211,7 @@ DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,servicetalk.io
 DOMAIN-SUFFIX,sf.net
 DOMAIN-SUFFIX,sg1lib.org
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,sharif.edu
 DOMAIN-SUFFIX,sharif.ir
 DOMAIN-SUFFIX,shellcheck.net
@@ -1221,6 +1227,7 @@ DOMAIN-SUFFIX,singlelogin.me
 DOMAIN-SUFFIX,singlelogin.re
 DOMAIN-SUFFIX,singlelogin.site
 DOMAIN-SUFFIX,sipriyearbook.org
+DOMAIN-SUFFIX,skills.sh
 DOMAIN-SUFFIX,snap-telemetry.io
 DOMAIN-SUFFIX,snapcraft.io
 DOMAIN-SUFFIX,snapstore.io
@@ -1256,6 +1263,7 @@ DOMAIN-SUFFIX,stackoverflowsolutions.com
 DOMAIN-SUFFIX,stackoverflowteams.com
 DOMAIN-SUFFIX,stacksnippets.net
 DOMAIN-SUFFIX,standardsuniversity.org
+DOMAIN-SUFFIX,static.fun
 DOMAIN-SUFFIX,statsmakemecry.com
 DOMAIN-SUFFIX,stockagainstphotography.com
 DOMAIN-SUFFIX,strikingly.com
@@ -1304,12 +1312,15 @@ DOMAIN-SUFFIX,tildacdn.com
 DOMAIN-SUFFIX,tildacdn.net
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timestamp.apple.com
+DOMAIN-SUFFIX,title.sh
 DOMAIN-SUFFIX,tmimgcdn.com
 DOMAIN-SUFFIX,topcoder.com
 DOMAIN-SUFFIX,tortoisegit.org
 DOMAIN-SUFFIX,totalmateria.com
 DOMAIN-SUFFIX,trycloudflare.com
 DOMAIN-SUFFIX,tryengineering.org
+DOMAIN-SUFFIX,turborepo.dev
+DOMAIN-SUFFIX,turborepo.org
 DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,ubuntu.net
@@ -1326,6 +1337,7 @@ DOMAIN-SUFFIX,unpkg.com
 DOMAIN-SUFFIX,usaco.org
 DOMAIN-SUFFIX,usenix.org
 DOMAIN-SUFFIX,uwpcommunitytoolkit.com
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,v8.dev
 DOMAIN-SUFFIX,v8project.org
 DOMAIN-SUFFIX,vagrantcloud.com
@@ -1336,6 +1348,19 @@ DOMAIN-SUFFIX,venmo.com
 DOMAIN-SUFFIX,venmo.info
 DOMAIN-SUFFIX,venmo.net
 DOMAIN-SUFFIX,venmo.org
+DOMAIN-SUFFIX,vercel-dns.com
+DOMAIN-SUFFIX,vercel-insights.com
+DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
+DOMAIN-SUFFIX,vercel.app
+DOMAIN-SUFFIX,vercel.blog
+DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,vercel.dev
+DOMAIN-SUFFIX,vercel.events
+DOMAIN-SUFFIX,vercel.live
+DOMAIN-SUFFIX,vercel.pub
+DOMAIN-SUFFIX,vercel.sh
+DOMAIN-SUFFIX,vercel.store
 DOMAIN-SUFFIX,veryshortintroductions.com
 DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,vfsforgit.org
@@ -1438,6 +1463,13 @@ DOMAIN-SUFFIX,z-lib.org
 DOMAIN-SUFFIX,z-library.se
 DOMAIN-SUFFIX,z-library.sk
 DOMAIN-SUFFIX,zed.dev
+DOMAIN-SUFFIX,zeit-world.co.uk
+DOMAIN-SUFFIX,zeit-world.com
+DOMAIN-SUFFIX,zeit-world.net
+DOMAIN-SUFFIX,zeit-world.org
+DOMAIN-SUFFIX,zeit.co
+DOMAIN-SUFFIX,zeit.sh
+DOMAIN-SUFFIX,zeitworld.com
 DOMAIN-SUFFIX,zenodo.org
 DOMAIN-SUFFIX,ziglang.org
 DOMAIN-SUFFIX,zlib.life

@@ -1,22 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 2/7]
-# Updated: 2026-12-19 22:48 UTC
-# Rules: 17225 (group_total=105826, raw=107884, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-20 23:07 UTC
+# Rules: 17225 (group_total=105761, raw=107818, local_dup=5, cross_conflict=2006, parent_shadow=46)
 
-DOMAIN-SUFFIX,cdntxt.com
-DOMAIN-SUFFIX,cdnudns.com
-DOMAIN-SUFFIX,cdnunion.com
-DOMAIN-SUFFIX,cdnvp.com
-DOMAIN-SUFFIX,cdnvpn.net
-DOMAIN-SUFFIX,cdnvue.com
-DOMAIN-SUFFIX,cdnwaf.net
-DOMAIN-SUFFIX,cdnxcrpl.vip
-DOMAIN-SUFFIX,cdnyoyun.com
-DOMAIN-SUFFIX,cdnyt69.com
-DOMAIN-SUFFIX,cdnyyds999.com
-DOMAIN-SUFFIX,cdo-tst.lenovo.com
-DOMAIN-SUFFIX,cdo.lenovo.com
-DOMAIN-SUFFIX,cdoers.com
-DOMAIN-SUFFIX,cdp.djiservice.org
 DOMAIN-SUFFIX,cdpgroupltd.com
 DOMAIN-SUFFIX,cdqcnt.com
 DOMAIN-SUFFIX,cdqcp.com
@@ -2658,7 +2643,6 @@ DOMAIN-SUFFIX,chuangxin.com
 DOMAIN-SUFFIX,chuangxinapi.com
 DOMAIN-SUFFIX,chuangxinoa.com
 DOMAIN-SUFFIX,chuangxuan.xyz
-DOMAIN-SUFFIX,chuangyebaba.com
 DOMAIN-SUFFIX,chuangyehai.com
 DOMAIN-SUFFIX,chuangyejia.com
 DOMAIN-SUFFIX,chuangyetv.com
@@ -6463,7 +6447,6 @@ DOMAIN-SUFFIX,cugala.com
 DOMAIN-SUFFIX,cuggw.com
 DOMAIN-SUFFIX,cugroup.com
 DOMAIN-SUFFIX,cuhnj.com
-DOMAIN-SUFFIX,cui1000.com
 DOMAIN-SUFFIX,cuihuan.net
 DOMAIN-SUFFIX,cuijiahua.com
 DOMAIN-SUFFIX,cuilai.com
@@ -7104,7 +7087,6 @@ DOMAIN-SUFFIX,dadiyimao.com
 DOMAIN-SUFFIX,dadongwu.com
 DOMAIN-SUFFIX,dadou.com
 DOMAIN-SUFFIX,daduoduo.com
-DOMAIN-SUFFIX,daduofa.com
 DOMAIN-SUFFIX,dadushixiecheng.com
 DOMAIN-SUFFIX,daerzhu.com
 DOMAIN-SUFFIX,daeshin-china.com
@@ -7506,7 +7488,6 @@ DOMAIN-SUFFIX,daqiguanli.com
 DOMAIN-SUFFIX,daqihui.com
 DOMAIN-SUFFIX,daqing8080.com
 DOMAIN-SUFFIX,daqinnc.com
-DOMAIN-SUFFIX,daqiso.com
 DOMAIN-SUFFIX,daqizhong.com
 DOMAIN-SUFFIX,daqo.com
 DOMAIN-SUFFIX,daqqd.com
@@ -8309,7 +8290,6 @@ DOMAIN-SUFFIX,devops-dev.com
 DOMAIN-SUFFIX,devotiongroup.com
 DOMAIN-SUFFIX,devourad.com
 DOMAIN-SUFFIX,devsapp.net
-DOMAIN-SUFFIX,devsiki.com
 DOMAIN-SUFFIX,devskyr.com
 DOMAIN-SUFFIX,devusa.djicdn.com
 DOMAIN-SUFFIX,devweixin.com
@@ -11326,7 +11306,6 @@ DOMAIN-SUFFIX,ecnpl.net
 DOMAIN-SUFFIX,ecnu.net
 DOMAIN-SUFFIX,ecnuas.com
 DOMAIN-SUFFIX,ecnudec.com
-DOMAIN-SUFFIX,eco-seavol.com
 DOMAIN-SUFFIX,eco-system.xyz
 DOMAIN-SUFFIX,ecodreamers.com
 DOMAIN-SUFFIX,ecoland-plan.com
@@ -12136,7 +12115,6 @@ DOMAIN-SUFFIX,entertainment.dji.com
 DOMAIN-SUFFIX,enthalpy.space
 DOMAIN-SUFFIX,entive.com
 DOMAIN-SUFFIX,entstudy.com
-DOMAIN-SUFFIX,enuomachinery.net
 DOMAIN-SUFFIX,envi-ch.com
 DOMAIN-SUFFIX,envisionagents.com
 DOMAIN-SUFFIX,envisioncn.com
@@ -12187,7 +12165,6 @@ DOMAIN-SUFFIX,eonlytech.com
 DOMAIN-SUFFIX,eonun.com
 DOMAIN-SUFFIX,eoof.net
 DOMAIN-SUFFIX,eooioo.com
-DOMAIN-SUFFIX,eoopoo.com
 DOMAIN-SUFFIX,eooqoo.com
 DOMAIN-SUFFIX,eoouoo.com
 DOMAIN-SUFFIX,eoovoo.com
@@ -12889,7 +12866,6 @@ DOMAIN-SUFFIX,eyili.com
 DOMAIN-SUFFIX,eyingchuang.com
 DOMAIN-SUFFIX,eyingyubao.com
 DOMAIN-SUFFIX,eyiwu.com
-DOMAIN-SUFFIX,eyiyoxz.xyz
 DOMAIN-SUFFIX,eyoodns.com
 DOMAIN-SUFFIX,eyoogo.com
 DOMAIN-SUFFIX,eyosc.com
@@ -14555,7 +14531,6 @@ DOMAIN-SUFFIX,fm918.net
 DOMAIN-SUFFIX,fm960.net
 DOMAIN-SUFFIX,fmbimg.com
 DOMAIN-SUFFIX,fmcoprc.gov.mo
-DOMAIN-SUFFIX,fmd360.com
 DOMAIN-SUFFIX,fmetro.net
 DOMAIN-SUFFIX,fmi33.com
 DOMAIN-SUFFIX,fmjmm.com
@@ -14903,7 +14878,6 @@ DOMAIN-SUFFIX,freelynet.com
 DOMAIN-SUFFIX,freemancn.com
 DOMAIN-SUFFIX,freemindworld.com
 DOMAIN-SUFFIX,freemoban.com
-DOMAIN-SUFFIX,freemudgame.com
 DOMAIN-SUFFIX,freemypay.com
 DOMAIN-SUFFIX,freeoa.net
 DOMAIN-SUFFIX,freeovp.com
@@ -16930,6 +16904,7 @@ DOMAIN-SUFFIX,geohey.com
 DOMAIN-SUFFIX,geoidc.com
 DOMAIN-SUFFIX,geolong.com
 DOMAIN-SUFFIX,geometryauto.com
+DOMAIN-SUFFIX,geometryworkshopgames.com
 DOMAIN-SUFFIX,geons.host
 DOMAIN-SUFFIX,geosheen.com
 DOMAIN-SUFFIX,geospatialsmart.com
@@ -16990,7 +16965,6 @@ DOMAIN-SUFFIX,gewuzhixiang.com
 DOMAIN-SUFFIX,gexiaocloud.com
 DOMAIN-SUFFIX,gexinda.com
 DOMAIN-SUFFIX,gexing.com
-DOMAIN-SUFFIX,gexing.me
 DOMAIN-SUFFIX,gexings.com
 DOMAIN-SUFFIX,gexingshuo.com
 DOMAIN-SUFFIX,gexingzipai.com
@@ -17222,8 +17196,34 @@ DOMAIN-SUFFIX,gho5.com
 DOMAIN-SUFFIX,ghoffice.com
 DOMAIN-SUFFIX,ghost-him.com
 DOMAIN-SUFFIX,ghost11.com
-DOMAIN-SUFFIX,ghost32.net
 DOMAIN-SUFFIX,ghost64.com
 DOMAIN-SUFFIX,ghostchu.com
 DOMAIN-SUFFIX,ghostoact.com
 DOMAIN-SUFFIX,ghostsf.com
+DOMAIN-SUFFIX,ghostwin7win8.com
+DOMAIN-SUFFIX,ghostxp2.com
+DOMAIN-SUFFIX,ghostxpsp3.net
+DOMAIN-SUFFIX,ghostxx.com
+DOMAIN-SUFFIX,ghoxz.com
+DOMAIN-SUFFIX,ghparking.com
+DOMAIN-SUFFIX,ghpepower.com
+DOMAIN-SUFFIX,ghpym.com
+DOMAIN-SUFFIX,ghrepower.com
+DOMAIN-SUFFIX,ghrlib.com
+DOMAIN-SUFFIX,ghs.net
+DOMAIN-SUFFIX,ghschool.com
+DOMAIN-SUFFIX,ghsd16888.com
+DOMAIN-SUFFIX,ghsense.com
+DOMAIN-SUFFIX,ghsmc.com
+DOMAIN-SUFFIX,ghsmpwalmart.com
+DOMAIN-SUFFIX,ght-china.com
+DOMAIN-SUFFIX,ght120.com
+DOMAIN-SUFFIX,ghtech.com
+DOMAIN-SUFFIX,ghtianshancn.com
+DOMAIN-SUFFIX,ghtt.net
+DOMAIN-SUFFIX,ghturbine.com
+DOMAIN-SUFFIX,ghtzgs.com
+DOMAIN-SUFFIX,ghwgame.com
+DOMAIN-SUFFIX,ghxi.com
+DOMAIN-SUFFIX,ghxsw.com
+DOMAIN-SUFFIX,ghyg.com
