@@ -1,8 +1,8 @@
 # Proxy-Rules-Factory 自动构建审计报告
 
-- **构建时间**：`2026-12-20 23:07:09 UTC`
-- **上游原始规则总量**：`135539` 条
-- **清洗后输出规则总量**：`121222` 条（零重复、零冲突、零死规则、零超限截断）
+- **构建时间**：`2026-12-22 01:58:29 UTC`
+- **上游原始规则总量**：`135540` 条
+- **清洗后输出规则总量**：`121223` 条（零重复、零冲突、零死规则、零超限截断）
 - **自动清理统计**：组内冗余 `10595` 条 ｜ 跨组精确冲突 `3623` 条 ｜ 跨组父域遮蔽 `99` 条
 
 ## 各业务分组产出明细（按优先级从高到低）
@@ -18,7 +18,7 @@
 | 7 | ⬆️ 苹果升级 | `dist/rules/apple_ota.list` | 78 | 2.8 KB | 0 | 0 | 0 |
 | 8 | 🤖 OpenAI | `dist/rules/ai_openai.list` | 46 | 1.6 KB | 18 | 0 | 0 |
 | 9 | 🤖 Gemini | `dist/rules/ai_gemini.list` | 58 | 2.2 KB | 0 | 0 | 0 |
-| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 161 | 4.6 KB | 267 | 81 | 7 |
+| 10 | 🤖 Claude & AI | `dist/rules/ai_other.list` | 162 | 4.6 KB | 267 | 81 | 7 |
 | 11 | 🤖 微软助手 | `dist/rules/ai_copilot.list` | 31 | 1.1 KB | 10 | 4 | 0 |
 | 12 | 📱 GV号服务 | `dist/rules/google_voice.list` | 4 | 0.3 KB | 0 | 0 | 0 |
 | 13 | 📹 油管视频 | `dist/rules/youtube.list` | 178 | 4.9 KB | 1 | 0 | 0 |
