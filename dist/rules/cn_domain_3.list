@@ -1,33 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 3/7]
-# Updated: 2026-12-22 01:58 UTC
-# Rules: 17354 (group_total=105761, raw=107818, local_dup=5, cross_conflict=2006, parent_shadow=46)
+# Updated: 2026-12-23 00:11 UTC
+# Rules: 17353 (group_total=105671, raw=107728, local_dup=5, cross_conflict=2006, parent_shadow=46)
 
-DOMAIN-SUFFIX,ghyhjsw.com
-DOMAIN-SUFFIX,ghyl888.com
-DOMAIN-SUFFIX,ghzhushou.com
-DOMAIN-SUFFIX,ghzs.com
-DOMAIN-SUFFIX,ghzs666.com
-DOMAIN-SUFFIX,giabbs.com
-DOMAIN-SUFFIX,giaimg.com
-DOMAIN-SUFFIX,gialen.com
-DOMAIN-SUFFIX,giant-china.com
-DOMAIN-SUFFIX,giant-cycling-lifestyle.com
-DOMAIN-SUFFIX,giantaircompressor.com
-DOMAIN-SUFFIX,giantcdn.com
-DOMAIN-SUFFIX,giantet.com
-DOMAIN-SUFFIX,giantgd.com
-DOMAIN-SUFFIX,giantkone.com
-DOMAIN-SUFFIX,giao.me
-DOMAIN-SUFFIX,gicasa.com
-DOMAIN-SUFFIX,giccoo.com
-DOMAIN-SUFFIX,gicfg.com
-DOMAIN-SUFFIX,gicp.net
-DOMAIN-SUFFIX,gidepay.com
-DOMAIN-SUFFIX,giecds.com
-DOMAIN-SUFFIX,giexya.com
-DOMAIN-SUFFIX,gif5.net
-DOMAIN-SUFFIX,gifeasy.com
-DOMAIN-SUFFIX,giffox.com
 DOMAIN-SUFFIX,gifhome.com
 DOMAIN-SUFFIX,gifpay.com
 DOMAIN-SUFFIX,giftres.com
@@ -52,7 +26,6 @@ DOMAIN-SUFFIX,gilieye.com
 DOMAIN-SUFFIX,giltbridge.com
 DOMAIN-SUFFIX,giltworld.com
 DOMAIN-SUFFIX,gimcyun.com
-DOMAIN-SUFFIX,gimhoy.com
 DOMAIN-SUFFIX,gimmgimm.com
 DOMAIN-SUFFIX,gimoo.net
 DOMAIN-SUFFIX,gimsh.com
@@ -583,7 +556,6 @@ DOMAIN-SUFFIX,gobivc.com
 DOMAIN-SUFFIX,gobroadhealthcare-sh.com
 DOMAIN-SUFFIX,gobroadhealthcare.com
 DOMAIN-SUFFIX,gobyd.com
-DOMAIN-SUFFIX,gocagola.com
 DOMAIN-SUFFIX,gocarjourney.com
 DOMAIN-SUFFIX,gocashback.com
 DOMAIN-SUFFIX,gocchina.com
@@ -591,7 +563,6 @@ DOMAIN-SUFFIX,gocdn.cc
 DOMAIN-SUFFIX,gocea.net
 DOMAIN-SUFFIX,goclee.com
 DOMAIN-SUFFIX,gocn.vip
-DOMAIN-SUFFIX,gocye.com
 DOMAIN-SUFFIX,godaily.org
 DOMAIN-SUFFIX,godasai.com
 DOMAIN-SUFFIX,godbiao.com
@@ -3926,7 +3897,6 @@ DOMAIN-SUFFIX,gzdingan.com
 DOMAIN-SUFFIX,gzdingjie.com
 DOMAIN-SUFFIX,gzdingyu.com
 DOMAIN-SUFFIX,gzdingyue.com
-DOMAIN-SUFFIX,gzdingyun.com
 DOMAIN-SUFFIX,gzdisheng.com
 DOMAIN-SUFFIX,gzdjy.org
 DOMAIN-SUFFIX,gzdli.com
@@ -5513,7 +5483,6 @@ DOMAIN-SUFFIX,hb500.com
 DOMAIN-SUFFIX,hb96369.com
 DOMAIN-SUFFIX,hb96568.com
 DOMAIN-SUFFIX,hbaas.com
-DOMAIN-SUFFIX,hbad168.com
 DOMAIN-SUFFIX,hbaec.com
 DOMAIN-SUFFIX,hbafa.com
 DOMAIN-SUFFIX,hbafxh.org
@@ -7510,7 +7479,6 @@ DOMAIN-SUFFIX,hlvitamin.com
 DOMAIN-SUFFIX,hlw1588.com
 DOMAIN-SUFFIX,hlwarp.com
 DOMAIN-SUFFIX,hlwidc.com
-DOMAIN-SUFFIX,hlwjnm.com
 DOMAIN-SUFFIX,hlwwhy.com
 DOMAIN-SUFFIX,hlxky.com
 DOMAIN-SUFFIX,hlxstipark.com
@@ -8489,6 +8457,7 @@ DOMAIN-SUFFIX,houqigo.com
 DOMAIN-SUFFIX,houqinbao.com
 DOMAIN-SUFFIX,houqun.net
 DOMAIN-SUFFIX,houquner.com
+DOMAIN-SUFFIX,hourenlx.com
 DOMAIN-SUFFIX,hourui-arch.net
 DOMAIN-SUFFIX,house086.com
 DOMAIN-SUFFIX,house178.com
@@ -8698,7 +8667,6 @@ DOMAIN-SUFFIX,hrfoods.com
 DOMAIN-SUFFIX,hrgsmz.com
 DOMAIN-SUFFIX,hrgxyy.com
 DOMAIN-SUFFIX,hrhgstock.com
-DOMAIN-SUFFIX,hrhuiyi.com
 DOMAIN-SUFFIX,hrhy365.com
 DOMAIN-SUFFIX,hrintl.com.hk
 DOMAIN-SUFFIX,hrjkjt.com
@@ -10865,7 +10833,6 @@ DOMAIN-SUFFIX,hzranqu.com
 DOMAIN-SUFFIX,hzrc.com
 DOMAIN-SUFFIX,hzrdjt.com
 DOMAIN-SUFFIX,hzredream.com
-DOMAIN-SUFFIX,hzrib.com
 DOMAIN-SUFFIX,hzriyue.com
 DOMAIN-SUFFIX,hzrjjg.com
 DOMAIN-SUFFIX,hzrjkf.com
@@ -11281,7 +11248,6 @@ DOMAIN-SUFFIX,ibossay.com
 DOMAIN-SUFFIX,ibox.art
 DOMAIN-SUFFIX,iboxpay.com
 DOMAIN-SUFFIX,ibreader.com
-DOMAIN-SUFFIX,ibribery.com
 DOMAIN-SUFFIX,ibrilife.com
 DOMAIN-SUFFIX,ibroadlink.com
 DOMAIN-SUFFIX,ibruce.info
@@ -11568,7 +11534,6 @@ DOMAIN-SUFFIX,idailycar.com
 DOMAIN-SUFFIX,idaima.com
 DOMAIN-SUFFIX,idangyang.com
 DOMAIN-SUFFIX,idanpianji.com
-DOMAIN-SUFFIX,idaocao.com
 DOMAIN-SUFFIX,idaotuo.com
 DOMAIN-SUFFIX,idasai.com
 DOMAIN-SUFFIX,idatacube.com
@@ -12093,7 +12058,6 @@ DOMAIN-SUFFIX,ijiandao.com
 DOMAIN-SUFFIX,ijiangyin.com
 DOMAIN-SUFFIX,ijianji.com
 DOMAIN-SUFFIX,ijiaoxue.net
-DOMAIN-SUFFIX,ijiatv.com
 DOMAIN-SUFFIX,ijicai.com
 DOMAIN-SUFFIX,ijie.com
 DOMAIN-SUFFIX,ijiebao.com
@@ -14717,7 +14681,6 @@ DOMAIN-SUFFIX,jiansheku.com
 DOMAIN-SUFFIX,jianshen8.com
 DOMAIN-SUFFIX,jianshiduo.com
 DOMAIN-SUFFIX,jianshihui.net
-DOMAIN-SUFFIX,jianshionline.com
 DOMAIN-SUFFIX,jianshu.com
 DOMAIN-SUFFIX,jianshu.io
 DOMAIN-SUFFIX,jianshuapi.com
@@ -16571,7 +16534,6 @@ DOMAIN-SUFFIX,joywii.net
 DOMAIN-SUFFIX,joywok.com
 DOMAIN-SUFFIX,joyworkshop.com
 DOMAIN-SUFFIX,joyy.com
-DOMAIN-SUFFIX,joyyan.com
 DOMAIN-SUFFIX,joyyang.com
 DOMAIN-SUFFIX,joyyinc.com
 DOMAIN-SUFFIX,joyyued.com
@@ -17356,3 +17318,40 @@ DOMAIN-SUFFIX,ju53.com
 DOMAIN-SUFFIX,ju8811.com
 DOMAIN-SUFFIX,ju8856.com
 DOMAIN-SUFFIX,juaiyou.com
+DOMAIN-SUFFIX,juandou.com
+DOMAIN-SUFFIX,juangua.com
+DOMAIN-SUFFIX,juantui.com
+DOMAIN-SUFFIX,juanyunkeji.com
+DOMAIN-SUFFIX,juaq.com
+DOMAIN-SUFFIX,jubaihuijia.com
+DOMAIN-SUFFIX,jubaiye.com
+DOMAIN-SUFFIX,jubaozang.com
+DOMAIN-SUFFIX,juben108.com
+DOMAIN-SUFFIX,juben98.com
+DOMAIN-SUFFIX,juc365.com
+DOMAIN-SUFFIX,jucaiw.com
+DOMAIN-SUFFIX,jucanw.com
+DOMAIN-SUFFIX,jucdn.net
+DOMAIN-SUFFIX,jucelin.com
+DOMAIN-SUFFIX,jucheng01.net
+DOMAIN-SUFFIX,juchengvi.com
+DOMAIN-SUFFIX,juchuangbio.com
+DOMAIN-SUFFIX,juchuangfushi.com
+DOMAIN-SUFFIX,jucuiwangluo.com
+DOMAIN-SUFFIX,judajia.com
+DOMAIN-SUFFIX,judehahh.tech
+DOMAIN-SUFFIX,judong-1.com
+DOMAIN-SUFFIX,judouapp.com
+DOMAIN-SUFFIX,juduoping.com
+DOMAIN-SUFFIX,jue.so
+DOMAIN-SUFFIX,juebankongjian.com
+DOMAIN-SUFFIX,juecan.com
+DOMAIN-SUFFIX,juedui100.com
+DOMAIN-SUFFIX,jueduilingyu.com
+DOMAIN-SUFFIX,juefeng.com
+DOMAIN-SUFFIX,juehuo.com
+DOMAIN-SUFFIX,juejinchain.com
+DOMAIN-SUFFIX,juejinqifu.com
+DOMAIN-SUFFIX,juemei.com
+DOMAIN-SUFFIX,juemuren4449.com
+DOMAIN-SUFFIX,jueqijy.com
