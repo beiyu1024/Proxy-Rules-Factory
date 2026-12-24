@@ -1,6 +1,6 @@
 # Group: 💻 开发与学术 (dev_scholar)
-# Updated: 2026-12-23 23:58 UTC
-# Rules: 1474 (group_total=1474, raw=1595, local_dup=92, cross_conflict=29, parent_shadow=0)
+# Updated: 2026-12-24 23:56 UTC
+# Rules: 1473 (group_total=1473, raw=1587, local_dup=87, cross_conflict=27, parent_shadow=0)
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -1462,7 +1462,6 @@ DOMAIN-SUFFIX,z-lib.gl
 DOMAIN-SUFFIX,z-lib.org
 DOMAIN-SUFFIX,z-library.se
 DOMAIN-SUFFIX,z-library.sk
-DOMAIN-SUFFIX,zed.dev
 DOMAIN-SUFFIX,zeit-world.co.uk
 DOMAIN-SUFFIX,zeit-world.com
 DOMAIN-SUFFIX,zeit-world.net

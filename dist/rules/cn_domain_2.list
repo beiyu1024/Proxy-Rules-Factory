@@ -1,28 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 2/7]
-# Updated: 2026-12-23 23:58 UTC
-# Rules: 17225 (group_total=105671, raw=107728, local_dup=5, cross_conflict=2006, parent_shadow=46)
+# Updated: 2026-12-24 23:56 UTC
+# Rules: 17225 (group_total=105623, raw=107680, local_dup=5, cross_conflict=2006, parent_shadow=46)
 
-DOMAIN-SUFFIX,cdren.net
-DOMAIN-SUFFIX,cdrich.com
-DOMAIN-SUFFIX,cdrjob.com
-DOMAIN-SUFFIX,cdronghai.com
-DOMAIN-SUFFIX,cdrqxh.com
-DOMAIN-SUFFIX,cdrsigc.com
-DOMAIN-SUFFIX,cdrtvu.com
-DOMAIN-SUFFIX,cdruzhu.com
-DOMAIN-SUFFIX,cds-seal.com
-DOMAIN-SUFFIX,cdsb.com
-DOMAIN-SUFFIX,cdsb.mobi
-DOMAIN-SUFFIX,cdscdscdn.com
-DOMAIN-SUFFIX,cdsenfa.com
-DOMAIN-SUFFIX,cdshangceng.com
-DOMAIN-SUFFIX,cdshishi.net
-DOMAIN-SUFFIX,cdshx.com
-DOMAIN-SUFFIX,cdsixun.com
-DOMAIN-SUFFIX,cdsjjy.com
-DOMAIN-SUFFIX,cdsjtech.com
-DOMAIN-SUFFIX,cdskdxyy.com
-DOMAIN-SUFFIX,cdsledu.net
 DOMAIN-SUFFIX,cdslsxh.com
 DOMAIN-SUFFIX,cdslsxh.org
 DOMAIN-SUFFIX,cdsme.com
@@ -764,7 +743,6 @@ DOMAIN-SUFFIX,chapangzhan.com
 DOMAIN-SUFFIX,chaping.tv
 DOMAIN-SUFFIX,chappell1811.com
 DOMAIN-SUFFIX,char123.com
-DOMAIN-SUFFIX,charcaius.com
 DOMAIN-SUFFIX,charge-mobile.com
 DOMAIN-SUFFIX,chargedot.com
 DOMAIN-SUFFIX,chargerlink.com
@@ -11808,7 +11786,6 @@ DOMAIN-SUFFIX,elegant-prosper.com
 DOMAIN-SUFFIX,elelx.com
 DOMAIN-SUFFIX,eleme.hk
 DOMAIN-SUFFIX,element3ds.com
-DOMAIN-SUFFIX,elementaw.com
 DOMAIN-SUFFIX,elementfresh.com
 DOMAIN-SUFFIX,elephant-base.com
 DOMAIN-SUFFIX,elephantrobotics.com
@@ -12023,7 +12000,6 @@ DOMAIN-SUFFIX,enguo.com
 DOMAIN-SUFFIX,engz.net
 DOMAIN-SUFFIX,enianteam.com
 DOMAIN-SUFFIX,enicn.com
-DOMAIN-SUFFIX,eniu.com
 DOMAIN-SUFFIX,enjerr.com
 DOMAIN-SUFFIX,enjlink.com
 DOMAIN-SUFFIX,enjoy.link
@@ -12079,6 +12055,7 @@ DOMAIN-SUFFIX,enrz.com
 DOMAIN-SUFFIX,ens4.com
 DOMAIN-SUFFIX,enshide.com
 DOMAIN-SUFFIX,enshijob.com
+DOMAIN-SUFFIX,enshiparking.com
 DOMAIN-SUFFIX,ensignworld.com
 DOMAIN-SUFFIX,enstylement.com
 DOMAIN-SUFFIX,ent001.com
@@ -12551,7 +12528,6 @@ DOMAIN-SUFFIX,europe.com.hk
 DOMAIN-SUFFIX,europewatch.com
 DOMAIN-SUFFIX,europewatch.com.hk
 DOMAIN-SUFFIX,eursell.com
-DOMAIN-SUFFIX,eusercenter.com
 DOMAIN-SUFFIX,eusoftbank.com
 DOMAIN-SUFFIX,euwan.com
 DOMAIN-SUFFIX,euzw.net
@@ -12578,7 +12554,6 @@ DOMAIN-SUFFIX,eveclerdx.com
 DOMAIN-SUFFIX,evefashion.com
 DOMAIN-SUFFIX,evening.me
 DOMAIN-SUFFIX,event-lightning.com
-DOMAIN-SUFFIX,eventown.com
 DOMAIN-SUFFIX,events.pub
 DOMAIN-SUFFIX,ever9527.com
 DOMAIN-SUFFIX,everbox.net
@@ -12643,7 +12618,6 @@ DOMAIN-SUFFIX,ew-wirestripping.com
 DOMAIN-SUFFIX,ew80.com
 DOMAIN-SUFFIX,ew80.net
 DOMAIN-SUFFIX,ew80yun.com
-DOMAIN-SUFFIX,ew9z.com
 DOMAIN-SUFFIX,ewang.com
 DOMAIN-SUFFIX,ewaninfo.com
 DOMAIN-SUFFIX,ewarecomputer.com
@@ -17227,3 +17201,29 @@ DOMAIN-SUFFIX,giexya.com
 DOMAIN-SUFFIX,gif5.net
 DOMAIN-SUFFIX,gifeasy.com
 DOMAIN-SUFFIX,giffox.com
+DOMAIN-SUFFIX,gifhome.com
+DOMAIN-SUFFIX,gifpay.com
+DOMAIN-SUFFIX,giftres.com
+DOMAIN-SUFFIX,giftsbeijing.com
+DOMAIN-SUFFIX,gifu-pr.com
+DOMAIN-SUFFIX,giga-da.com
+DOMAIN-SUFFIX,giga-science.com
+DOMAIN-SUFFIX,gigaget.com
+DOMAIN-SUFFIX,gigbl.com
+DOMAIN-SUFFIX,gigpayroll.com
+DOMAIN-SUFFIX,gihg.com
+DOMAIN-SUFFIX,gihiji.com
+DOMAIN-SUFFIX,giho.com
+DOMAIN-SUFFIX,giihg.com
+DOMAIN-SUFFIX,giikin.com
+DOMAIN-SUFFIX,giiktop.com
+DOMAIN-SUFFIX,giiport.com
+DOMAIN-SUFFIX,giiso.com
+DOMAIN-SUFFIX,gijsq.com
+DOMAIN-SUFFIX,gildata.com
+DOMAIN-SUFFIX,gilieye.com
+DOMAIN-SUFFIX,giltbridge.com
+DOMAIN-SUFFIX,giltworld.com
+DOMAIN-SUFFIX,gimcyun.com
+DOMAIN-SUFFIX,gimmgimm.com
+DOMAIN-SUFFIX,gimoo.net

@@ -1,41 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 5/7]
-# Updated: 2026-12-23 23:58 UTC
-# Rules: 17072 (group_total=105671, raw=107728, local_dup=5, cross_conflict=2006, parent_shadow=46)
+# Updated: 2026-12-24 23:56 UTC
+# Rules: 17071 (group_total=105623, raw=107680, local_dup=5, cross_conflict=2006, parent_shadow=46)
 
-DOMAIN-SUFFIX,qhzpw.com
-DOMAIN-SUFFIX,qi-auto.com
-DOMAIN-SUFFIX,qi-ju.com
-DOMAIN-SUFFIX,qi10.com
-DOMAIN-SUFFIX,qi18.com
-DOMAIN-SUFFIX,qi58.com
-DOMAIN-SUFFIX,qiaijt.com
-DOMAIN-SUFFIX,qiaiju.com
-DOMAIN-SUFFIX,qiaiou.com
-DOMAIN-SUFFIX,qiak.com
-DOMAIN-SUFFIX,qialol.com
-DOMAIN-SUFFIX,qian-gua.com
-DOMAIN-SUFFIX,qian-lai.com
-DOMAIN-SUFFIX,qian.lu
-DOMAIN-SUFFIX,qianbao.com
-DOMAIN-SUFFIX,qianbaocard.com
-DOMAIN-SUFFIX,qianbaogroup.com
-DOMAIN-SUFFIX,qianbaohr.com
-DOMAIN-SUFFIX,qianbi360.com
-DOMAIN-SUFFIX,qianbianma.com
-DOMAIN-SUFFIX,qiancangwms.com
-DOMAIN-SUFFIX,qiancha.cc
-DOMAIN-SUFFIX,qianchengriben.com
-DOMAIN-SUFFIX,qianchiyun.com
-DOMAIN-SUFFIX,qiancipai.com
-DOMAIN-SUFFIX,qiandai.com
-DOMAIN-SUFFIX,qiandao.com
-DOMAIN-SUFFIX,qiandaoapp.com
-DOMAIN-SUFFIX,qiandaoapp.net
-DOMAIN-SUFFIX,qiandaocdn.com
-DOMAIN-SUFFIX,qiandaohu.cc
-DOMAIN-SUFFIX,qiandaqian.com
-DOMAIN-SUFFIX,qiandaren.com
-DOMAIN-SUFFIX,qiandd.com
 DOMAIN-SUFFIX,qiandeups.com
 DOMAIN-SUFFIX,qiandianre.com
 DOMAIN-SUFFIX,qianduan.com
@@ -1116,7 +1082,6 @@ DOMAIN-SUFFIX,qqpuke.org
 DOMAIN-SUFFIX,qqq937.com
 DOMAIN-SUFFIX,qqqiyemail.com
 DOMAIN-SUFFIX,qqqiyeyouxiang.com
-DOMAIN-SUFFIX,qqqmmm.com
 DOMAIN-SUFFIX,qqrain.com
 DOMAIN-SUFFIX,qqread.com
 DOMAIN-SUFFIX,qqrizhi.com
@@ -2136,7 +2101,6 @@ DOMAIN-SUFFIX,rabbitpre.com
 DOMAIN-SUFFIX,rabbitpre.me
 DOMAIN-SUFFIX,rabbitserve.com
 DOMAIN-SUFFIX,rabschina.com
-DOMAIN-SUFFIX,race604.com
 DOMAIN-SUFFIX,racent.com
 DOMAIN-SUFFIX,racetigertiming.com
 DOMAIN-SUFFIX,rachina.org
@@ -5438,7 +5402,6 @@ DOMAIN-SUFFIX,senlianshop.com
 DOMAIN-SUFFIX,senlinjimore.com
 DOMAIN-SUFFIX,senmiaoliuxue.com
 DOMAIN-SUFFIX,senmiaoschool.com
-DOMAIN-SUFFIX,senmuse.com
 DOMAIN-SUFFIX,senorsen.com
 DOMAIN-SUFFIX,senpian.com
 DOMAIN-SUFFIX,senra.me
@@ -10203,7 +10166,6 @@ DOMAIN-SUFFIX,studyez.com
 DOMAIN-SUFFIX,studyfor.work
 DOMAIN-SUFFIX,studyget.com
 DOMAIN-SUFFIX,studygolang.com
-DOMAIN-SUFFIX,studyhub.fun
 DOMAIN-SUFFIX,studyingtours.com
 DOMAIN-SUFFIX,studypay.com
 DOMAIN-SUFFIX,studyquicks.com
@@ -11419,7 +11381,6 @@ DOMAIN-SUFFIX,sz-huayuan.com
 DOMAIN-SUFFIX,sz-hyauto.com
 DOMAIN-SUFFIX,sz-hzt.com
 DOMAIN-SUFFIX,sz-iso.com
-DOMAIN-SUFFIX,sz-jiahong.com
 DOMAIN-SUFFIX,sz-jlc.co
 DOMAIN-SUFFIX,sz-jlc.com
 DOMAIN-SUFFIX,sz-jyd.net
@@ -12707,7 +12668,6 @@ DOMAIN-SUFFIX,taotaoit.com
 DOMAIN-SUFFIX,taotoken.net
 DOMAIN-SUFFIX,taotu8.net
 DOMAIN-SUFFIX,taou.com
-DOMAIN-SUFFIX,taourl.com
 DOMAIN-SUFFIX,taoweng.site
 DOMAIN-SUFFIX,taoxiangyoushu.com
 DOMAIN-SUFFIX,taoxiaolu.com
@@ -12932,7 +12892,6 @@ DOMAIN-SUFFIX,tcp5.com
 DOMAIN-SUFFIX,tcping8.com
 DOMAIN-SUFFIX,tcrcb.com
 DOMAIN-SUFFIX,tcrcsc.com
-DOMAIN-SUFFIX,tcs-y.com
 DOMAIN-SUFFIX,tcsae.org
 DOMAIN-SUFFIX,tcsasac.com
 DOMAIN-SUFFIX,tcsdk.com
@@ -13950,7 +13909,6 @@ DOMAIN-SUFFIX,tianqicloud.com
 DOMAIN-SUFFIX,tianqihoubao.com
 DOMAIN-SUFFIX,tianqiip.com
 DOMAIN-SUFFIX,tianqijun.com
-DOMAIN-SUFFIX,tianqilithium.com
 DOMAIN-SUFFIX,tianqistatic.com
 DOMAIN-SUFFIX,tianqiweiqi.com
 DOMAIN-SUFFIX,tianqiyubao3.com
@@ -17074,3 +17032,44 @@ DOMAIN-SUFFIX,uqude.com
 DOMAIN-SUFFIX,uqulive.com
 DOMAIN-SUFFIX,uqz.com
 DOMAIN-SUFFIX,urart.cc
+DOMAIN-SUFFIX,urbanchina.org
+DOMAIN-SUFFIX,urbanmatters.com
+DOMAIN-SUFFIX,urbetter.com
+DOMAIN-SUFFIX,urbetter.net
+DOMAIN-SUFFIX,urbtix.hk
+DOMAIN-SUFFIX,urcb.com
+DOMAIN-SUFFIX,urcove-hotels.com
+DOMAIN-SUFFIX,urhimalayanak.com
+DOMAIN-SUFFIX,uri6.com
+DOMAIN-SUFFIX,uril6.com
+DOMAIN-SUFFIX,uriminzokkiri.com
+DOMAIN-SUFFIX,urit.com
+DOMAIN-SUFFIX,uritebio.com
+DOMAIN-SUFFIX,uritest.com
+DOMAIN-SUFFIX,uriwh.com
+DOMAIN-SUFFIX,url.cy
+DOMAIN-SUFFIX,urldance.com
+DOMAIN-SUFFIX,urlos.com
+DOMAIN-SUFFIX,urlsecajog.com
+DOMAIN-SUFFIX,uroandrologyseries.com
+DOMAIN-SUFFIX,urocancer.org
+DOMAIN-SUFFIX,urovo.com
+DOMAIN-SUFFIX,urovoworld.com
+DOMAIN-SUFFIX,urq7wvyumzfdi5.com
+DOMAIN-SUFFIX,urs-china.com
+DOMAIN-SUFFIX,ursb.me
+DOMAIN-SUFFIX,urtrust.com
+DOMAIN-SUFFIX,urumqi-air.com
+DOMAIN-SUFFIX,urumqimarathon.com
+DOMAIN-SUFFIX,urumqimtr.com
+DOMAIN-SUFFIX,us-ag2-api.dji.com
+DOMAIN-SUFFIX,us-qianzheng.com
+DOMAIN-SUFFIX,us0.me
+DOMAIN-SUFFIX,usa-gam.com
+DOMAIN-SUFFIX,usa-idc.com
+DOMAIN-SUFFIX,usaas.net
+DOMAIN-SUFFIX,usaedu.net
+DOMAIN-SUFFIX,usaeu.com
+DOMAIN-SUFFIX,usagoodclothes.com
+DOMAIN-SUFFIX,usao8.com
+DOMAIN-SUFFIX,usaphoenixnews.com

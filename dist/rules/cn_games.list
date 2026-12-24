@@ -1,6 +1,6 @@
 # Group: 🎮 国内游戏 (cn_games)
-# Updated: 2026-12-23 23:58 UTC
-# Rules: 36 (group_total=36, raw=56, local_dup=19, cross_conflict=1, parent_shadow=0)
+# Updated: 2026-12-24 23:56 UTC
+# Rules: 34 (group_total=34, raw=52, local_dup=17, cross_conflict=1, parent_shadow=0)
 
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,gog.qtlglb.com
@@ -29,9 +29,7 @@ DOMAIN-SUFFIX,st.dl.eccdnx.com
 DOMAIN-SUFFIX,st.dl.pinyuncloud.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steampowered.com.8686c.com
-DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamstatic.com.8686c.com
-DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,supermariobros.com.cn
 DOMAIN-SUFFIX,supersmashbros.cn
 DOMAIN-SUFFIX,supersmashbros.com.cn

@@ -1,6 +1,6 @@
 # Group: Ⓜ️ 微软服务 (microsoft)
-# Updated: 2026-12-23 23:58 UTC
-# Rules: 382 (group_total=382, raw=760, local_dup=27, cross_conflict=351, parent_shadow=0)
+# Updated: 2026-12-24 23:56 UTC
+# Rules: 385 (group_total=385, raw=713, local_dup=17, cross_conflict=311, parent_shadow=0)
 
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
@@ -11,6 +11,7 @@ DOMAIN,statics-marketingsites-eas-ms-com.akamaized.net
 DOMAIN,statics-marketingsites-eus-ms-com.akamaized.net
 DOMAIN,statics-marketingsites-wcus-ms-com.akamaized.net
 DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,a-msedge.net
 DOMAIN-SUFFIX,aadrm.com
 DOMAIN-SUFFIX,aka.ms
@@ -281,9 +282,12 @@ DOMAIN-SUFFIX,office
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office365.com
-DOMAIN-SUFFIX,onedrive
+DOMAIN-SUFFIX,onedrive.co
+DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.com
-DOMAIN-SUFFIX,onedriveupdater
+DOMAIN-SUFFIX,onedrive.eu
+DOMAIN-SUFFIX,onedrive.net
+DOMAIN-SUFFIX,onedrive.org
 DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,onestore.ms
@@ -323,7 +327,6 @@ DOMAIN-SUFFIX,skypeassets.com
 DOMAIN-SUFFIX,skypeassets.net
 DOMAIN-SUFFIX,skypedata.akadns.net
 DOMAIN-SUFFIX,spo-msedge.net
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,staffhub.ms
 DOMAIN-SUFFIX,start.com
 DOMAIN-SUFFIX,successwithteams.com

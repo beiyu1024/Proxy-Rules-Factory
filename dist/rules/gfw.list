@@ -1,6 +1,6 @@
 # Group: 🧱 防火长城 (gfw)
-# Updated: 2026-12-23 23:58 UTC
-# Rules: 4459 (group_total=4459, raw=14087, local_dup=9052, cross_conflict=548, parent_shadow=28)
+# Updated: 2026-12-24 23:56 UTC
+# Rules: 4458 (group_total=4458, raw=14085, local_dup=9050, cross_conflict=549, parent_shadow=28)
 
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
@@ -138,7 +138,6 @@ DOMAIN-SUFFIX,afreecatv.com
 DOMAIN-SUFFIX,agnesb.fr
 DOMAIN-SUFFIX,agoogleaday.com
 DOMAIN-SUFFIX,agro.hk
-DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,aicu.cc
 DOMAIN-SUFFIX,aidc.com.tw
 DOMAIN-SUFFIX,aihub.top
