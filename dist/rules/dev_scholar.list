@@ -1,6 +1,6 @@
 # Group: 💻 开发与学术 (dev_scholar)
-# Updated: 2026-12-24 23:56 UTC
-# Rules: 1473 (group_total=1473, raw=1587, local_dup=87, cross_conflict=27, parent_shadow=0)
+# Updated: 2026-12-25 23:43 UTC
+# Rules: 1475 (group_total=1475, raw=1589, local_dup=87, cross_conflict=27, parent_shadow=0)
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -1348,6 +1348,7 @@ DOMAIN-SUFFIX,venmo.com
 DOMAIN-SUFFIX,venmo.info
 DOMAIN-SUFFIX,venmo.net
 DOMAIN-SUFFIX,venmo.org
+DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
@@ -1357,6 +1358,7 @@ DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vercel.dev
 DOMAIN-SUFFIX,vercel.events
+DOMAIN-SUFFIX,vercel.link
 DOMAIN-SUFFIX,vercel.live
 DOMAIN-SUFFIX,vercel.pub
 DOMAIN-SUFFIX,vercel.sh

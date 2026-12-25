@@ -1,9 +1,7 @@
 # Group: 🤖 Claude & AI (ai_other)
-# Updated: 2026-12-24 23:56 UTC
-# Rules: 166 (group_total=166, raw=529, local_dup=275, cross_conflict=81, parent_shadow=7)
+# Updated: 2026-12-25 23:43 UTC
+# Rules: 162 (group_total=162, raw=532, local_dup=279, cross_conflict=84, parent_shadow=7)
 
-DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
-DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
@@ -15,8 +13,6 @@ DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,agentclientprotocol.com
-DOMAIN-SUFFIX,ai.dev
-DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,ant.dev
