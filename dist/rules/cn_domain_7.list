@@ -1,72 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 7/7]
-# Updated: 2026-12-25 23:43 UTC
-# Rules: 1673 (group_total=105623, raw=107680, local_dup=5, cross_conflict=2006, parent_shadow=46)
+# Updated: 2026-12-26 23:24 UTC
+# Rules: 1609 (group_total=105560, raw=107618, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
-DOMAIN-SUFFIX,zjqingshan.com
-DOMAIN-SUFFIX,zjqinzijianding.com
-DOMAIN-SUFFIX,zjqsysj.com
-DOMAIN-SUFFIX,zjqzsy.com
-DOMAIN-SUFFIX,zjradiology.org
-DOMAIN-SUFFIX,zjrc.com
-DOMAIN-SUFFIX,zjrc.net
-DOMAIN-SUFFIX,zjrcu.com
-DOMAIN-SUFFIX,zjrdl.com
-DOMAIN-SUFFIX,zjrh.net
-DOMAIN-SUFFIX,zjriji.com
-DOMAIN-SUFFIX,zjrob.com
-DOMAIN-SUFFIX,zjrongli.com
-DOMAIN-SUFFIX,zjrq.com
-DOMAIN-SUFFIX,zjrqchina.com
-DOMAIN-SUFFIX,zjrtv.vip
-DOMAIN-SUFFIX,zjrunqiang.com
-DOMAIN-SUFFIX,zjrxz.com
-DOMAIN-SUFFIX,zjsairport.com
-DOMAIN-SUFFIX,zjsaisi.com
-DOMAIN-SUFFIX,zjsaisiet.com
-DOMAIN-SUFFIX,zjsalt.com
-DOMAIN-SUFFIX,zjsanji.com
-DOMAIN-SUFFIX,zjsanma.com
-DOMAIN-SUFFIX,zjsaz.com
-DOMAIN-SUFFIX,zjsbigdata.com
-DOMAIN-SUFFIX,zjscdb.com
-DOMAIN-SUFFIX,zjsck.com
-DOMAIN-SUFFIX,zjscs.com
-DOMAIN-SUFFIX,zjsdbjt.com
-DOMAIN-SUFFIX,zjseaport.com
-DOMAIN-SUFFIX,zjsee.org
-DOMAIN-SUFFIX,zjsfdc.com
-DOMAIN-SUFFIX,zjsftc.com
-DOMAIN-SUFFIX,zjsgjs.com
-DOMAIN-SUFFIX,zjshangfeng.com
-DOMAIN-SUFFIX,zjshcl.com
-DOMAIN-SUFFIX,zjshibao.com
-DOMAIN-SUFFIX,zjshijian.com
-DOMAIN-SUFFIX,zjshining.com
-DOMAIN-SUFFIX,zjshipyard.com
-DOMAIN-SUFFIX,zjshjkj.com
-DOMAIN-SUFFIX,zjshuangtu.com
-DOMAIN-SUFFIX,zjshuhao.com
-DOMAIN-SUFFIX,zjshulong.com
-DOMAIN-SUFFIX,zjshuo.com
-DOMAIN-SUFFIX,zjshwl.com
-DOMAIN-SUFFIX,zjsjcjt.com
-DOMAIN-SUFFIX,zjsjjjt.com
-DOMAIN-SUFFIX,zjsjky.com
-DOMAIN-SUFFIX,zjsjty.com
-DOMAIN-SUFFIX,zjsjtz.com
-DOMAIN-SUFFIX,zjskgr.com
-DOMAIN-SUFFIX,zjskjt.com
-DOMAIN-SUFFIX,zjslep.com
-DOMAIN-SUFFIX,zjslzh.com
-DOMAIN-SUFFIX,zjsms.com
-DOMAIN-SUFFIX,zjspas.com
-DOMAIN-SUFFIX,zjssjt.com
-DOMAIN-SUFFIX,zjsszsjy.com
-DOMAIN-SUFFIX,zjsta.org
-DOMAIN-SUFFIX,zjstar-electric.com
-DOMAIN-SUFFIX,zjstm.org
-DOMAIN-SUFFIX,zjstv.com
-DOMAIN-SUFFIX,zjsuntex.com
 DOMAIN-SUFFIX,zjsw.org
 DOMAIN-SUFFIX,zjswxpx.com
 DOMAIN-SUFFIX,zjsxkj.com
@@ -153,6 +88,7 @@ DOMAIN-SUFFIX,zjxhxny.com
 DOMAIN-SUFFIX,zjxindongyang.com
 DOMAIN-SUFFIX,zjxindu.com
 DOMAIN-SUFFIX,zjxinghe.com
+DOMAIN-SUFFIX,zjxingyun.xin
 DOMAIN-SUFFIX,zjxinyun.com
 DOMAIN-SUFFIX,zjxjrc.com
 DOMAIN-SUFFIX,zjxlmb.com

@@ -1,26 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 2/7]
-# Updated: 2026-12-25 23:43 UTC
-# Rules: 17225 (group_total=105623, raw=107680, local_dup=5, cross_conflict=2006, parent_shadow=46)
+# Updated: 2026-12-26 23:24 UTC
+# Rules: 17223 (group_total=105560, raw=107618, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
-DOMAIN-SUFFIX,cdslsxh.com
-DOMAIN-SUFFIX,cdslsxh.org
-DOMAIN-SUFFIX,cdsme.com
-DOMAIN-SUFFIX,cdsnzx.com
-DOMAIN-SUFFIX,cdspace.net
-DOMAIN-SUFFIX,cdsslz.net
-DOMAIN-SUFFIX,cdsuns.com
-DOMAIN-SUFFIX,cdswjs.com
-DOMAIN-SUFFIX,cdswx.net
-DOMAIN-SUFFIX,cdsxdd.com
-DOMAIN-SUFFIX,cdsxlc.com
-DOMAIN-SUFFIX,cdt-ec.com
-DOMAIN-SUFFIX,cdt-md.com
-DOMAIN-SUFFIX,cdt-re.com
-DOMAIN-SUFFIX,cdtcxh.org
-DOMAIN-SUFFIX,cdthunder.com
-DOMAIN-SUFFIX,cdtianda.com
-DOMAIN-SUFFIX,cdtkdw.com
-DOMAIN-SUFFIX,cdtlev.com
 DOMAIN-SUFFIX,cdtlxx.net
 DOMAIN-SUFFIX,cdtszn.net
 DOMAIN-SUFFIX,cdttp.com
@@ -453,7 +434,6 @@ DOMAIN-SUFFIX,cguardian.com
 DOMAIN-SUFFIX,cgufo.com
 DOMAIN-SUFFIX,cguiw.com
 DOMAIN-SUFFIX,cgutech.com
-DOMAIN-SUFFIX,cgvoo.com
 DOMAIN-SUFFIX,cgwang.com
 DOMAIN-SUFFIX,cgwenjian.com
 DOMAIN-SUFFIX,cgwic.com
@@ -2309,7 +2289,6 @@ DOMAIN-SUFFIX,chinemiss.com
 DOMAIN-SUFFIX,chinese-no1.com
 DOMAIN-SUFFIX,chinese315.org
 DOMAIN-SUFFIX,chineseacc.com
-DOMAIN-SUFFIX,chineseafs.org
 DOMAIN-SUFFIX,chineseall.com
 DOMAIN-SUFFIX,chinesechip.com
 DOMAIN-SUFFIX,chinesecio.com
@@ -2417,7 +2396,6 @@ DOMAIN-SUFFIX,chn-cstc.com
 DOMAIN-SUFFIX,chn-das.com
 DOMAIN-SUFFIX,chn0769.com
 DOMAIN-SUFFIX,chn112.com
-DOMAIN-SUFFIX,chnart.com
 DOMAIN-SUFFIX,chnau99999.com
 DOMAIN-SUFFIX,chnboxing.com
 DOMAIN-SUFFIX,chnbsg.com
@@ -6267,7 +6245,6 @@ DOMAIN-SUFFIX,ctfile.com
 DOMAIN-SUFFIX,ctfile.net
 DOMAIN-SUFFIX,ctfmall.com
 DOMAIN-SUFFIX,ctfo.com
-DOMAIN-SUFFIX,ctftools.com
 DOMAIN-SUFFIX,ctfund.com
 DOMAIN-SUFFIX,ctgapp.com
 DOMAIN-SUFFIX,ctgcdn.biz
@@ -7017,7 +6994,6 @@ DOMAIN-SUFFIX,dachengzi.net
 DOMAIN-SUFFIX,dachkj.com
 DOMAIN-SUFFIX,dachuanchina.com
 DOMAIN-SUFFIX,dachuizichan.com
-DOMAIN-SUFFIX,dachun.tv
 DOMAIN-SUFFIX,dada114.net
 DOMAIN-SUFFIX,dada360.com
 DOMAIN-SUFFIX,dadaabc.com
@@ -7939,7 +7915,6 @@ DOMAIN-SUFFIX,ddztv.com
 DOMAIN-SUFFIX,ddzui.com
 DOMAIN-SUFFIX,ddzuwu.com
 DOMAIN-SUFFIX,de-ele.com
-DOMAIN-SUFFIX,de-moe.org
 DOMAIN-SUFFIX,de-tencentclb.cloud
 DOMAIN-SUFFIX,de-tencentclb.com
 DOMAIN-SUFFIX,de-tencentclb.net
@@ -11901,7 +11876,6 @@ DOMAIN-SUFFIX,emengju.com
 DOMAIN-SUFFIX,emeok.com
 DOMAIN-SUFFIX,emepu.com
 DOMAIN-SUFFIX,emeratech.com
-DOMAIN-SUFFIX,emergencyexit.xyz
 DOMAIN-SUFFIX,emfuture.com
 DOMAIN-SUFFIX,eminsheng.com
 DOMAIN-SUFFIX,emjianshen.com
@@ -13042,7 +13016,6 @@ DOMAIN-SUFFIX,fan88.com
 DOMAIN-SUFFIX,fanai.com
 DOMAIN-SUFFIX,fanbook.mobi
 DOMAIN-SUFFIX,fancl-vip.com
-DOMAIN-SUFFIX,fancyapi.com
 DOMAIN-SUFFIX,fancydmp.com
 DOMAIN-SUFFIX,fancydsp.com
 DOMAIN-SUFFIX,fancyecommerce.com
@@ -14107,7 +14080,6 @@ DOMAIN-SUFFIX,firstpvm.com
 DOMAIN-SUFFIX,firsunbioscience.com
 DOMAIN-SUFFIX,firwinds.site
 DOMAIN-SUFFIX,fiscan007.com
-DOMAIN-SUFFIX,fisdhu.com
 DOMAIN-SUFFIX,fish2bird.com
 DOMAIN-SUFFIX,fish3000.com
 DOMAIN-SUFFIX,fishcn.com
@@ -15561,7 +15533,6 @@ DOMAIN-SUFFIX,fzjs.work
 DOMAIN-SUFFIX,fzjxr.com
 DOMAIN-SUFFIX,fzjxw.com
 DOMAIN-SUFFIX,fzkjg.com
-DOMAIN-SUFFIX,fzl7.com
 DOMAIN-SUFFIX,fzlawyers.net
 DOMAIN-SUFFIX,fzlft.com
 DOMAIN-SUFFIX,fzlizhi.net
@@ -16896,7 +16867,6 @@ DOMAIN-SUFFIX,getmarkman.com
 DOMAIN-SUFFIX,getpm.com
 DOMAIN-SUFFIX,getquicker.net
 DOMAIN-SUFFIX,getrebuild.com
-DOMAIN-SUFFIX,getsurfboard.com
 DOMAIN-SUFFIX,gettopacoustic.com
 DOMAIN-SUFFIX,getu.fun
 DOMAIN-SUFFIX,getui.com
@@ -17227,3 +17197,31 @@ DOMAIN-SUFFIX,giltworld.com
 DOMAIN-SUFFIX,gimcyun.com
 DOMAIN-SUFFIX,gimmgimm.com
 DOMAIN-SUFFIX,gimoo.net
+DOMAIN-SUFFIX,gimsh.com
+DOMAIN-SUFFIX,gin-vue-admin.com
+DOMAIN-SUFFIX,ginde.com
+DOMAIN-SUFFIX,ginfon.com
+DOMAIN-SUFFIX,gingerbreadstudio.cc
+DOMAIN-SUFFIX,gingyan.com
+DOMAIN-SUFFIX,ginlong.com
+DOMAIN-SUFFIX,ginshio.org
+DOMAIN-SUFFIX,ginwa.com
+DOMAIN-SUFFIX,ginza7.win
+DOMAIN-SUFFIX,gio.ren
+DOMAIN-SUFFIX,gioccc.com
+DOMAIN-SUFFIX,giocdn.com
+DOMAIN-SUFFIX,gionee.com
+DOMAIN-SUFFIX,gionee.net
+DOMAIN-SUFFIX,gioneemobile.net
+DOMAIN-SUFFIX,gioner.com
+DOMAIN-SUFFIX,giordano.com
+DOMAIN-SUFFIX,giorgiomorandihotels.com
+DOMAIN-SUFFIX,giraff3.com
+DOMAIN-SUFFIX,girdear.net
+DOMAIN-SUFFIX,girl13.com
+DOMAIN-SUFFIX,girls-frontline.com
+DOMAIN-SUFFIX,girlsfighters.com
+DOMAIN-SUFFIX,girlw.net
+DOMAIN-SUFFIX,giscafer.com
+DOMAIN-SUFFIX,giserdqy.com
+DOMAIN-SUFFIX,gishai.com

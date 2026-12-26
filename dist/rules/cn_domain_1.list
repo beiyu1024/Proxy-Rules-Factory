@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 1/7]
-# Updated: 2026-12-25 23:43 UTC
-# Rules: 17771 (group_total=105623, raw=107680, local_dup=5, cross_conflict=2006, parent_shadow=46)
+# Updated: 2026-12-26 23:24 UTC
+# Rules: 17771 (group_total=105560, raw=107618, local_dup=5, cross_conflict=2007, parent_shadow=46)
 
 DOMAIN-SUFFIX,0.xn--czrs0t
 DOMAIN-SUFFIX,0.xn--unup4y
@@ -306,7 +306,6 @@ DOMAIN-SUFFIX,027zb.com
 DOMAIN-SUFFIX,027zikao.com
 DOMAIN-SUFFIX,027zpw.com
 DOMAIN-SUFFIX,028-xhxgt.com
-DOMAIN-SUFFIX,0289kh1448.xin
 DOMAIN-SUFFIX,028csc.com
 DOMAIN-SUFFIX,028desite.com
 DOMAIN-SUFFIX,028f.com
@@ -909,7 +908,6 @@ DOMAIN-SUFFIX,0l7mqk1284.xin
 DOMAIN-SUFFIX,0leb5s268.xin
 DOMAIN-SUFFIX,0lircg1235.xin
 DOMAIN-SUFFIX,0m7eaq04292.xin
-DOMAIN-SUFFIX,0mbvyf1437.xin
 DOMAIN-SUFFIX,0me14c18373.xin
 DOMAIN-SUFFIX,0mfqi124198.xin
 DOMAIN-SUFFIX,0mk9ht2449.xin
@@ -3869,7 +3867,6 @@ DOMAIN-SUFFIX,3dmgame.hk
 DOMAIN-SUFFIX,3dmgame.net
 DOMAIN-SUFFIX,3dmjiasu.com
 DOMAIN-SUFFIX,3dmomoda.com
-DOMAIN-SUFFIX,3dmxku.com
 DOMAIN-SUFFIX,3doe.com
 DOMAIN-SUFFIX,3dsjw.com
 DOMAIN-SUFFIX,3dsnail.com
@@ -4243,7 +4240,6 @@ DOMAIN-SUFFIX,45fan.com
 DOMAIN-SUFFIX,45inst.com
 DOMAIN-SUFFIX,45io.com
 DOMAIN-SUFFIX,45it.com
-DOMAIN-SUFFIX,45ns.com
 DOMAIN-SUFFIX,45r.com
 DOMAIN-SUFFIX,45te.com
 DOMAIN-SUFFIX,45win.com
@@ -4874,7 +4870,6 @@ DOMAIN-SUFFIX,51qumi.com
 DOMAIN-SUFFIX,51quzhe.com
 DOMAIN-SUFFIX,51race.com
 DOMAIN-SUFFIX,51rc.com
-DOMAIN-SUFFIX,51read.site
 DOMAIN-SUFFIX,51recovery.com
 DOMAIN-SUFFIX,51rencai.com
 DOMAIN-SUFFIX,51render.com
@@ -6582,7 +6577,6 @@ DOMAIN-SUFFIX,71714.com
 DOMAIN-SUFFIX,7172737.com
 DOMAIN-SUFFIX,7176.com
 DOMAIN-SUFFIX,717c.com
-DOMAIN-SUFFIX,717down.com
 DOMAIN-SUFFIX,71908.com
 DOMAIN-SUFFIX,7192.com
 DOMAIN-SUFFIX,719400.com
@@ -7012,7 +7006,6 @@ DOMAIN-SUFFIX,7yundns.com
 DOMAIN-SUFFIX,7yylucky.com
 DOMAIN-SUFFIX,7yz.com
 DOMAIN-SUFFIX,7yzone.com
-DOMAIN-SUFFIX,7z4bz6e2cp.world
 DOMAIN-SUFFIX,7zhan.com
 DOMAIN-SUFFIX,7zkj.com
 DOMAIN-SUFFIX,7zm.com
@@ -7215,7 +7208,6 @@ DOMAIN-SUFFIX,848.com
 DOMAIN-SUFFIX,848.tv
 DOMAIN-SUFFIX,849558.com
 DOMAIN-SUFFIX,84ke.com
-DOMAIN-SUFFIX,84ktv.com
 DOMAIN-SUFFIX,84ny.com
 DOMAIN-SUFFIX,850718.xyz
 DOMAIN-SUFFIX,85229666.com
@@ -7958,6 +7950,7 @@ DOMAIN-SUFFIX,95013.com
 DOMAIN-SUFFIX,95021.com
 DOMAIN-SUFFIX,95081.com
 DOMAIN-SUFFIX,950901.com
+DOMAIN-SUFFIX,950k835945.cc
 DOMAIN-SUFFIX,95105105.com
 DOMAIN-SUFFIX,95105369.com
 DOMAIN-SUFFIX,95105555.com
@@ -8516,8 +8509,6 @@ DOMAIN-SUFFIX,a5idc.net
 DOMAIN-SUFFIX,a5j.cc
 DOMAIN-SUFFIX,a5lt.com
 DOMAIN-SUFFIX,a5xiazai.com
-DOMAIN-SUFFIX,a6api.com
-DOMAIN-SUFFIX,a6api.vip
 DOMAIN-SUFFIX,a6h8.com
 DOMAIN-SUFFIX,a700in.ren
 DOMAIN-SUFFIX,a766.com
@@ -9528,7 +9519,6 @@ DOMAIN-SUFFIX,aier0755.com
 DOMAIN-SUFFIX,aier0771.com
 DOMAIN-SUFFIX,aier0775.com
 DOMAIN-SUFFIX,aierchina.com
-DOMAIN-SUFFIX,aierfano.com
 DOMAIN-SUFFIX,aierhb.com
 DOMAIN-SUFFIX,aierhs.com
 DOMAIN-SUFFIX,aierlz.com
@@ -9736,7 +9726,6 @@ DOMAIN-SUFFIX,aiqiangua.com
 DOMAIN-SUFFIX,aiqianxq.com
 DOMAIN-SUFFIX,aiqibaba.com
 DOMAIN-SUFFIX,aiqicha.com
-DOMAIN-SUFFIX,aiqiche.com
 DOMAIN-SUFFIX,aiqin.com
 DOMAIN-SUFFIX,aiqisoft.com
 DOMAIN-SUFFIX,aiqiye.cc
@@ -10728,7 +10717,6 @@ DOMAIN-SUFFIX,annelhair.com
 DOMAIN-SUFFIX,annhe.net
 DOMAIN-SUFFIX,anniekids.net
 DOMAIN-SUFFIX,annil.com
-DOMAIN-SUFFIX,annoron.com
 DOMAIN-SUFFIX,annto.com
 DOMAIN-SUFFIX,annuoxun.com
 DOMAIN-SUFFIX,anoah.com
@@ -10879,7 +10867,6 @@ DOMAIN-SUFFIX,anye.xyz
 DOMAIN-SUFFIX,anyelse.com
 DOMAIN-SUFFIX,anyew.com
 DOMAIN-SUFFIX,anyforprint.com
-DOMAIN-SUFFIX,anyforweb.com
 DOMAIN-SUFFIX,anygame.info
 DOMAIN-SUFFIX,anyihua.com
 DOMAIN-SUFFIX,anyimai.com
@@ -11662,7 +11649,6 @@ DOMAIN-SUFFIX,atacchina.com
 DOMAIN-SUFFIX,atanyu.com
 DOMAIN-SUFFIX,ataokeji.com
 DOMAIN-SUFFIX,atats.shop
-DOMAIN-SUFFIX,atbug.com
 DOMAIN-SUFFIX,atc-sh.com
 DOMAIN-SUFFIX,atcc360.com
 DOMAIN-SUFFIX,atchip.com
@@ -13108,7 +13094,6 @@ DOMAIN-SUFFIX,bbanp.com
 DOMAIN-SUFFIX,bbaod.com
 DOMAIN-SUFFIX,bbaqw.com
 DOMAIN-SUFFIX,bbb1415.com
-DOMAIN-SUFFIX,bbbaaa.com
 DOMAIN-SUFFIX,bbbao.com
 DOMAIN-SUFFIX,bbbtgo.com
 DOMAIN-SUFFIX,bbcagroup.com
@@ -15100,7 +15085,6 @@ DOMAIN-SUFFIX,bla01.com
 DOMAIN-SUFFIX,black-unique.com
 DOMAIN-SUFFIX,blackbirdsport.com
 DOMAIN-SUFFIX,blackdir.com
-DOMAIN-SUFFIX,blackeep.com
 DOMAIN-SUFFIX,blackh4t.org
 DOMAIN-SUFFIX,blackint3.com
 DOMAIN-SUFFIX,blackluxury.com
@@ -15946,7 +15930,6 @@ DOMAIN-SUFFIX,btcha.com
 DOMAIN-SUFFIX,btclass.net
 DOMAIN-SUFFIX,btcqingbao.com
 DOMAIN-SUFFIX,btcside.com
-DOMAIN-SUFFIX,btcwatch.com
 DOMAIN-SUFFIX,btcxue.com
 DOMAIN-SUFFIX,btd56.com
 DOMAIN-SUFFIX,btdair.com
@@ -16436,7 +16419,6 @@ DOMAIN-SUFFIX,c3x.me
 DOMAIN-SUFFIX,c4006.com
 DOMAIN-SUFFIX,c4008.com
 DOMAIN-SUFFIX,c437dfd45f96b488.com
-DOMAIN-SUFFIX,c4752e8a51.vip
 DOMAIN-SUFFIX,c4d.live
 DOMAIN-SUFFIX,c4datc.com
 DOMAIN-SUFFIX,c4dcn.com
@@ -16796,7 +16778,6 @@ DOMAIN-SUFFIX,canjio.com
 DOMAIN-SUFFIX,cankao100.com
 DOMAIN-SUFFIX,cankaoshouce.com
 DOMAIN-SUFFIX,cankaoxiaoxi.com
-DOMAIN-SUFFIX,cankaoxx.com
 DOMAIN-SUFFIX,canlanjy.com
 DOMAIN-SUFFIX,canonpumps.com
 DOMAIN-SUFFIX,canpoint.net
@@ -17773,3 +17754,22 @@ DOMAIN-SUFFIX,cdsjjy.com
 DOMAIN-SUFFIX,cdsjtech.com
 DOMAIN-SUFFIX,cdskdxyy.com
 DOMAIN-SUFFIX,cdsledu.net
+DOMAIN-SUFFIX,cdslsxh.com
+DOMAIN-SUFFIX,cdslsxh.org
+DOMAIN-SUFFIX,cdsme.com
+DOMAIN-SUFFIX,cdsnzx.com
+DOMAIN-SUFFIX,cdspace.net
+DOMAIN-SUFFIX,cdsslz.net
+DOMAIN-SUFFIX,cdsuns.com
+DOMAIN-SUFFIX,cdswjs.com
+DOMAIN-SUFFIX,cdswx.net
+DOMAIN-SUFFIX,cdsxdd.com
+DOMAIN-SUFFIX,cdsxlc.com
+DOMAIN-SUFFIX,cdt-ec.com
+DOMAIN-SUFFIX,cdt-md.com
+DOMAIN-SUFFIX,cdt-re.com
+DOMAIN-SUFFIX,cdtcxh.org
+DOMAIN-SUFFIX,cdthunder.com
+DOMAIN-SUFFIX,cdtianda.com
+DOMAIN-SUFFIX,cdtkdw.com
+DOMAIN-SUFFIX,cdtlev.com

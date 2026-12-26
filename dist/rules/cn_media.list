@@ -1,6 +1,6 @@
 # Group: 📺 国内媒体 (cn_media)
-# Updated: 2026-12-25 23:43 UTC
-# Rules: 1547 (group_total=1547, raw=1807, local_dup=206, cross_conflict=54, parent_shadow=0)
+# Updated: 2026-12-26 23:24 UTC
+# Rules: 1546 (group_total=1546, raw=1807, local_dup=206, cross_conflict=55, parent_shadow=0)
 
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,s1.hdslb.com.w.kunlunar.com
@@ -862,7 +862,6 @@ DOMAIN-SUFFIX,panplayable-toutiao.com
 DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
 DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
 DOMAIN-SUFFIX,pglstatp-toutiao-b.com
-DOMAIN-SUFFIX,pglstatp-toutiao.com
 DOMAIN-SUFFIX,picpic-ai.cn
 DOMAIN-SUFFIX,pinyin.cn
 DOMAIN-SUFFIX,pipix.com
