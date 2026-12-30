@@ -1,6 +1,6 @@
 # Group: 📺 国内媒体 (cn_media)
-# Updated: 2026-12-29 02:47 UTC
-# Rules: 1546 (group_total=1546, raw=1807, local_dup=206, cross_conflict=55, parent_shadow=0)
+# Updated: 2026-12-30 01:13 UTC
+# Rules: 1548 (group_total=1548, raw=1809, local_dup=206, cross_conflict=55, parent_shadow=0)
 
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,s1.hdslb.com.w.kunlunar.com
@@ -300,7 +300,9 @@ DOMAIN-SUFFIX,cache4ever.com
 DOMAIN-SUFFIX,cache666.com
 DOMAIN-SUFFIX,capcut.cn
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,cdn-go.cn
 DOMAIN-SUFFIX,cdnbuild.com
 DOMAIN-SUFFIX,cdnbuild.net

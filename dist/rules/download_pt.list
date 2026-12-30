@@ -1,6 +1,6 @@
 # Group: 📥 下载服务 (download_pt)
-# Updated: 2026-12-29 02:47 UTC
-# Rules: 289 (group_total=289, raw=385, local_dup=90, cross_conflict=0, parent_shadow=6)
+# Updated: 2026-12-30 01:13 UTC
+# Rules: 291 (group_total=291, raw=389, local_dup=92, cross_conflict=0, parent_shadow=6)
 
 DOMAIN,0d.kebhana.mx
 DOMAIN,1337.abcvg.info
@@ -105,6 +105,7 @@ DOMAIN,tr3.ysagin.top
 DOMAIN,tr4ck3r.duckdns.org
 DOMAIN,track3r.site
 DOMAIN,tracker.23794.top
+DOMAIN,tracker.2550505.my
 DOMAIN,tracker.6ahddutb1ucc3cp.ru
 DOMAIN,tracker.7471.top
 DOMAIN,tracker.aburaya.live
@@ -148,6 +149,7 @@ DOMAIN,tracker.hdarea.club
 DOMAIN,tracker.hismz.cn
 DOMAIN,tracker.ilibr.org
 DOMAIN,tracker.internetwarriors.net
+DOMAIN,tracker.iperson.xyz
 DOMAIN,tracker.ipfsscan.io
 DOMAIN,tracker.ipv6tracker.org
 DOMAIN,tracker.iro.moe

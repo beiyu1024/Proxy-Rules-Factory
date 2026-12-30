@@ -1,6 +1,6 @@
 # Group: 🧱 防火长城 (gfw)
-# Updated: 2026-12-29 02:47 UTC
-# Rules: 4499 (group_total=4499, raw=14211, local_dup=9132, cross_conflict=552, parent_shadow=28)
+# Updated: 2026-12-30 01:13 UTC
+# Rules: 4498 (group_total=4498, raw=14212, local_dup=9132, cross_conflict=553, parent_shadow=29)
 
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
@@ -1745,7 +1745,6 @@ DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,goofind.com
 DOMAIN-SUFFIX,google.ac
 DOMAIN-SUFFIX,google.af
-DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.com.nf
 DOMAIN-SUFFIX,google.eu
 DOMAIN-SUFFIX,google.gp
