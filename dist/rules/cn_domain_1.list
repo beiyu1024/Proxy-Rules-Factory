@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 1/7]
-# Updated: 2026-12-30 01:13 UTC
-# Rules: 17771 (group_total=105560, raw=107618, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-31 00:54 UTC
+# Rules: 17771 (group_total=105557, raw=107618, local_dup=5, cross_conflict=2010, parent_shadow=46)
 
 DOMAIN-SUFFIX,0.xn--czrs0t
 DOMAIN-SUFFIX,0.xn--unup4y
@@ -13199,7 +13199,6 @@ DOMAIN-SUFFIX,bcedns.com
 DOMAIN-SUFFIX,bcedns.net
 DOMAIN-SUFFIX,bcedocument.com
 DOMAIN-SUFFIX,bcegc.com
-DOMAIN-SUFFIX,bcehost.com
 DOMAIN-SUFFIX,bcehosts.com
 DOMAIN-SUFFIX,bceidaas.com
 DOMAIN-SUFFIX,bceimg.com
@@ -17773,3 +17772,4 @@ DOMAIN-SUFFIX,cdthunder.com
 DOMAIN-SUFFIX,cdtianda.com
 DOMAIN-SUFFIX,cdtkdw.com
 DOMAIN-SUFFIX,cdtlev.com
+DOMAIN-SUFFIX,cdtlxx.net

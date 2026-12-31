@@ -1,6 +1,6 @@
 # Group: 🤖 Claude & AI (ai_other)
-# Updated: 2026-12-30 01:13 UTC
-# Rules: 163 (group_total=163, raw=537, local_dup=281, cross_conflict=86, parent_shadow=7)
+# Updated: 2026-12-31 00:54 UTC
+# Rules: 163 (group_total=163, raw=539, local_dup=282, cross_conflict=87, parent_shadow=7)
 
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
@@ -84,7 +84,6 @@ DOMAIN-SUFFIX,envato.com
 DOMAIN-SUFFIX,envatousercontent.com
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com
 DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,grok.com
@@ -161,6 +160,7 @@ DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com

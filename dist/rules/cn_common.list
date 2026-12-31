@@ -1,6 +1,6 @@
 # Group: 🇨🇳 国内常用 (cn_common)
-# Updated: 2026-12-30 01:13 UTC
-# Rules: 1149 (group_total=1149, raw=1416, local_dup=257, cross_conflict=10, parent_shadow=0)
+# Updated: 2026-12-31 00:54 UTC
+# Rules: 1155 (group_total=1155, raw=1422, local_dup=257, cross_conflict=10, parent_shadow=0)
 
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,11222.cn
@@ -67,6 +67,7 @@ DOMAIN-SUFFIX,aedns.ru
 DOMAIN-SUFFIX,aeplatform.ru
 DOMAIN-SUFFIX,aestatic.net
 DOMAIN-SUFFIX,agconnect.link
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,airstarfinance.net
 DOMAIN-SUFFIX,ali-health.com
@@ -196,6 +197,7 @@ DOMAIN-SUFFIX,baidubcr.com
 DOMAIN-SUFFIX,baiducontent.com
 DOMAIN-SUFFIX,baidupcs.com
 DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -208,6 +210,7 @@ DOMAIN-SUFFIX,bce-cdn.cn
 DOMAIN-SUFFIX,bce-cdn.com
 DOMAIN-SUFFIX,bce-cdn.net
 DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,bcehost.com
 DOMAIN-SUFFIX,bcelive.com
 DOMAIN-SUFFIX,bcvbw.com
 DOMAIN-SUFFIX,bdcloudapi.com
@@ -429,6 +432,7 @@ DOMAIN-SUFFIX,cloudyuxi.com
 DOMAIN-SUFFIX,cloudzhongshan.com
 DOMAIN-SUFFIX,cloudzhuhai.com
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
 DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com
 DOMAIN-SUFFIX,cn-hangzhou.aliyuncs.com
@@ -437,10 +441,12 @@ DOMAIN-SUFFIX,cn-shanghai.aliyuncs.com
 DOMAIN-SUFFIX,cnzz.com
 DOMAIN-SUFFIX,combofin.com
 DOMAIN-SUFFIX,cueme.cn
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,cza84.cn
 DOMAIN-SUFFIX,damai.cn
 DOMAIN-SUFFIX,danniao.com
 DOMAIN-SUFFIX,dao123.com
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
 DOMAIN-SUFFIX,dayu.com
 DOMAIN-SUFFIX,dbank.com
 DOMAIN-SUFFIX,dbankcdn.cn

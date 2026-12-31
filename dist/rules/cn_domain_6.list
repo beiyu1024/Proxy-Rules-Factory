@@ -1,8 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 6/7]
-# Updated: 2026-12-30 01:13 UTC
-# Rules: 17185 (group_total=105560, raw=107618, local_dup=5, cross_conflict=2007, parent_shadow=46)
+# Updated: 2026-12-31 00:54 UTC
+# Rules: 17185 (group_total=105557, raw=107618, local_dup=5, cross_conflict=2010, parent_shadow=46)
 
-DOMAIN-SUFFIX,usw-tencentclb.cloud
 DOMAIN-SUFFIX,usw-tencentclb.com
 DOMAIN-SUFFIX,usw-tencentclb.net
 DOMAIN-SUFFIX,usw-tencentclb.work
@@ -4071,7 +4070,6 @@ DOMAIN-SUFFIX,wordscan.net
 DOMAIN-SUFFIX,wordscheck.com
 DOMAIN-SUFFIX,wordstorming.com
 DOMAIN-SUFFIX,wordsunny.com
-DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,workbuddy.link
 DOMAIN-SUFFIX,workec.com
@@ -17187,3 +17185,5 @@ DOMAIN-SUFFIX,zjstar-electric.com
 DOMAIN-SUFFIX,zjstm.org
 DOMAIN-SUFFIX,zjstv.com
 DOMAIN-SUFFIX,zjsuntex.com
+DOMAIN-SUFFIX,zjsw.org
+DOMAIN-SUFFIX,zjswxpx.com

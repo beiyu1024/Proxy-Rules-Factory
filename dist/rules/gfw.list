@@ -1,6 +1,6 @@
 # Group: 🧱 防火长城 (gfw)
-# Updated: 2026-12-30 01:13 UTC
-# Rules: 4498 (group_total=4498, raw=14212, local_dup=9132, cross_conflict=553, parent_shadow=29)
+# Updated: 2026-12-31 00:54 UTC
+# Rules: 4499 (group_total=4499, raw=14215, local_dup=9133, cross_conflict=554, parent_shadow=29)
 
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
@@ -3980,6 +3980,7 @@ DOMAIN-SUFFIX,usma.edu
 DOMAIN-SUFFIX,usno.navy.mil
 DOMAIN-SUFFIX,ustibetcommittee.org
 DOMAIN-SUFFIX,ustream.tv
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,utopianpal.com
 DOMAIN-SUFFIX,uujiasu.com
 DOMAIN-SUFFIX,uukanshu.com
