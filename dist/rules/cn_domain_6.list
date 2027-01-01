@@ -1,9 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 6/7]
-# Updated: 2026-12-31 00:54 UTC
-# Rules: 17185 (group_total=105557, raw=107618, local_dup=5, cross_conflict=2010, parent_shadow=46)
+# Updated: 2027-01-01 01:13 UTC
+# Rules: 17186 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
 
-DOMAIN-SUFFIX,usw-tencentclb.com
-DOMAIN-SUFFIX,usw-tencentclb.net
 DOMAIN-SUFFIX,usw-tencentclb.work
 DOMAIN-SUFFIX,utan.com
 DOMAIN-SUFFIX,utanbaby.com
@@ -17187,3 +17185,6 @@ DOMAIN-SUFFIX,zjstv.com
 DOMAIN-SUFFIX,zjsuntex.com
 DOMAIN-SUFFIX,zjsw.org
 DOMAIN-SUFFIX,zjswxpx.com
+DOMAIN-SUFFIX,zjsxkj.com
+DOMAIN-SUFFIX,zjsxrz.com
+DOMAIN-SUFFIX,zjsxss.com

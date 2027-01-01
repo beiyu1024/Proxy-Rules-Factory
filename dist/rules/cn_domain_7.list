@@ -1,10 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 7/7]
-# Updated: 2026-12-31 00:54 UTC
-# Rules: 1607 (group_total=105557, raw=107618, local_dup=5, cross_conflict=2010, parent_shadow=46)
+# Updated: 2027-01-01 01:13 UTC
+# Rules: 1604 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
 
-DOMAIN-SUFFIX,zjsxkj.com
-DOMAIN-SUFFIX,zjsxrz.com
-DOMAIN-SUFFIX,zjsxss.com
 DOMAIN-SUFFIX,zjsyyhyxh.com
 DOMAIN-SUFFIX,zjszbank.com
 DOMAIN-SUFFIX,zjszjz.com

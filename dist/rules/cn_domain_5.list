@@ -1,9 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 5/7]
-# Updated: 2026-12-31 00:54 UTC
-# Rules: 17075 (group_total=105557, raw=107618, local_dup=5, cross_conflict=2010, parent_shadow=46)
+# Updated: 2027-01-01 01:13 UTC
+# Rules: 17075 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
 
-DOMAIN-SUFFIX,qiankun6.com
-DOMAIN-SUFFIX,qiankungroup.com
 DOMAIN-SUFFIX,qiankunshopping.com
 DOMAIN-SUFFIX,qiankunxin.com
 DOMAIN-SUFFIX,qianlai778.com
@@ -17077,3 +17075,5 @@ DOMAIN-SUFFIX,usuredata.com
 DOMAIN-SUFFIX,usus.ltd
 DOMAIN-SUFFIX,usuuu.com
 DOMAIN-SUFFIX,usw-tencentclb.cloud
+DOMAIN-SUFFIX,usw-tencentclb.com
+DOMAIN-SUFFIX,usw-tencentclb.net

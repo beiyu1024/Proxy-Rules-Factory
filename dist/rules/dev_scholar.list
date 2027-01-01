@@ -1,6 +1,6 @@
 # Group: 💻 开发与学术 (dev_scholar)
-# Updated: 2026-12-31 00:54 UTC
-# Rules: 1455 (group_total=1455, raw=1552, local_dup=68, cross_conflict=29, parent_shadow=0)
+# Updated: 2027-01-01 01:13 UTC
+# Rules: 1456 (group_total=1456, raw=1553, local_dup=68, cross_conflict=29, parent_shadow=0)
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -1092,6 +1092,7 @@ DOMAIN-SUFFIX,pppds.com
 DOMAIN-SUFFIX,princeton.edu
 DOMAIN-SUFFIX,projecteuclid.org
 DOMAIN-SUFFIX,proquest.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,psyccareers.com
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,putty.org

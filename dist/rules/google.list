@@ -1,6 +1,6 @@
 # Group: 🔎 谷歌服务 (google)
-# Updated: 2026-12-31 00:54 UTC
-# Rules: 658 (group_total=658, raw=984, local_dup=93, cross_conflict=233, parent_shadow=0)
+# Updated: 2027-01-01 01:13 UTC
+# Rules: 660 (group_total=660, raw=986, local_dup=93, cross_conflict=233, parent_shadow=0)
 
 DOMAIN,apps5.oingo.com
 DOMAIN,avail.googleflights.net
@@ -45,6 +45,7 @@ DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -471,6 +472,7 @@ DOMAIN-SUFFIX,googleearth.com
 DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googleoptimize-cn.com

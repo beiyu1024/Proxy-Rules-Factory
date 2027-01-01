@@ -1,6 +1,6 @@
 # Group: 🇨🇳 国内常用 (cn_common)
-# Updated: 2026-12-31 00:54 UTC
-# Rules: 1155 (group_total=1155, raw=1422, local_dup=257, cross_conflict=10, parent_shadow=0)
+# Updated: 2027-01-01 01:13 UTC
+# Rules: 1156 (group_total=1156, raw=1423, local_dup=257, cross_conflict=10, parent_shadow=0)
 
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,11222.cn
@@ -511,6 +511,7 @@ DOMAIN-SUFFIX,dxmstatic.com
 DOMAIN-SUFFIX,dxmyqh.com
 DOMAIN-SUFFIX,easebar.com
 DOMAIN-SUFFIX,eduapaashwc.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,ele.to
 DOMAIN-SUFFIX,eleme.cn

@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 2/7]
-# Updated: 2026-12-31 00:54 UTC
-# Rules: 17223 (group_total=105557, raw=107618, local_dup=5, cross_conflict=2010, parent_shadow=46)
+# Updated: 2027-01-01 01:13 UTC
+# Rules: 17223 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
 
 DOMAIN-SUFFIX,cdtszn.net
 DOMAIN-SUFFIX,cdttp.com
@@ -11530,7 +11530,6 @@ DOMAIN-SUFFIX,efesco.com
 DOMAIN-SUFFIX,eff-soft.com
 DOMAIN-SUFFIX,effapp.com
 DOMAIN-SUFFIX,efficient.hk
-DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,efglobal-gy.com
 DOMAIN-SUFFIX,efindtravel.com
 DOMAIN-SUFFIX,efivestar.com
@@ -17225,3 +17224,4 @@ DOMAIN-SUFFIX,giscafer.com
 DOMAIN-SUFFIX,giserdqy.com
 DOMAIN-SUFFIX,gishai.com
 DOMAIN-SUFFIX,gissaas.com
+DOMAIN-SUFFIX,gissinggroup.com
