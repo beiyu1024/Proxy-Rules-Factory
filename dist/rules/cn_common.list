@@ -1,6 +1,6 @@
 # Group: 🇨🇳 国内常用 (cn_common)
-# Updated: 2027-01-01 01:13 UTC
-# Rules: 1156 (group_total=1156, raw=1423, local_dup=257, cross_conflict=10, parent_shadow=0)
+# Updated: 2027-01-02 01:05 UTC
+# Rules: 1162 (group_total=1162, raw=1429, local_dup=257, cross_conflict=10, parent_shadow=0)
 
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,11222.cn
@@ -570,6 +570,7 @@ DOMAIN-SUFFIX,hisilicon.com.cn
 DOMAIN-SUFFIX,hiu58.cn
 DOMAIN-SUFFIX,hmxs.cn
 DOMAIN-SUFFIX,hotfix-api.aliyuncs.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,huawei.cn
 DOMAIN-SUFFIX,huawei.com
 DOMAIN-SUFFIX,huawei.com.cn
@@ -868,11 +869,13 @@ DOMAIN-SUFFIX,minitiao.com
 DOMAIN-SUFFIX,mioffice.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,mipcdn.com
 DOMAIN-SUFFIX,missjia.net
 DOMAIN-SUFFIX,mitvos.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mle5p.cn
 DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,mobmore.com
@@ -882,6 +885,7 @@ DOMAIN-SUFFIX,modelarts-maas.cn
 DOMAIN-SUFFIX,modelarts-maas.com
 DOMAIN-SUFFIX,ms2tg.cn
 DOMAIN-SUFFIX,mshare.cc
+DOMAIN-SUFFIX,mt.cn
 DOMAIN-SUFFIX,mtyun.com
 DOMAIN-SUFFIX,mxhichina.com
 DOMAIN-SUFFIX,myalicdn.com
@@ -967,6 +971,7 @@ DOMAIN-SUFFIX,pp.cn
 DOMAIN-SUFFIX,prestodb-china.com
 DOMAIN-SUFFIX,prestodb.net.cn
 DOMAIN-SUFFIX,puata.info
+DOMAIN-SUFFIX,qiandai.com
 DOMAIN-SUFFIX,qianxun.com
 DOMAIN-SUFFIX,qingtingtrip.com
 DOMAIN-SUFFIX,qingzhouip.com
@@ -1095,6 +1100,7 @@ DOMAIN-SUFFIX,xiaodutv.com
 DOMAIN-SUFFIX,xiaomi.cn
 DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,xiaomicp.com
 DOMAIN-SUFFIX,xiaomidns.cn
 DOMAIN-SUFFIX,xiaomidns.com

@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 1/7]
-# Updated: 2027-01-01 01:13 UTC
-# Rules: 17771 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
+# Updated: 2027-01-02 01:05 UTC
+# Rules: 17771 (group_total=105547, raw=107618, local_dup=5, cross_conflict=2020, parent_shadow=46)
 
 DOMAIN-SUFFIX,0.xn--czrs0t
 DOMAIN-SUFFIX,0.xn--unup4y

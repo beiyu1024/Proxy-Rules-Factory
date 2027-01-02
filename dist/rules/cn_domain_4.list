@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 4/7]
-# Updated: 2027-01-01 01:13 UTC
-# Rules: 17343 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
+# Updated: 2027-01-02 01:05 UTC
+# Rules: 17343 (group_total=105547, raw=107618, local_dup=5, cross_conflict=2020, parent_shadow=46)
 
 DOMAIN-SUFFIX,juliangcili.com
 DOMAIN-SUFFIX,julianghttp.com
@@ -9241,7 +9241,6 @@ DOMAIN-SUFFIX,miospay.com
 DOMAIN-SUFFIX,miotech.com
 DOMAIN-SUFFIX,mipa.fun
 DOMAIN-SUFFIX,mipahui.com
-DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,mipengine.com
 DOMAIN-SUFFIX,mipengine.org
 DOMAIN-SUFFIX,mipkj.com
@@ -9327,7 +9326,6 @@ DOMAIN-SUFFIX,mixcapp.com
 DOMAIN-SUFFIX,mixcm.com
 DOMAIN-SUFFIX,mixdo.net
 DOMAIN-SUFFIX,mixian88.com
-DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mixin.cc
 DOMAIN-SUFFIX,mixinshe.com
 DOMAIN-SUFFIX,mixjia233.com
@@ -17287,7 +17285,6 @@ DOMAIN-SUFFIX,qiancha.cc
 DOMAIN-SUFFIX,qianchengriben.com
 DOMAIN-SUFFIX,qianchiyun.com
 DOMAIN-SUFFIX,qiancipai.com
-DOMAIN-SUFFIX,qiandai.com
 DOMAIN-SUFFIX,qiandao.com
 DOMAIN-SUFFIX,qiandaoapp.com
 DOMAIN-SUFFIX,qiandaoapp.net
@@ -17345,3 +17342,6 @@ DOMAIN-SUFFIX,qianka.com
 DOMAIN-SUFFIX,qiankoo.com
 DOMAIN-SUFFIX,qiankun6.com
 DOMAIN-SUFFIX,qiankungroup.com
+DOMAIN-SUFFIX,qiankunshopping.com
+DOMAIN-SUFFIX,qiankunxin.com
+DOMAIN-SUFFIX,qianlai778.com

@@ -1,9 +1,9 @@
 # Proxy-Rules-Factory 自动构建审计报告
 
-- **构建时间**：`2027-01-01 01:13:44 UTC`
-- **上游原始规则总量**：`135367` 条
-- **清洗后输出规则总量**：`121113` 条（零重复、零冲突、零死规则、零超限截断）
-- **自动清理统计**：组内冗余 `10651` 条 ｜ 跨组精确冲突 `3502` 条 ｜ 跨组父域遮蔽 `101` 条
+- **构建时间**：`2027-01-02 01:05:55 UTC`
+- **上游原始规则总量**：`135382` 条
+- **清洗后输出规则总量**：`121118` 条（零重复、零冲突、零死规则、零超限截断）
+- **自动清理统计**：组内冗余 `10652` 条 ｜ 跨组精确冲突 `3511` 条 ｜ 跨组父域遮蔽 `101` 条
 
 ## 各业务分组产出明细（按优先级从高到低）
 
@@ -36,13 +36,13 @@
 | 25 | 🔎 谷歌服务 | `dist/rules/google.list` | 660 | 17.9 KB | 93 | 233 | 0 |
 | 26 | 🍎 苹果服务 | `dist/rules/apple.list` | 1390 | 43.5 KB | 89 | 190 | 0 |
 | 27 | Ⓜ️ 微软服务 | `dist/rules/microsoft.list` | 387 | 11.5 KB | 15 | 312 | 0 |
-| 28 | 📺 国内媒体 | `dist/rules/cn_media.list` | 1551 | 42.5 KB | 210 | 55 | 0 |
-| 29 | 🇨🇳 国内常用 | `dist/rules/cn_common.list` | 1156 | 31.6 KB | 257 | 10 | 0 |
+| 28 | 📺 国内媒体 | `dist/rules/cn_media.list` | 1557 | 42.7 KB | 210 | 55 | 0 |
+| 29 | 🇨🇳 国内常用 | `dist/rules/cn_common.list` | 1162 | 31.7 KB | 257 | 10 | 0 |
 | 30 | 🎮 国内游戏 | `dist/rules/cn_games.list` | 34 | 1.2 KB | 17 | 1 | 0 |
 | 31 | 📶 网络测速 | `dist/rules/speedtest.list` | 19 | 0.7 KB | 0 | 0 | 1 |
-| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 290 | 7.8 KB | 90 | 0 | 6 |
+| 32 | 📥 下载服务 | `dist/rules/download_pt.list` | 292 | 7.8 KB | 91 | 0 | 6 |
 | 33 | 🧱 防火长城 | `dist/rules/gfw.list` | 4498 | 122.4 KB | 9133 | 555 | 29 |
-| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 105556 | 2739.4 KB | 5 | 2011 | 46 |
+| 34 | 📞 国内服务 | `dist/rules/cn_domain_1.list, cn_domain_2.list, cn_domain_3.list, cn_domain_4.list, cn_domain_5.list, cn_domain_6.list, cn_domain_7.list` | 105547 | 2739.2 KB | 5 | 2020 | 46 |
 
 ## 跨组父域遮蔽自动清理样本（前 25 条）
 

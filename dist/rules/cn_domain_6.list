@@ -1,14 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 6/7]
-# Updated: 2027-01-01 01:13 UTC
-# Rules: 17186 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
+# Updated: 2027-01-02 01:05 UTC
+# Rules: 17186 (group_total=105547, raw=107618, local_dup=5, cross_conflict=2020, parent_shadow=46)
 
-DOMAIN-SUFFIX,usw-tencentclb.work
-DOMAIN-SUFFIX,utan.com
-DOMAIN-SUFFIX,utanbaby.com
-DOMAIN-SUFFIX,utbon.com
-DOMAIN-SUFFIX,utc-ic.com
-DOMAIN-SUFFIX,utcbag.com
-DOMAIN-SUFFIX,utchk.org
 DOMAIN-SUFFIX,utctherapeutics.com
 DOMAIN-SUFFIX,utec.cc
 DOMAIN-SUFFIX,utecbj.com
@@ -4982,7 +4975,6 @@ DOMAIN-SUFFIX,wxutil.com
 DOMAIN-SUFFIX,wxw120.com
 DOMAIN-SUFFIX,wxwerp.com
 DOMAIN-SUFFIX,wxwjk5.com
-DOMAIN-SUFFIX,wxworklive.com
 DOMAIN-SUFFIX,wxwtblg.com
 DOMAIN-SUFFIX,wxwzt.com
 DOMAIN-SUFFIX,wxxd.co
@@ -17188,3 +17180,11 @@ DOMAIN-SUFFIX,zjswxpx.com
 DOMAIN-SUFFIX,zjsxkj.com
 DOMAIN-SUFFIX,zjsxrz.com
 DOMAIN-SUFFIX,zjsxss.com
+DOMAIN-SUFFIX,zjsyyhyxh.com
+DOMAIN-SUFFIX,zjszbank.com
+DOMAIN-SUFFIX,zjszjz.com
+DOMAIN-SUFFIX,zjszrc.com
+DOMAIN-SUFFIX,zjszsyy.com
+DOMAIN-SUFFIX,zjszyyxh.com
+DOMAIN-SUFFIX,zjszzs.com
+DOMAIN-SUFFIX,zjt2017.com

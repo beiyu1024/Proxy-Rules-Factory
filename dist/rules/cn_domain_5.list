@@ -1,10 +1,7 @@
 # Group: 📞 国内服务 (cn_domain) [part 5/7]
-# Updated: 2027-01-01 01:13 UTC
-# Rules: 17075 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
+# Updated: 2027-01-02 01:05 UTC
+# Rules: 17075 (group_total=105547, raw=107618, local_dup=5, cross_conflict=2020, parent_shadow=46)
 
-DOMAIN-SUFFIX,qiankunshopping.com
-DOMAIN-SUFFIX,qiankunxin.com
-DOMAIN-SUFFIX,qianlai778.com
 DOMAIN-SUFFIX,qianlaiye.com
 DOMAIN-SUFFIX,qianlht.com
 DOMAIN-SUFFIX,qianliao.net
@@ -843,7 +840,6 @@ DOMAIN-SUFFIX,qm41.com
 DOMAIN-SUFFIX,qm69.com
 DOMAIN-SUFFIX,qm989.com
 DOMAIN-SUFFIX,qmacro.com
-DOMAIN-SUFFIX,qmail.com
 DOMAIN-SUFFIX,qmceo.com
 DOMAIN-SUFFIX,qmconfig.com
 DOMAIN-SUFFIX,qmcro.com
@@ -3301,7 +3297,6 @@ DOMAIN-SUFFIX,rtrrx.com
 DOMAIN-SUFFIX,rtsaas.com
 DOMAIN-SUFFIX,rtsac.org
 DOMAIN-SUFFIX,rtsc-gift.com
-DOMAIN-SUFFIX,rtxapp.com
 DOMAIN-SUFFIX,rtxonline.com
 DOMAIN-SUFFIX,rtxplugins.com
 DOMAIN-SUFFIX,rtxuc.com
@@ -13229,7 +13224,6 @@ DOMAIN-SUFFIX,tencentlkfz.com
 DOMAIN-SUFFIX,tencentlog.com
 DOMAIN-SUFFIX,tencentmail.com
 DOMAIN-SUFFIX,tencentmdb.com
-DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmfa.com
 DOMAIN-SUFFIX,tencentmind.com
 DOMAIN-SUFFIX,tencentmovie.com
@@ -13248,7 +13242,6 @@ DOMAIN-SUFFIX,tencentsite.com
 DOMAIN-SUFFIX,tencentsmhcname.com
 DOMAIN-SUFFIX,tencentsmhuc.com
 DOMAIN-SUFFIX,tencentsource.com
-DOMAIN-SUFFIX,tencentsuite.com
 DOMAIN-SUFFIX,tencentsurvey.com
 DOMAIN-SUFFIX,tencentsurvey.net
 DOMAIN-SUFFIX,tencenttcr.com
@@ -17077,3 +17070,10 @@ DOMAIN-SUFFIX,usuuu.com
 DOMAIN-SUFFIX,usw-tencentclb.cloud
 DOMAIN-SUFFIX,usw-tencentclb.com
 DOMAIN-SUFFIX,usw-tencentclb.net
+DOMAIN-SUFFIX,usw-tencentclb.work
+DOMAIN-SUFFIX,utan.com
+DOMAIN-SUFFIX,utanbaby.com
+DOMAIN-SUFFIX,utbon.com
+DOMAIN-SUFFIX,utc-ic.com
+DOMAIN-SUFFIX,utcbag.com
+DOMAIN-SUFFIX,utchk.org

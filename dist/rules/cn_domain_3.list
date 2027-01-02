@@ -1,6 +1,6 @@
 # Group: 📞 国内服务 (cn_domain) [part 3/7]
-# Updated: 2027-01-01 01:13 UTC
-# Rules: 17354 (group_total=105556, raw=107618, local_dup=5, cross_conflict=2011, parent_shadow=46)
+# Updated: 2027-01-02 01:05 UTC
+# Rules: 17353 (group_total=105547, raw=107618, local_dup=5, cross_conflict=2020, parent_shadow=46)
 
 DOMAIN-SUFFIX,gissky.net
 DOMAIN-SUFFIX,gistc.com
@@ -8733,7 +8733,6 @@ DOMAIN-SUFFIX,hstars.net
 DOMAIN-SUFFIX,hstbroker.com
 DOMAIN-SUFFIX,hstczkj.com
 DOMAIN-SUFFIX,hstd.com
-DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,hstspace.com
 DOMAIN-SUFFIX,hstypay.com
 DOMAIN-SUFFIX,hstyre.com

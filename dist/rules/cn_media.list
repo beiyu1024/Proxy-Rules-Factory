@@ -1,6 +1,6 @@
 # Group: 📺 国内媒体 (cn_media)
-# Updated: 2027-01-01 01:13 UTC
-# Rules: 1551 (group_total=1551, raw=1816, local_dup=210, cross_conflict=55, parent_shadow=0)
+# Updated: 2027-01-02 01:05 UTC
+# Rules: 1557 (group_total=1557, raw=1822, local_dup=210, cross_conflict=55, parent_shadow=0)
 
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,s1.hdslb.com.w.kunlunar.com
@@ -927,6 +927,7 @@ DOMAIN-SUFFIX,qiyi.com
 DOMAIN-SUFFIX,qiyipic.com
 DOMAIN-SUFFIX,qlivecdn.com
 DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,qmail.com
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qq.cn.com
 DOMAIN-SUFFIX,qq.com
@@ -956,6 +957,7 @@ DOMAIN-SUFFIX,robloxdev.cn
 DOMAIN-SUFFIX,rongshuxia.com
 DOMAIN-SUFFIX,rsproxy.cn
 DOMAIN-SUFFIX,rtx.com.cn
+DOMAIN-SUFFIX,rtxapp.com
 DOMAIN-SUFFIX,rumt-sg.com
 DOMAIN-SUFFIX,rumt-us.com
 DOMAIN-SUFFIX,rumt-zh.com
@@ -1140,11 +1142,14 @@ DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentid.com
 DOMAIN-SUFFIX,tencentidentity.com
 DOMAIN-SUFFIX,tencentmaas.com
+DOMAIN-SUFFIX,tencentmeeting.cn
+DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmiying.com
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentproxy.com
 DOMAIN-SUFFIX,tencentrio.com
 DOMAIN-SUFFIX,tencentstart.com
+DOMAIN-SUFFIX,tencentsuite.com
 DOMAIN-SUFFIX,tencenttid.com
 DOMAIN-SUFFIX,tencentwemeet.club
 DOMAIN-SUFFIX,tencentwepark.com
@@ -1469,6 +1474,7 @@ DOMAIN-SUFFIX,wxcloudrun.com
 DOMAIN-SUFFIX,wxgateway.com
 DOMAIN-SUFFIX,wxlivecdn.com
 DOMAIN-SUFFIX,wxmpurl.cn
+DOMAIN-SUFFIX,wxworklive.com
 DOMAIN-SUFFIX,xck31.cn
 DOMAIN-SUFFIX,xflowedge.com
 DOMAIN-SUFFIX,xiangrikuijianzhan.com
